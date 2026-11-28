@@ -11,12 +11,12 @@
 <style>
 /* Layout: cabeçalho, filtros, abas; cartões em grade fluida. Presencial = azul, EaD = laranja em todo o painel. */
 :root{--fg:#1d2430;--muted:#5b6474;--bg:#f6f7f9;--panel:#ffffff;--line:#dde1e7;--grid:#e9ecf0;--axis:#9aa3b0;
---pres:#2f6db5;--ead:#d9822b;--pub:#2e9a6a;--bad:#c8362b;--good:#2e7d4f;--warn:#b7791f;
+--pres:#2f6db5;--ead:#d9822b;--tot:#5b4fb5;--pub:#2e9a6a;--bad:#c8362b;--good:#2e7d4f;--warn:#b7791f;
 --c1:#c8362b;--c2:#e08a4a;--c3:#c9c3b6;--c4:#6aa5d6;--c5:#2f6db5;--sc:#9aa3b0;
 --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,serif;--r:8px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fg:#e6e9ee;--muted:#a3abb8;--bg:#14181f;--panel:#1c222b;--line:#2d3540;--grid:#262e38;--axis:#6c7685;
---pres:#6ea2e6;--ead:#f0a35c;--pub:#5cc28a;--bad:#f07167;--good:#5cc28a;--warn:#e0a84a;--c1:#f07167;--c2:#f0a35c;--c3:#59616d;--c4:#8bbcea;--c5:#6ea2e6;--sc:#6c7685;color-scheme:dark}}
-:root[data-theme="dark"]{--fg:#e6e9ee;--muted:#a3abb8;--bg:#14181f;--panel:#1c222b;--line:#2d3540;--grid:#262e38;--axis:#6c7685;
+--pres:#6ea2e6;--ead:#f0a35c;--tot:#a99cf0;--pub:#5cc28a;--bad:#f07167;--good:#5cc28a;--warn:#e0a84a;--c1:#f07167;--c2:#f0a35c;--c3:#59616d;--c4:#8bbcea;--c5:#6ea2e6;--sc:#6c7685;color-scheme:dark}}
+:root[data-theme="dark"]{--tot:#a99cf0;--fg:#e6e9ee;--muted:#a3abb8;--bg:#14181f;--panel:#1c222b;--line:#2d3540;--grid:#262e38;--axis:#6c7685;
 --pres:#6ea2e6;--ead:#f0a35c;--pub:#5cc28a;--bad:#f07167;--good:#5cc28a;--warn:#e0a84a;--c1:#f07167;--c2:#f0a35c;--c3:#59616d;--c4:#8bbcea;--c5:#6ea2e6;--sc:#6c7685;color-scheme:dark}
 [hidden]{display:none!important}
 *{box-sizing:border-box}
@@ -182,7 +182,8 @@ details ul{line-height:1.55;max-width:84ch}
         <option value="nota">Nota média</option><option value="dif">Diferença EaD − presencial (pontos)</option>
         <option value="n">Concluintes avaliados no ENADE</option><option value="censo">Concluintes no Censo (local de oferta)</option>
         <option value="padrao">Concluintes no padrão 1 ou acima (2025)</option></select></label>
-      <label for="f-mod-geo">Modalidade<select id="f-mod-geo"><option>EaD</option><option>Presencial</option></select></label>
+      <label for="f-mod-geo">Modalidade<select id="f-mod-geo"><option value="Todas">Todas</option><option>EaD</option><option>Presencial</option></select></label>
+      <label for="f-rede-geo">Rede<select id="f-rede-geo"><option value="">Todas</option><option>Pública</option><option>Privada</option></select></label>
       <label for="f-base-geo">Localização da EaD<select id="f-base-geo"><option value="origem">UF de origem do aluno (2008–2021)</option><option value="curso">UF do curso (sede da IES)</option></select></label>
     </div>
     <p class="note" id="geo-aviso"></p>
@@ -191,8 +192,8 @@ details ul{line-height:1.55;max-width:84ch}
       <div class="card"><h2>Por região</h2><p class="note">Mesmo indicador, agregado por região.</p><div class="bars" id="bars-reg"></div>
         <h2 style="margin-top:12px">Onde estão as menores notas</h2><p class="note">As 8 UFs com menor nota média na modalidade escolhida, com pelo menos 100 concluintes avaliados.</p><div class="bars" id="bars-piores"></div></div>
     </div>
-    <div class="card"><h2>Tabela por UF</h2><p class="note">Presencial pela UF do curso; EaD pela localização escolhida. Clique no cabeçalho para ordenar.</p>
-      <div class="tw"><table id="tb-geo"><thead><tr><th data-k="sg">UF</th><th data-k="reg" class="tx">Região</th><th data-k="np">Avaliados presencial</th><th data-k="mp">Nota presencial</th><th data-k="ne">Avaliados EaD</th><th data-k="me">Nota EaD</th><th data-k="dif">Diferença</th><th data-k="ce">Concluintes EaD no Censo</th></tr></thead><tbody></tbody></table></div></div>
+    <div class="card"><h2>Tabela por UF</h2><p class="note">Presencial pela UF do curso; EaD pela localização escolhida; total = presencial + EaD. Clique no cabeçalho para ordenar.</p>
+      <div class="tw"><table id="tb-geo"><thead><tr><th data-k="sg">UF</th><th data-k="reg" class="tx">Região</th><th data-k="np">Avaliados presencial</th><th data-k="mp">Nota presencial</th><th data-k="ne">Avaliados EaD</th><th data-k="me">Nota EaD</th><th data-k="dif">Diferença</th><th data-k="nt">Avaliados total</th><th data-k="mt">Nota total</th><th data-k="ce">Concluintes EaD no Censo</th></tr></thead><tbody></tbody></table></div></div>
     <details><summary>Como ler a geografia</summary><ul>
       <li>Presencial: o município do curso é onde o aluno estuda (94% dos concluintes presenciais fizeram o ensino médio na mesma UF do curso).</li>
       <li>EaD: o ENADE registra o curso na sede da IES. Só 32% a 46% dos concluintes EaD fizeram o ensino médio na UF da sede. Por isso, de 2008 a 2021, o painel distribui os concluintes de cada curso pelas UFs onde concluíram o ensino médio (pergunta do questionário) e atribui a eles a nota média do curso.</li>
@@ -263,7 +264,7 @@ details ul{line-height:1.55;max-width:84ch}
 </div>
 
 <script>
-const S = {anoGeo: 2021, indGeo: 'nota', modGeo: 'EaD', baseGeo: 'origem', sortGeo: {k: 'me', d: 1}, rede: '', reg: '', anoDist: 2025, ind: 'idade', anoG: 2025, modG: 'EaD', sortC: {k: 'pres', d: -1}, sortG: {k: 'part', d: -1}};
+const S = {anoGeo: 2021, indGeo: 'nota', modGeo: 'Todas', baseGeo: 'origem', sortGeo: {k: 'me', d: 1}, rede: '', reg: '', anoDist: 2025, ind: 'idade', anoG: 2025, modG: 'EaD', sortC: {k: 'pres', d: -1}, sortG: {k: 'part', d: -1}};
 const L = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$', '']});
 const F = {i: v => v == null || isNaN(v) ? '—' : L.format(',d')(Math.round(v)), d1: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v),
   d2: v => v == null || isNaN(v) ? '—' : L.format(',.2f')(v), p: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v) + '%',
@@ -538,25 +539,31 @@ function geoRows() {
   const pd = {};
   if (a === 2025) CC.filter(r => !S.rede || r.rede === S.rede).forEach(r => { const k = r.uf + '|' + r.modl; const x = pd[k] || (pd[k] = {p: 0, n: 0}); x.p += r.n_padrao1 || 0; x.n += r.n_part || 0; });
   const pct = k => pd[k] && pd[k].n ? 100 * pd[k].p / pd[k].n : null;
+  const pctT = u => { const a1 = pd[u + '|EaD'] || {p: 0, n: 0}, b1 = pd[u + '|Presencial'] || {p: 0, n: 0}; return a1.n + b1.n ? 100 * (a1.p + b1.p) / (a1.n + b1.n) : null; };
   const rows = Object.keys(UFN).filter(u => !S.reg || UFREG[u] === S.reg).map(u => {
     const p = P[u], e = E[u]; const mp = p && p.n > 0 ? p.s / p.n : null, me = e && e.n > 0 ? e.s / e.n : null;
-    return {sg: u, reg: UFREG[u], np: p ? p.n : 0, mp, ne: e ? e.n : 0, me, dif: mp != null && me != null ? me - mp : null,
-      ce: cz[u] ?? null, cp: czp[u] ?? null, pe: pct(u + '|EaD'), pp: pct(u + '|Presencial')};
+    const np = p ? p.n : 0, ne = e ? e.n : 0, nt = np + ne;
+    const mt = nt > 0 ? ((mp || 0) * np + (me || 0) * ne) / nt : null;
+    return {sg: u, reg: UFREG[u], np, mp, ne, me, nt, mt, dif: mp != null && me != null ? me - mp : null,
+      ce: cz[u] ?? null, cp: czp[u] ?? null, ct: (cz[u] ?? 0) + (czp[u] ?? 0) || null, pe: pct(u + '|EaD'), pp: pct(u + '|Presencial'), pt: pctT(u)};
   });
   return {bE, rows};
 }
 function drawGeo() {
-  const {bE, rows} = geoRows(); const ind = S.indGeo, m = S.modGeo, E = m === 'EaD';
-  const val = r => ind === 'nota' ? (E ? r.me : r.mp) : ind === 'dif' ? r.dif : ind === 'n' ? (E ? r.ne : r.np) : ind === 'censo' ? (E ? r.ce : r.cp) : (E ? r.pe : r.pp);
+  const {bE, rows} = geoRows(); const ind = S.indGeo, m = S.modGeo, E = m === 'EaD', T = m === 'Todas';
+  document.getElementById('f-rede-geo').value = S.rede;
+  const pick = (r, t, e, p) => T ? r[t] : E ? r[e] : r[p];
+  const val = r => ind === 'nota' ? pick(r, 'mt', 'me', 'mp') : ind === 'dif' ? r.dif : ind === 'n' ? pick(r, 'nt', 'ne', 'np') : ind === 'censo' ? pick(r, 'ct', 'ce', 'cp') : pick(r, 'pt', 'pe', 'pp');
   const fmt = ind === 'nota' ? F.d1 : ind === 'dif' ? F.sg : ind === 'padrao' ? F.p : F.i;
-  const nomeM = E ? 'EaD' : 'presencial';
+  const nomeM = T ? 'presencial e EaD' : E ? 'EaD' : 'presencial';
   const titulos = {nota: 'Nota média ' + nomeM + ', ' + S.anoGeo, dif: 'Diferença EaD − presencial, ' + S.anoGeo, n: 'Concluintes avaliados (' + nomeM + '), ' + S.anoGeo,
     censo: 'Concluintes no Censo (' + nomeM + '), ' + S.anoGeo, padrao: 'No padrão 1 ou acima (' + nomeM + '), 2025, UF do curso'};
   document.getElementById('geo-tit').textContent = titulos[ind];
   const av = [];
-  if ((E || ind === 'dif') && ind !== 'censo' && ind !== 'padrao') av.push(bE === 'origem' ? 'EaD pela UF onde o concluinte fez o ensino médio: nota estimada pela média dos cursos frequentados (estimativa ecológica).' : 'Atenção: EaD pela UF da sede da IES, que não é onde o aluno estuda. Use com cautela.');
+  if (S.rede) av.push('Rede: ' + S.rede.toLowerCase() + '.');
+  if ((E || T || ind === 'dif') && ind !== 'censo' && ind !== 'padrao') av.push(bE === 'origem' ? 'EaD pela UF onde o concluinte fez o ensino médio: nota estimada pela média dos cursos frequentados (estimativa ecológica).' : 'Atenção: EaD pela UF da sede da IES, que não é onde o aluno estuda. Use com cautela.');
   if (ind === 'padrao' && S.anoGeo !== 2025) av.push('O padrão de proficiência só existe em 2025.');
-  if (ind === 'padrao' && E) av.push('Atenção: para a EaD o padrão está pela UF da sede.');
+  if (ind === 'padrao' && (E || T)) av.push('Atenção: para a EaD o padrão está pela UF da sede.');
   if (ind === 'censo' && ![2011, 2014, 2017, 2021, 2024, 2025].includes(S.anoGeo)) av.push('Censo disponível no painel para 2011 e depois.');
   if (ind === 'dif') av.push('Diferença: nota EaD menos nota presencial (UF do curso).');
   document.getElementById('geo-aviso').textContent = av.join(' ');
@@ -568,7 +575,7 @@ function drawGeo() {
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', titulos[ind]);
   const R = {}; rows.forEach(r => { R[r.sg] = r; });
   const div = ind === 'dif'; const lo = d3.min(vals), hi = d3.max(vals); const mx = div ? (d3.max(vals, v => Math.abs(v)) || 1) : 0;
-  const base = ind === 'padrao' ? 'var(--pub)' : (E ? 'var(--ead)' : 'var(--pres)');
+  const base = ind === 'padrao' ? 'var(--pub)' : T ? 'var(--tot)' : (E ? 'var(--ead)' : 'var(--pres)');
   const color = v => {
     if (v == null || !isFinite(v)) return 'var(--grid)';
     if (div) { const t = Math.min(1, Math.abs(v) / mx); return 'color-mix(in srgb, ' + (v < 0 ? 'var(--bad)' : 'var(--pres)') + ' ' + Math.round(15 + 85 * t) + '%, var(--panel))'; }
@@ -578,7 +585,7 @@ function drawGeo() {
   svg.append('g').selectAll('path').data(fc.features).join('path').attr('d', path).attr('stroke', 'var(--line)').attr('stroke-width', 0.8)
     .attr('fill', f => R[f.properties.uf] ? color(val(R[f.properties.uf])) : 'var(--grid)').attr('opacity', f => R[f.properties.uf] ? 1 : 0.3)
     .on('pointermove', (ev, f) => { const r = R[f.properties.uf]; if (!r) return; const [x, y] = d3.pointer(ev, el);
-      tp.show([UFN[r.sg] + ' (' + r.reg + ')', titulos[ind].split(',')[0] + ': ' + fmt(val(r)), 'Avaliados: presencial ' + F.i(r.np) + ' · EaD ' + F.i(r.ne), 'Nota: presencial ' + F.d1(r.mp) + ' · EaD ' + F.d1(r.me)], x, y); })
+      tp.show([UFN[r.sg] + ' (' + r.reg + ')', titulos[ind].split(',')[0] + ': ' + fmt(val(r)), 'Avaliados: presencial ' + F.i(r.np) + ' · EaD ' + F.i(r.ne) + ' · total ' + F.i(r.nt), 'Nota: presencial ' + F.d1(r.mp) + ' · EaD ' + F.d1(r.me) + ' · total ' + F.d1(r.mt)], x, y); })
     .on('pointerleave', () => tp.hide());
   svg.append('g').selectAll('text').data(fc.features.filter(f => R[f.properties.uf] && val(R[f.properties.uf]) != null)).join('text').attr('class', 'tick')
     .attr('x', f => path.centroid(f)[0]).attr('y', f => path.centroid(f)[1] + 4).attr('text-anchor', 'middle').style('font-size', '10px').style('pointer-events', 'none').style('fill', 'var(--fg)').text(f => f.properties.uf);
@@ -586,17 +593,17 @@ function drawGeo() {
   const mk = (t, c) => { const sp = document.createElement('span'); const i = document.createElement('i'); i.className = 'sw'; i.style.background = c; sp.append(i, t); lg.appendChild(sp); };
   if (vals.length) { if (div) { if (lo < 0) mk('EaD abaixo (até ' + F.sg(lo) + ')', 'var(--bad)'); if (hi > 0) mk('EaD acima (até ' + F.sg(hi) + ')', 'var(--pres)'); } else { mk('Menor: ' + fmt(lo), 'color-mix(in srgb, ' + base + ' 12%, var(--panel))'); mk('Maior: ' + fmt(hi), base); } }
   const rg = d3.rollups(rows, v => { const np = d3.sum(v, r => r.np), ne = d3.sum(v, r => r.ne);
-    return {np, ne, mp: np ? d3.sum(v, r => (r.mp || 0) * r.np) / np : null, me: ne ? d3.sum(v, r => (r.me || 0) * r.ne) / ne : null, ce: d3.sum(v, r => r.ce || 0), cp: d3.sum(v, r => r.cp || 0)}; }, r => r.reg)
+    const nt = np + ne; return {np, ne, nt, mp: np ? d3.sum(v, r => (r.mp || 0) * r.np) / np : null, me: ne ? d3.sum(v, r => (r.me || 0) * r.ne) / ne : null, mt: nt ? d3.sum(v, r => (r.mt || 0) * r.nt) / nt : null, ce: d3.sum(v, r => r.ce || 0), cp: d3.sum(v, r => r.cp || 0), ct: d3.sum(v, r => r.ct || 0)}; }, r => r.reg)
     .map(([reg, o]) => ({lab: reg, ...o, dif: o.mp != null && o.me != null ? o.me - o.mp : null}));
-  const rv = r => ind === 'nota' ? (E ? r.me : r.mp) : ind === 'dif' ? r.dif : ind === 'n' ? (E ? r.ne : r.np) : ind === 'censo' ? (E ? r.ce : r.cp) : null;
+  const rv = r => ind === 'nota' ? pick(r, 'mt', 'me', 'mp') : ind === 'dif' ? r.dif : ind === 'n' ? pick(r, 'nt', 'ne', 'np') : ind === 'censo' ? pick(r, 'ct', 'ce', 'cp') : null;
   const rr = rg.map(r => ({lab: r.lab, v: rv(r)})).filter(r => r.v != null && isFinite(r.v));
   if (div) hbars(document.getElementById('bars-reg'), rr.map(r => ({...r, a: Math.abs(r.v)})).sort((x, y) => x.v - y.v), {label: 'lab', v: 'a', c: r => r.v < 0 ? 'var(--bad)' : 'var(--pres)', fmt: r => F.sg(r.v)});
   else hbars(document.getElementById('bars-reg'), rr.sort((x, y) => y.v - x.v), {label: 'lab', v: 'v', c: base, fmt: r => fmt(r.v)});
-  const nn = r => E ? r.ne : r.np, mm = r => E ? r.me : r.mp;
+  const nn = r => pick(r, 'nt', 'ne', 'np'), mm = r => pick(r, 'mt', 'me', 'mp');
   hbars(document.getElementById('bars-piores'), rows.filter(r => nn(r) >= 100 && mm(r) != null).sort((x, y) => mm(x) - mm(y)).slice(0, 8).map(r => ({lab: UFN[r.sg] + ' (' + r.sg + ')', v: mm(r), n: nn(r)})),
-    {label: 'lab', v: 'v', c: E ? 'var(--ead)' : 'var(--pres)', fmt: r => F.d1(r.v) + ' · ' + F.i(r.n) + ' aval.'});
+    {label: 'lab', v: 'v', c: T ? 'var(--tot)' : E ? 'var(--ead)' : 'var(--pres)', fmt: r => F.d1(r.v) + ' · ' + F.i(r.n) + ' aval.'});
   const t = rows.slice().sort((x, y) => { const k = S.sortGeo.k, a1 = x[k], b1 = y[k]; return S.sortGeo.d * (typeof a1 === 'string' ? a1.localeCompare(b1) : (a1 ?? -1e9) - (b1 ?? -1e9)); });
-  table(document.querySelector('#tb-geo tbody'), t, [[r => r.sg], [r => r.reg, 1], [r => F.i(r.np)], [r => F.d1(r.mp)], [r => F.i(r.ne)], [r => F.d1(r.me)], [r => F.sg(r.dif)], [r => F.i(r.ce)]]);
+  table(document.querySelector('#tb-geo tbody'), t, [[r => r.sg], [r => r.reg, 1], [r => F.i(r.np)], [r => F.d1(r.mp)], [r => F.i(r.ne)], [r => F.d1(r.me)], [r => F.sg(r.dif)], [r => F.i(r.nt)], [r => F.d1(r.mt)], [r => F.i(r.ce)]]);
   document.querySelectorAll('#tb-geo th[data-k]').forEach(th => th.setAttribute('aria-sort', th.dataset.k === S.sortGeo.k ? (S.sortGeo.d < 0 ? 'descending' : 'ascending') : 'none'));
 }
 
@@ -620,6 +627,7 @@ const fgeo = document.getElementById('f-ano-geo'); ANOS.slice().reverse().forEac
 document.getElementById('f-ind-geo').addEventListener('change', e => { S.indGeo = e.target.value; if (S.indGeo === 'padrao') { S.anoGeo = 2025; fgeo.value = 2025; } render(); });
 document.getElementById('f-mod-geo').addEventListener('change', e => { S.modGeo = e.target.value; render(); });
 document.getElementById('f-base-geo').addEventListener('change', e => { S.baseGeo = e.target.value; render(); });
+document.getElementById('f-rede-geo').addEventListener('change', e => { S.rede = e.target.value; document.getElementById('f-rede').value = S.rede; render(); });
 document.querySelectorAll('#tb-geo th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortGeo = {k, d: S.sortGeo.k === k ? -S.sortGeo.d : (['sg', 'reg'].includes(k) ? 1 : -1)}; render(); }); });
 let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });
 
