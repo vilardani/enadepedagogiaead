@@ -74,3 +74,53 @@ v['ger'] = (v.s / v.pres).round(2); v['fg'] = (v.fg / v.pres).round(2); v['ce'] 
 print(v[['pres', 'ger', 'fg', 'ce']])
 print('conceito 2025:\n', pd.crosstab([CC.modl, CC.rede], CC.conceito))
 for f in os.listdir(A): print(f, os.path.getsize(os.path.join(A, f)) // 1024, 'KB')
+
+# ---------- auditoria: IC por conglomerado (curso) e limites de Lee para a ausência diferencial ----------
+MID = np.arange(20) * 5 + 2.5
+HC = [f'h{i:02d}' for i in range(20)]
+def ratio_var(d):
+    W = d.pres.sum(); m = d.s_nt_ger.sum() / W; z = (d.s_nt_ger - m * d.pres) / W; n = len(d)
+    return m, (n / (n - 1)) * (z ** 2).sum() if n > 1 else np.nan
+def trim(h, q, top):
+    h = np.array(h, float); rem = q * h.sum(); h2 = h.copy()
+    for i in (range(19, -1, -1) if top else range(20)):
+        t = min(rem, h2[i]); h2[i] -= t; rem -= t
+        if rem <= 0: break
+    return (h2 * MID).sum() / h2.sum()
+CMP = {'EaD × presencial': (lambda d: d.modl == 'EaD', lambda d: d.modl == 'Presencial'),
+       'EaD privada × presencial privada': (lambda d: (d.modl == 'EaD') & (d.rede == 'Privada'), lambda d: (d.modl == 'Presencial') & (d.rede == 'Privada')),
+       'EaD pública × presencial privada': (lambda d: (d.modl == 'EaD') & (d.rede == 'Pública'), lambda d: (d.modl == 'Presencial') & (d.rede == 'Privada')),
+       'EaD pública × presencial pública': (lambda d: (d.modl == 'EaD') & (d.rede == 'Pública'), lambda d: (d.modl == 'Presencial') & (d.rede == 'Pública'))}
+LM = []
+Cp = C[C.pres > 0]
+for nome, (fa, fb) in CMP.items():
+    for y in sorted(C.ano.unique()):
+        a = Cp[(Cp.ano == y) & fa(Cp)]; b = Cp[(Cp.ano == y) & fb(Cp)]
+        if len(a) < 2 or len(b) < 2: continue
+        ma, va = ratio_var(a); mb, vb = ratio_var(b); gap = ma - mb; se = np.sqrt(va + vb)
+        row = {'comparacao': nome, 'ano': y, 'gap': round(gap, 2), 'ic_inf': round(gap - 1.96 * se, 2), 'ic_sup': round(gap + 1.96 * se, 2),
+               'valido_a': None, 'valido_b': None, 'lee_inf': None, 'lee_sup': None, 'cursos_a': len(a), 'cursos_b': len(b)}
+        if y >= 2011:
+            A2 = C[(C.ano == y) & fa(C)]; B2 = C[(C.ano == y) & fb(C)]
+            pa = A2.pres.sum() / A2.insc.sum(); pb = B2.pres.sum() / B2.insc.sum(); ha = a[HC].sum().values; hb = b[HC].sum().values
+            mha = (ha * MID).sum() / ha.sum(); mhb = (hb * MID).sum() / hb.sum()
+            if pb > pa: q = (pb - pa) / pb; lo, hi = mha - trim(hb, q, False), mha - trim(hb, q, True)
+            else: q = (pa - pb) / pa; lo, hi = trim(ha, q, True) - mhb, trim(ha, q, False) - mhb
+            row.update(valido_a=round(100 * pa, 1), valido_b=round(100 * pb, 1), lee_inf=round(lo, 2), lee_sup=round(hi, 2))
+        LM.append(row)
+LM = pd.DataFrame(LM); LM.to_csv(A + r'\limites.csv', index=False); print(LM.to_string(index=False))
+
+# ---------- cobertura do ENADE frente ao Censo, por grupo (EaD privada) ----------
+IU = pd.read_csv(r'C:\Users\Vilar\Desktop\Microdados\_painel\assets\ies_uf.csv')
+gmap = ies.set_index('id').grupo
+CB = []
+for y in (2021, 2025):
+    cz = IU[(IU.ano == y) & (IU['mod'] == 2) & (IU.rc != 'PUB')].groupby('ies').conc.sum()
+    cz = cz.groupby(cz.index.map(lambda i: gmap.get(i, 'IES ' + str(i)))).sum()
+    en = C[(C.ano == y) & (C.modl == 'EaD') & (C.rede == 'Privada')].groupby('grupo').agg(insc=('insc', 'sum'), pres=('pres', 'sum'))
+    t = pd.DataFrame({'conc_censo': cz}).join(en, how='outer').fillna(0); t.index.name = 'grupo'; t = t.reset_index()
+    t['ano'] = y; CB.append(t)
+CB = pd.concat(CB); CB = CB[(CB.conc_censo > 0) | (CB.insc > 0)]
+CB['grupo'] = CB.grupo.astype(str).str.replace(',', ' ')
+CB.to_csv(A + r'\cobertura_grupos.csv', index=False)
+print(CB[CB.ano == 2025].sort_values('conc_censo', ascending=False).head(8).to_string(index=False))

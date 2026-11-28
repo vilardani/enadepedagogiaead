@@ -81,7 +81,8 @@ def run(y):
         if y not in m: continue
         v, yes = m[y]
         t = load(d, where[v][0], [v], cursos); s = t[v].str.strip().str.replace('"', '')
-        t['n'] = s.isin(VALID) * t.w; t['s'] = s.isin(list(yes)) * t.w
+        excl = {'ppi': ['F'], 'mae_fund': ['H']}.get(k, [])  # 'não quero declarar' e 'não sei' não entram no denominador
+        t['n'] = (s.isin(VALID) & ~s.isin(excl)) * t.w; t['s'] = s.isin(list(yes)) * t.w
         g = t.groupby('CO_CURSO'); C[f'{k}_n'] = g.n.sum(); C[f'{k}_s'] = g.s.sum()
     if y in (2014, 2017, 2021):
         cs = [f'QE_I{i}' for i in range(27, 69)]

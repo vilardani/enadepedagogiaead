@@ -8,14 +8,19 @@ Faz parte de uma pesquisa de doutorado em Administração sobre as respostas das
 
 ## Principais resultados (Brasil, todas as redes)
 
-| | 2005 | 2014 | 2021 | 2025 |
+| | 2011 | 2014 | 2021 | 2025 |
 |---|---|---|---|---|
-| Participação da EaD entre os avaliados | 9,2% | 46,7% | 73,0% | 75,9% |
-| Diferença padronizada EaD − presencial (d) | −0,06 | −0,16 | −0,39 | −0,75 |
+| Participação da EaD entre os avaliados | 46,3% | 46,7% | 73,0% | 75,9% |
+| Diferença EaD − presencial (pontos) | −3,5 | −2,4 | −5,4 | −12,7 |
+| Diferença padronizada (d) | −0,24 | −0,16 | −0,39 | −0,75 |
+| Limites de Lee para a ausência desigual | −8,0 a +0,3 | −4,6 a −0,3 | −7,8 a −2,5 | −19,1 a −6,7 |
+
+2005 e 2008 ficam fora da tabela: o ENADE avaliou poucos cursos EaD (4 e 22), a amostra não é comparável com o Censo e, em 2005, a diferença não é estatisticamente distinta de zero.
 
 - Na prova de 2005 a 2021, a desvantagem da EaD foi maior no Componente Específico do que na Formação Geral em todas as edições.
 - Em 2025, 61% dos cursos EaD privados tiveram conceito 1 ou 2, contra 33% dos presenciais privados e 16% dos presenciais públicos. No padrão 1 de proficiência ou acima ficaram 44% dos concluintes EaD privados e 83% dos presenciais públicos.
-- A EaD pública (em geral UAB) supera a EaD privada em todas as edições desde 2008.
+- Parte da distância é composição de rede: só na rede privada, a diferença em 2025 é de −7,6 pontos (−12,7 no total), ainda robusta à ausência.
+- A EaD pública (em geral UAB) supera a EaD privada em todas as edições desde 2008. A vantagem sobre o presencial privado é robusta em 2017 e 2021, mas não em 2024–2025, quando 41% dos inscritos da EaD pública ficaram sem nota válida.
 - O concluinte EaD é mais velho (35,7 contra 29,3 anos em 2025), trabalha mais e tem mães com menos escolaridade. Essa diferença de perfil é estável, enquanto a diferença de desempenho cresceu.
 
 ## O que o painel mostra
@@ -52,6 +57,14 @@ Filtros: rede (pública ou privada) e região do curso.
   - 2024 foi uma edição experimental, com TRI e sem conceito. Em 2025 a prova passou a ser a da Prova Nacional Docente, também com TRI.
   - Para comparar as duas fases, o painel usa a diferença padronizada (d de Cohen).
 - **Perfil:** os itens do questionário mudam entre edições. Cada indicador usa a pergunta equivalente de cada ano; o mapeamento está em `scripts/extrai_enade.py` e os textos das perguntas em `dados/questionario_itens_por_edicao.txt`.
+
+## Auditoria estatística
+
+- **Ausência desigual:** a EaD tem de 17% a 38% de faltosos, contra 11% a 17% no presencial. O painel testa o sinal das diferenças com limites de Lee (aparar o grupo com menos faltosos até igualar a taxa de presença).
+- **Incerteza:** IC 95% com o curso como conglomerado (variância linearizada da razão).
+- **Cobertura por grupo:** inscritos no ENADE ÷ concluintes EaD do Censo variam de 0,23 (Cogna, com 56% de ausência em 2025) a 3,4 (Yduqs). Resultados por grupo dependem de quem é inscrito e comparece.
+- **Questionário:** "não quero declarar" (cor/raça) e "não sei" (escolaridade da mãe) ficam fora do denominador; a taxa de resposta é menor na EaD.
+- **Falácia ecológica:** só o curso liga os arquivos; relações entre perfil e nota entre cursos não valem para o estudante.
 
 ## Estrutura
 

@@ -105,12 +105,12 @@ details ul{line-height:1.55;max-width:84ch}
     <div class="grid">
       <div class="card">
         <h2>A distância entre EaD e presencial cresceu a cada edição</h2>
-        <p class="note">Diferença de média (EaD − presencial) em desvios-padrão (d de Cohen), para comparar a prova antiga (escala 0–100 clássica) e a nova (TRI). Valores negativos: EaD abaixo do presencial.</p>
+        <p class="note">Diferença de média (EaD − presencial) em desvios-padrão (d de Cohen), para comparar a prova antiga (escala 0–100 clássica) e a nova (TRI). Valores negativos: EaD abaixo do presencial. 2005 e 2008 se baseiam em poucos cursos EaD (4 e 22); em 2005 a diferença não é estatisticamente distinta de zero.</p>
         <div class="chart" id="ch-d"></div>
       </div>
       <div class="card">
         <h2>EaD já é a maioria dos concluintes avaliados</h2>
-        <p class="note">Participação da EaD entre os concluintes presentes com nota válida.</p>
+        <p class="note">Participação da EaD entre os concluintes presentes com nota válida. Em 2005 e 2008 o ENADE cobriu bem menos concluintes EaD do que o Censo registra (e era amostral): esses dois pontos não são comparáveis com os demais.</p>
         <div class="chart" id="ch-share"></div>
       </div>
     </div>
@@ -125,6 +125,12 @@ details ul{line-height:1.55;max-width:84ch}
       <div class="card"><h2>Formação Geral (FG)</h2><div class="chart" id="ch-fg"></div></div>
       <div class="card"><h2>Componente Específico (CE)</h2><div class="chart" id="ch-ce"></div></div>
       <div class="card"><h2>Diferença EaD − presencial (pontos)</h2><p class="note">Barras abaixo de zero: EaD com média menor.</p><div class="chart" id="ch-gap"></div></div>
+    </div>
+    <div class="card">
+      <h2>As diferenças resistem à ausência desigual?</h2>
+      <p class="note">A EaD tem mais faltosos (17% a 38%) que o presencial (11% a 17%). Os limites de Lee recalculam a diferença supondo que os faltosos excedentes estariam no topo ou na base da distribuição. Se o intervalo não cruza zero, o sinal da diferença é robusto à ausência. O IC 95% trata cada curso como conglomerado (relevante para 2005 e 2008, que foram amostrais). Brasil, sem filtros.</p>
+      <div class="ctl"><label for="f-cmp">Comparação<select id="f-cmp"></select></label></div>
+      <div class="tw"><table id="tb-lee"><thead><tr><th>Ano</th><th>Diferença (pontos)</th><th>IC 95% (cursos)</th><th>Válidos A / B (%)</th><th>Limites de Lee</th><th>Leitura</th></tr></thead><tbody></tbody></table></div>
     </div>
     <div class="card">
       <h2>Tabela por edição</h2>
@@ -187,6 +193,7 @@ details ul{line-height:1.55;max-width:84ch}
       <div class="card"><h2>Grupos com mais concluintes avaliados</h2><p class="note">Barra: presentes. Valor: nota média dos concluintes do grupo e, entre parênteses, a diferença para a média da edição.</p><div class="bars" id="bars-grupos"></div></div>
       <div class="card"><h2>Conceito Enade 2025 por grupo (EaD privada)</h2><p class="note">Concluintes no padrão 1 ou acima e cursos com conceito 1 ou 2. Grupos com mais participantes.</p><div class="tw"><table id="tb-conc-g"><thead><tr><th data-k="grupo" class="tx">Grupo</th><th data-k="cursos">Cursos</th><th data-k="part">Participantes</th><th data-k="p">% no padrão 1+</th><th data-k="c12">% cursos 1–2</th></tr></thead><tbody></tbody></table></div></div>
     </div>
+    <div class="card"><h2>Quem o ENADE avalia em cada grupo (EaD privada)</h2><p class="note">Inscritos e presentes no ENADE frente aos concluintes EaD do Censo no mesmo ano. A inscrição inclui quem está perto de concluir, por isso a razão pode passar de 1; valores muito abaixo de 1, ou ausência alta, indicam que o resultado do grupo representa só parte dos seus formandos. Disponível para 2021 e 2025.</p><div class="tw"><table id="tb-cob"><thead><tr><th class="tx">Grupo</th><th>Concluintes EaD (Censo)</th><th>Inscritos ENADE</th><th>Presentes</th><th>Inscritos ÷ concluintes</th><th>Ausência</th></tr></thead><tbody></tbody></table></div></div>
     <div class="card"><h2>Cursos da edição</h2><p class="note">Clique no cabeçalho para ordenar.</p><div class="tw"><table id="tb-cursos"><thead><tr><th data-k="ies_nome" class="tx">IES</th><th data-k="grupo" class="tx">Grupo</th><th data-k="modl" class="tx">Modalidade</th><th data-k="rede" class="tx">Rede</th><th data-k="uf">UF</th><th data-k="pres">Presentes</th><th data-k="nt_ger">Nota geral</th><th data-k="conceito">Conceito 2025</th></tr></thead><tbody></tbody></table></div><p class="note">Os 60 cursos com mais presentes no filtro atual.</p></div>
   </section>
 
@@ -203,12 +210,21 @@ details ul{line-height:1.55;max-width:84ch}
       <li>Nota válida: presença com resultado válido (código 555). Médias ponderadas pelos presentes de cada curso.</li>
       <li>Modalidade: variável oficial a partir de 2011. Em 2005 e 2008, inferida pelo código do curso em edições posteriores do ENADE e no Censo da Educação Superior 2009 (78% e 90% dos presentes identificados).</li>
       <li>Rede pública: categorias federal, estadual, municipal e especial. Região: a do curso no cadastro; na EaD, em geral a da sede.</li>
-      <li>Validação: FG 2021 = 29,0 e CE 2008 (concluintes) = 49,1, iguais aos relatórios de síntese do INEP; FG 2014 = 49,2, idem.</li>
+      <li>Validação: FG 2021 = 29,0 e CE 2008 (concluintes) = 49,1, iguais aos relatórios de síntese do INEP; FG 2014 = 49,2, idem. Entre 4 e 42 presentes por edição com código válido e sem nota ficam de fora.</li>
     </ul></details>
     <details><summary>Comparabilidade</summary><ul>
       <li>2005–2021: prova com FG (25%) e CE (75%), escala 0–100, diferente a cada edição. Comparações válidas dentro de cada ano; tendências de nível entre anos devem ser lidas com cautela.</li>
       <li>2024: Enade das Licenciaturas experimental, com TRI e sem conceito publicado. 2025: instrumento da Prova Nacional Docente, com TRI; conceito pelo percentual de concluintes no padrão 1 de proficiência ou acima.</li>
       <li>Para comparar eras, o painel usa a diferença padronizada (d de Cohen): diferença de médias dividida pelo desvio-padrão combinado das duas modalidades.</li>
+    </ul></details>
+    <details open><summary>Auditoria estatística: vieses e incerteza</summary><ul>
+      <li><b>Ausência desigual:</b> a EaD tem de 17% a 38% de faltosos, contra 11% a 17% no presencial (2011–2025). Notas só existem para presentes; se os faltosos tendem a ter desempenho menor, as médias da EaD ficam infladas e a diferença observada é conservadora. A aba de desempenho traz limites de Lee (aparar a distribuição do grupo com menos faltosos até igualar a taxa de presença) para testar se o sinal da diferença resiste.</li>
+      <li><b>Incerteza:</b> IC 95% com o curso como conglomerado (variância linearizada da razão). Para os anos censitários, mede a variação entre cursos; para 2005 e 2008, também o erro amostral.</li>
+      <li><b>2005 e 2008:</b> poucos cursos EaD avaliados (4 e 22), modalidade inferida e ausentes com peso zero. A participação da EaD nesses anos não é comparável com o Censo.</li>
+      <li><b>Composição de rede:</b> a diferença EaD × presencial no total mistura modalidade e rede; a comparação dentro da rede privada é mais adequada para a tese.</li>
+      <li><b>Cobertura por grupo:</b> inscritos no ENADE frente aos concluintes do Censo variam de 0,2 a mais de 3 entre grandes grupos; resultados por grupo dependem de quem é inscrito e de quem comparece.</li>
+      <li><b>Questionário:</b> "não quero declarar" (cor/raça) e "não sei" (escolaridade da mãe) ficam fora do denominador. Os indicadores de perfil usam todos os inscritos que responderam, e a taxa de resposta é menor na EaD (72% a 87%) do que no presencial (86% a 92%).</li>
+      <li><b>Falácia ecológica:</b> como só o curso liga os arquivos, relações entre perfil e nota medidas entre cursos não valem para o estudante individual.</li>
     </ul></details>
     <details><summary>Indicadores de perfil</summary><ul>
       <li>Pretos, pardos e indígenas; mãe com no máximo o ensino fundamental; ensino médio todo em escola pública (até 2021); renda familiar de até cerca de 3 salários mínimos (até 3 SM em 2005–2008; até 1,5 + 1,5–3 SM depois); trabalha durante o curso (a partir de 2011); estuda no máximo 2–3 horas por semana fora da aula; ensino médio no Curso Normal/magistério (até 2021); escolheu o curso por ser a distância (2014–2021); pretende exercer o magistério como atuação principal (2024–2025); avaliação média do curso (itens 27–68, escala 1–6, 2014–2021).</li>
@@ -232,7 +248,8 @@ const IND = [
   ['mae_fund', 'Mãe com até o ensino fundamental', '%'], ['em_publica', 'Ensino médio todo em escola pública', '%'], ['renda_3sm', 'Renda familiar até cerca de 3 SM', '%'],
   ['trabalha', 'Trabalha durante o curso', '%'], ['estudo_pouco', 'Estuda até 2–3 h por semana fora da aula', '%'], ['em_normal', 'Ensino médio no Curso Normal (magistério)', '%'],
   ['escolha_ead', 'Escolheu o curso por ser a distância', '%'], ['magisterio', 'Pretende exercer o magistério como atuação principal', '%'], ['aval', 'Avaliação média do curso (1–6)', 'n']];
-let AG, CU, CC;
+let AG, CU, CC, LM, CB;
+const numKeep = ['comparacao'];
 
 const filt = r => (!S.rede || r.rede === S.rede) && (!S.reg || r.regiao === S.reg);
 function sum(rows) {
@@ -328,7 +345,7 @@ function drawSintese() {
   lines(document.getElementById('ch-share'), yrs, [{n: 'EaD', c: COL.EaD, v: yrs.map(y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; })}], {fmt: v => F.i(v) + '%', min: 0, max: 100, aria: 'Participação da EaD entre os concluintes avaliados'});
   const dl = ds.at(-1), d0 = ds[0];
   const shr = y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; };
-  const y0 = yrs.find(y => ds[yrs.indexOf(y)] != null); const dd0 = ds[yrs.indexOf(y0)];
+  const y0 = 2011; const dd0 = ds[yrs.indexOf(y0)];
   if (!e || !p) { document.getElementById('lede').textContent = 'Sem dados de 2025 para o filtro escolhido.'; return; }
   document.getElementById('lede').textContent = `Em 2025, os concluintes de Pedagogia a distância tiveram nota média ${F.d1(Math.abs(mean(e, 'nt_ger') - mean(p, 'nt_ger')))} pontos abaixo dos presenciais, uma diferença de ${F.d2(Math.abs(dl))} desvio-padrão, contra ${F.d2(Math.abs(dd0))} em ${y0}. A EaD passou de ${F.p(shr(y0))} para ${F.p(shr(2025))} dos avaliados no mesmo período.`;
 }
@@ -339,6 +356,10 @@ function drawHistorico() {
   lines(document.getElementById('ch-fg'), y, s('nt_fg'), {min: 0, fmt: F.d1, aria: 'Formação Geral por modalidade'});
   lines(document.getElementById('ch-ce'), y, s('nt_ce'), {min: 0, fmt: F.d1, aria: 'Componente Específico por modalidade'});
   barsSigned(document.getElementById('ch-gap'), y, y.map(a => { const e = mean(g[a + '|EaD'], 'nt_ger'), p = mean(g[a + '|Presencial'], 'nt_ger'); return e != null && p != null ? e - p : null; }), {aria: 'Diferença EaD menos presencial em pontos', color: p => p.v < 0 ? 'var(--bad)' : 'var(--good)'});
+  const lr = LM.filter(r => r.comparacao === S.cmp);
+  table(document.querySelector('#tb-lee tbody'), lr, [[r => r.ano], [r => F.sg(r.gap)], [r => `${F.sg(r.ic_inf)} a ${F.sg(r.ic_sup)}`], [r => r.valido_a == null ? '—' : `${F.d1(r.valido_a)} / ${F.d1(r.valido_b)}`],
+    [r => r.lee_inf == null ? 'não se aplica' : `${F.sg(r.lee_inf)} a ${F.sg(r.lee_sup)}`],
+    [r => { const lo = r.lee_inf ?? r.ic_inf, hi = r.lee_sup ?? r.ic_sup; const base = r.lee_inf == null ? ' (IC; sem dado de ausência)' : ''; return (lo > 0 ? 'A acima de B' : hi < 0 ? 'A abaixo de B' : 'Inconclusivo') + base; }, 1]]);
   table(document.querySelector('#tb-hist tbody'), y.map(a => ({a, e: g[a + '|EaD'], p: g[a + '|Presencial']})), [
     [r => r.a], [r => F.i(r.e?.pres)], [r => F.i(r.p?.pres)], [r => F.d1(mean(r.e, 'nt_ger'))], [r => F.d1(mean(r.p, 'nt_ger'))], [r => F.d1(mean(r.e, 'nt_fg'))], [r => F.d1(mean(r.p, 'nt_fg'))],
     [r => F.d1(mean(r.e, 'nt_ce'))], [r => F.d1(mean(r.p, 'nt_ce'))], [r => F.d2(dCohen(r.e, r.p))]]);
@@ -355,7 +376,7 @@ function drawNova() {
   svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('class', 'tick').attr('x', mg.l - 6).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(F.i);
   svg.append('g').selectAll('rect').data(data.filter(d => d.v != null)).join('rect').attr('x', d => x0(d.lab) + x1(d.m)).attr('width', x1.bandwidth()).attr('y', d => y(d.v)).attr('height', d => y(0) - y(d.v)).attr('fill', d => COL[d.m]).append('title').text(d => `${d.lab}, ${d.m}: ${F.d1(d.v)}`);
   svg.append('g').selectAll('text').data(data.filter(d => d.v != null)).join('text').attr('class', 'tick').attr('x', d => x0(d.lab) + x1(d.m) + x1.bandwidth() / 2).attr('y', d => y(d.v) - 4).attr('text-anchor', 'middle').style('font-size', '10.5px').text(d => F.i(d.v));
-  svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'tick').attr('x', c => x0(c[2]) + x0.bandwidth() / 2).attr('y', H - 22).attr('text-anchor', 'middle').text(c => c[2].split(' ')[0]);
+  svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'tick').attr('x', c => x0(c[2]) + x0.bandwidth() / 2).attr('y', H - 22).attr('text-anchor', 'middle').text(c => c[2].split(' ')[0] + (c[1] === 'nt_dis' ? ' (0–20)' : ''));
   svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'tick').attr('x', c => x0(c[2]) + x0.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(c => c[0]);
   const cc = CC.filter(r => !S.rede || r.rede === S.rede);
   const grp = [['EaD', 'Privada'], ['EaD', 'Pública'], ['Presencial', 'Privada'], ['Presencial', 'Pública']].filter(([m, r]) => !S.rede || r === S.rede);
@@ -428,6 +449,8 @@ function drawGrupos() {
     .map(([gname, o]) => ({grupo: gname, ...o})).sort((x, y) => y.part - x.part).slice(0, 20);
   G = G.sort((x, y) => S.sortG.d * (typeof x[S.sortG.k] === 'string' ? x[S.sortG.k].localeCompare(y[S.sortG.k]) : x[S.sortG.k] - y[S.sortG.k]));
   table(document.querySelector('#tb-conc-g tbody'), G, [[r => r.grupo, 1], [r => F.i(r.cursos)], [r => F.i(r.part)], [r => F.p(r.p)], [r => F.p(r.c12)]]);
+  const cbr = CB.filter(r => r.ano === a).sort((x, y) => y.conc_censo - x.conc_censo).slice(0, 15);
+  table(document.querySelector('#tb-cob tbody'), cbr.length ? cbr : [{grupo: 'Disponível só para 2021 e 2025'}], [[r => r.grupo, 1], [r => F.i(r.conc_censo)], [r => F.i(r.insc)], [r => F.i(r.pres)], [r => r.conc_censo > 0 ? F.d2(r.insc / r.conc_censo) : '—'], [r => r.insc > 0 ? F.p(100 * (1 - r.pres / r.insc)) : '—']]);
   const rows = cu.slice().sort((x, y) => y.pres - x.pres).slice(0, 60).sort((x, y) => { const k = S.sortC.k; const a1 = x[k], b1 = y[k]; return S.sortC.d * (typeof a1 === 'string' || typeof b1 === 'string' ? String(a1 ?? '').localeCompare(String(b1 ?? '')) : (a1 ?? -1) - (b1 ?? -1)); });
   table(document.querySelector('#tb-cursos tbody'), rows, [[r => r.ies_nome || ('IES ' + r.ies), 1], [r => r.grupo, 1], [r => r.modl, 1], [r => r.rede, 1], [r => UFS[r.uf] || ''], [r => F.i(r.pres)], [r => F.d1(r.nt_ger)], [r => r.conceito || '—']]);
   document.querySelectorAll('#tb-cursos th[data-k]').forEach(t => t.setAttribute('aria-sort', t.dataset.k === S.sortC.k ? (S.sortC.d < 0 ? 'descending' : 'ascending') : 'none'));
@@ -439,31 +462,40 @@ function drawEstrategia() {
   const cc = CC.filter(r => r.conceito !== 'SC'); const c12 = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * x.filter(r => r.conceito === '1' || r.conceito === '2').length / (x.length || 1); };
   const pp = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * d3.sum(x, r => r.n_padrao1) / (d3.sum(x, r => r.n_part) || 1); };
   const I = (y, mo, k) => ind(g[y + '|' + mo], k);
+  const L1 = (c, y) => LM.find(r => r.comparacao === c && r.ano === y) || {};
+  const cg = y => { const r = CB.find(z => z.ano === y && z.grupo === 'Cogna'); return r || {}; };
   const html = `
-  <h2>Análises estratégicas (Brasil, filtros atuais)</h2>
-  <p class="note">Leituras derivadas dos dados do painel. São associações descritivas, não efeitos causais.</p>
-  <h3>1. A expansão da EaD veio acompanhada de uma distância de desempenho crescente</h3>
-  <ul><li>A EaD passou de ${F.p(sh(2005))} dos concluintes avaliados em 2005 para ${F.p(sh(2021))} em 2021 e ${F.p(sh(2025))} em 2025.</li>
-  <li>A diferença padronizada (EaD − presencial) foi de ${F.d2(d(2005))} (2005) para ${F.d2(d(2014))} (2014), ${F.d2(d(2021))} (2021) e ${F.d2(d(2025))} (2025). Na prova antiga, a desvantagem da EaD foi maior no Componente Específico do que na Formação Geral em todas as edições, ou seja, no conteúdo pedagógico próprio do curso.</li></ul>
-  <h3>2. A nova prova acentua a diferença e a torna regulatória</h3>
+  <h2>Análises estratégicas</h2>
+  <p class="note">Leituras derivadas dos dados do painel, revisadas em auditoria estatística. São associações descritivas, não efeitos causais. Diferenças em pontos, limites de Lee e cobertura vêm das tabelas de robustez (Brasil, sem filtros); participações, desvios-padrão, conceitos e perfil seguem os filtros escolhidos.</p>
+  <h3>1. A distância entre EaD e presencial cresceu, e o resultado resiste ao viés de ausência</h3>
+  <ul><li>A EaD respondia por ${F.p(sh(2011))} dos concluintes avaliados em 2011 e por ${F.p(sh(2025))} em 2025 (2005 e 2008 não são comparáveis: o ENADE cobria poucos cursos EaD, só 4 em 2005 e 22 em 2008).</li>
+  <li>A diferença EaD − presencial foi de ${F.sg(L1('EaD × presencial', 2011).gap)} pontos (2011) e ${F.sg(L1('EaD × presencial', 2021).gap)} (2021) na prova antiga, e de ${F.sg(L1('EaD × presencial', 2025).gap)} em 2025. Em desvios-padrão, de ${F.d2(d(2011))} para ${F.d2(d(2021))} e ${F.d2(d(2025))}.</li>
+  <li>A EaD tem mais inscritos sem nota válida, quase todos faltosos (${F.d1(100 - L1('EaD × presencial', 2025).valido_a)}% em 2025, contra ${F.d1(100 - L1('EaD × presencial', 2025).valido_b)}% no presencial). Mesmo nos limites de Lee, que supõem o pior e o melhor caso para os faltosos, a diferença fica abaixo de zero de 2014 a 2025 (2025: ${F.sg(L1('EaD × presencial', 2025).lee_inf)} a ${F.sg(L1('EaD × presencial', 2025).lee_sup)}). Em 2011 o resultado é inconclusivo.</li>
+  <li>Na prova antiga, a desvantagem da EaD foi maior no Componente Específico do que na Formação Geral em todas as edições: o déficit está no conteúdo pedagógico próprio do curso.</li></ul>
+  <h3>2. Parte da distância é composição de rede</h3>
+  <ul><li>O presencial reúne a maior parte da rede pública, que tem notas mais altas. Comparando só a rede privada, a diferença em 2025 é ${F.sg(L1('EaD privada × presencial privada', 2025).gap)} pontos, contra ${F.sg(L1('EaD × presencial', 2025).gap)} no total. Continua robusta (Lee: ${F.sg(L1('EaD privada × presencial privada', 2025).lee_inf)} a ${F.sg(L1('EaD privada × presencial privada', 2025).lee_sup)}), mas é cerca de 40% menor. Para a tese, a comparação relevante é dentro da rede privada.</li></ul>
+  <h3>3. A nova prova torna a diferença regulatória</h3>
   <ul><li>Em 2025, ${F.p(c12('EaD', 'Privada'))} dos cursos EaD privados tiveram conceito 1 ou 2, contra ${F.p(c12('Presencial', 'Privada'))} dos presenciais privados e ${F.p(c12('Presencial', 'Pública'))} dos presenciais públicos.</li>
-  <li>No padrão 1 de proficiência ou acima: ${F.p(pp('EaD', 'Privada'))} dos concluintes EaD privados, ${F.p(pp('Presencial', 'Privada'))} dos presenciais privados, ${F.p(pp('EaD', 'Pública'))} dos EaD públicos e ${F.p(pp('Presencial', 'Pública'))} dos presenciais públicos.</li>
-  <li>Conceitos 1 e 2 sustentam medidas de supervisão. Somado ao Decreto nº 12.456/2025, o resultado de 2025 reforça a pressão regulatória sobre o modelo EaD privado, que concentra a maior parte dos concluintes avaliados.</li></ul>
-  <h3>3. A rede pública a distância destoa da privada</h3>
-  <ul><li>Os cursos EaD públicos (em geral UAB) superam a EaD privada em todas as edições desde 2008 e, em 2025, também os presenciais privados no padrão de proficiência (${F.p(pp('EaD', 'Pública'))} contra ${F.p(pp('Presencial', 'Privada'))}). O formato a distância, por si só, não explica o desempenho; o modelo de oferta pesa.</li></ul>
-  <h3>4. O público da EaD é outro, e isso explica parte da distância</h3>
-  <ul><li>Em 2025, idade média de ${F.d1(I(2025, 'EaD', 'idade'))} anos na EaD contra ${F.d1(I(2025, 'Presencial', 'idade'))} no presencial; ${F.p(I(2025, 'EaD', 'idade30'))} com 30 anos ou mais (presencial: ${F.p(I(2025, 'Presencial', 'idade30'))}).</li>
-  <li>${F.p(I(2025, 'EaD', 'trabalha'))} trabalham durante o curso (presencial: ${F.p(I(2025, 'Presencial', 'trabalha'))}) e ${F.p(I(2025, 'EaD', 'mae_fund'))} têm mãe com no máximo o ensino fundamental (presencial: ${F.p(I(2025, 'Presencial', 'mae_fund'))}).</li>
-  <li>Até 2021, a EaD reunia mais egressos do Curso Normal (${F.p(I(2021, 'EaD', 'em_normal'))} contra ${F.p(I(2021, 'Presencial', 'em_normal'))}), isto é, professores já em exercício buscando a licenciatura.</li>
-  <li>A diferença de perfil é estável ao longo do tempo, mas a diferença de desempenho cresceu: o perfil sozinho não explica a piora relativa. Como os microdados não permitem ligar nota e perfil do mesmo aluno, a decomposição exige dados com identificação (acesso restrito do INEP).</li></ul>
-  <h3>5. Implicações para as estratégias das IES após o Decreto</h3>
-  <ul><li>A migração para o semipresencial não resolve sozinha o problema de desempenho: o que distingue a EaD pública da privada sugere que tutoria, estágio e avaliação pesam mais que o formato.</li>
-  <li>Grupos com muitos cursos de conceito 1–2 enfrentam dois riscos ao mesmo tempo: a regra de formato e a supervisão por resultado. Isso tende a acelerar a concentração em menos polos e menos cursos.</li>
-  <li>Para a tese, o ENADE oferece uma medida de legitimidade técnica por IES e grupo (conceito e proficiência) que pode entrar como moderadora da resposta ao Decreto.</li></ul>`;
+  <li>No padrão 1 de proficiência ou acima, entre os presentes: ${F.p(pp('EaD', 'Privada'))} dos concluintes EaD privados e ${F.p(pp('Presencial', 'Privada'))} dos presenciais privados. Contando os faltosos como abaixo do padrão, a distância aumentaria, porque a EaD falta mais.</li>
+  <li>Conceitos 1 e 2 sustentam medidas de supervisão. Somado ao Decreto nº 12.456/2025, o resultado reforça a pressão regulatória sobre a EaD privada.</li></ul>
+  <h3>4. EaD pública: melhor que a privada, mas sem vantagem robusta sobre o presencial recente</h3>
+  <ul><li>A EaD pública (em geral UAB) supera a EaD privada em todas as edições desde 2008.</li>
+  <li>Frente ao presencial privado, a vantagem da EaD pública é robusta em 2017 e 2021. Em 2024 e 2025 deixa de ser: os inscritos da EaD pública sem nota válida chegaram a ${F.d1(100 - L1('EaD pública × presencial privada', 2025).valido_a)}% e os limites de Lee cruzam zero (${F.sg(L1('EaD pública × presencial privada', 2025).lee_inf)} a ${F.sg(L1('EaD pública × presencial privada', 2025).lee_sup)}). Não é seguro afirmar superioridade no período recente.</li>
+  <li>Mesmo assim, a distância entre a EaD pública e a privada mostra que o formato a distância, por si só, não determina o desempenho: o modelo de oferta pesa.</li></ul>
+  <h3>5. Quem o ENADE avalia varia muito entre grupos</h3>
+  <ul><li>Na Cogna, os inscritos no ENADE 2025 equivalem a ${F.p(cg(2025).conc_censo ? 100 * cg(2025).insc / cg(2025).conc_censo : null)} dos concluintes EaD do Censo, e ${F.p(cg(2025).insc ? 100 * (1 - cg(2025).pres / cg(2025).insc) : null)} dos inscritos faltaram. Em outros grandes grupos, os inscritos superam os concluintes. Resultados por grupo dependem de quem é inscrito e de quem comparece: leia-os junto da tabela de cobertura.</li></ul>
+  <h3>6. Perfil: um público diferente, mas que não explica sozinho a piora relativa</h3>
+  <ul><li>Em 2025 (filtros atuais): idade média de ${F.d1(I(2025, 'EaD', 'idade'))} anos na EaD contra ${F.d1(I(2025, 'Presencial', 'idade'))} no presencial; ${F.p(I(2025, 'EaD', 'idade30'))} com 30 anos ou mais (presencial: ${F.p(I(2025, 'Presencial', 'idade30'))}); ${F.p(I(2025, 'EaD', 'mae_fund'))} com mãe com no máximo o ensino fundamental (presencial: ${F.p(I(2025, 'Presencial', 'mae_fund'))}).</li>
+  <li>A diferença de perfil oscila entre edições sem tendência clara, enquanto a diferença de desempenho cresceu. Como os microdados públicos não ligam nota e perfil do mesmo aluno, separar o efeito do perfil exige os dados de acesso restrito do INEP.</li></ul>
+  <h3>7. Implicações para as estratégias das IES após o Decreto</h3>
+  <ul><li>Migrar para o semipresencial não resolve sozinho o desempenho: tutoria, estágio e avaliação parecem pesar mais que o formato.</li>
+  <li>Grupos com muitos cursos de conceito 1–2 enfrentam dois riscos ao mesmo tempo, a regra de formato e a supervisão por resultado, o que tende a acelerar o fechamento de polos e cursos.</li>
+  <li>Para a tese, conceito e proficiência por IES e grupo podem entrar como medida de legitimidade técnica, moderando a resposta ao Decreto, desde que acompanhados da taxa de cobertura e de ausência.</li></ul>`;
   document.getElementById('achados').innerHTML = html;
 }
 
 /* ---------- controles ---------- */
+const DRAWX = 0;
 const DRAW = {sintese: drawSintese, historico: drawHistorico, nova: drawNova, dist: drawDist, perfil: drawPerfil, grupos: drawGrupos, estrategia: drawEstrategia, metodo: () => {}};
 let cur = 'sintese';
 function render() { DRAW[cur](); }
@@ -480,9 +512,10 @@ document.querySelectorAll('#tb-cursos th[data-k]').forEach(t => { t.tabIndex = 0
 document.querySelectorAll('#tb-conc-g th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortG = {k, d: S.sortG.k === k ? -S.sortG.d : (k === 'grupo' ? 1 : -1)}; render(); }); });
 let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });
 
-const numify = rows => rows.map(r => { const o = {}; for (const k in r) { const v = r[k]; o[k] = v !== '' && !isNaN(+v) && !['modl', 'rede', 'regiao', 'grupo', 'ies_nome', 'tipo', 'conceito', 'uf'].includes(k) ? +v : v; } return o; });
-Promise.all(['data/agregado.csv', 'data/cursos.csv', 'data/conceito_2025.csv'].map(f => fetch(f).then(r => r.text()).then(d3.csvParse))).then(([a, c, k]) => {
-  AG = numify(a); CU = numify(c); CC = numify(k);
+const numify = rows => rows.map(r => { const o = {}; for (const k in r) { const v = r[k]; if (v === '' && ['valido_a', 'valido_b', 'lee_inf', 'lee_sup', 'conceito', 'pct_padrao1', 'n_padrao1', 'nt_fg', 'nt_ce', 'prof'].includes(k)) { o[k] = null; continue; } o[k] = v !== '' && !isNaN(+v) && !['modl', 'rede', 'regiao', 'grupo', 'ies_nome', 'tipo', 'conceito', 'uf', 'comparacao'].includes(k) ? +v : v; } return o; });
+Promise.all(['data/agregado.csv', 'data/cursos.csv', 'data/conceito_2025.csv', 'data/limites.csv', 'data/cobertura_grupos.csv'].map(f => fetch(f).then(r => r.text()).then(d3.csvParse))).then(([a, c, k, l, cb]) => {
+  AG = numify(a); CU = numify(c); CC = numify(k); LM = numify(l); CB = numify(cb);
+  const fc = document.getElementById('f-cmp'); [...new Set(LM.map(r => r.comparacao))].forEach(n => fc.add(new Option(n, n))); fc.addEventListener('change', e => { S.cmp = e.target.value; render(); }); S.cmp = fc.value;
   const h = (location.hash || '').slice(1); open(DRAW[h] ? h : 'sintese');
   if (cur !== 'sintese') drawSintese();
 }).catch(e => { document.getElementById('lede').textContent = 'Não foi possível carregar os dados: ' + e.message; });
