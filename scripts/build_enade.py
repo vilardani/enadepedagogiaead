@@ -59,7 +59,7 @@ K.to_csv(A + r'\cursos.csv', index=False)
 
 # ---------- conceito 2025 (arquivo oficial, todos os cursos) ----------
 cc['modl'] = cc['Modalidade de Ensino'].str.strip()
-cc['rede'] = np.where(cc['Categoria Administrativa ²'].astype(str).str.startswith('Pública'), 'Pública', 'Privada')
+cc['rede'] = np.where(cc['Categoria Administrativa ²'].astype(str).str.startswith(('Pública', 'Especial')), 'Pública', 'Privada')  # Especial = pública, como nos microdados e no Censo
 cc['n_part'] = pd.to_numeric(cc['Nº  de Concluintes Participantes'], errors='coerce')
 cc = cc.merge(ies[['id', 'grupo']].rename(columns={'id': 'Código da IES'}), on='Código da IES', how='left')
 cc['grupo'] = np.where(cc.rede == 'Pública', 'Pública', cc.grupo.fillna(cc['Nome da IES¹'].astype(str).str.title()))

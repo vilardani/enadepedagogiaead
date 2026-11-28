@@ -110,9 +110,9 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 18410,Presencial,Pública,RN,Pública,5,34.0,31.0,0.912
 18414,Presencial,Pública,RN,Pública,5,38.0,37.0,0.974
 18417,Presencial,Pública,RN,Pública,5,29.0,27.0,0.931
-1178271,Presencial,Privada,PE,Pública,1,24.0,9.0,0.375
-1160932,Presencial,Privada,PE,Pública,2,22.0,13.0,0.591
-3664,Presencial,Privada,SC,Pública,4,14.0,12.0,0.857
+1178271,Presencial,Pública,PE,Pública,1,24.0,9.0,0.375
+1160932,Presencial,Pública,PE,Pública,2,22.0,13.0,0.591
+3664,Presencial,Pública,SC,Pública,4,14.0,12.0,0.857
 1595675,EaD,Privada,SC,Fundacao Universidade Para O Desenvolvimento Do Alto Vale Do Itajai - Unidavi -,3,21.0,13.0,0.619
 122910,Presencial,Privada,SC,Fundacao Educacional Da Regiao De Joinville,4,19.0,17.0,0.895
 1484134,EaD,Privada,SC,Fundacao Educacional Da Regiao De Joinville,5,7.0,7.0,1.0
@@ -187,7 +187,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 18284,Presencial,Privada,SP,Instituicao Educacional Professor Pasquale Cascino,2,52.0,28.0,0.538
 1375411,EaD,Privada,SP,Instituicao Educacional Professor Pasquale Cascino,2,229.0,100.0,0.437
 5579,Presencial,Privada,SP,Instituicao Universitaria Moura Lacerda,4,18.0,14.0,0.778
-1525602,Presencial,Privada,SP,Pública,4,15.0,13.0,0.867
+1525602,Presencial,Pública,SP,Pública,4,15.0,13.0,0.867
 5805,Presencial,Privada,SP,Associacao De Ensino Dom Bosco De Monte Aprazivel,2,18.0,10.0,0.556
 5818,Presencial,Privada,RJ,Associacao De Ensino Superior Sao Judas Tadeu,2,9.0,4.0,0.444
 70488,Presencial,Privada,SP,Cruzeiro do Sul Educacional,SC,1.0,,
@@ -296,8 +296,8 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1292694,EaD,Privada,PR,Unipar - Sociedade Empresarial Ltda.,2,94.0,45.0,0.479
 9082,Presencial,Privada,SP,Fundacao Educacional De Ituverava,SC,1.0,,
 150203,EaD,Privada,SP,Fundacao Educacional De Ituverava,2,11.0,5.0,0.455
-1142158,EaD,Privada,SC,Pública,5,5.0,5.0,1.0
-1624256,Presencial,Privada,SC,Pública,2,14.0,8.0,0.571
+1142158,EaD,Pública,SC,Pública,5,5.0,5.0,1.0
+1624256,Presencial,Pública,SC,Pública,2,14.0,8.0,0.571
 9265,Presencial,Privada,RS,Ânima,SC,1.0,,
 1315468,Presencial,Privada,RS,Ânima,SC,,,
 1442120,EaD,Privada,RS,Ânima,3,64.0,41.0,0.641
@@ -425,8 +425,8 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1484437,Presencial,Pública,RS,Pública,5,11.0,10.0,0.909
 1484460,Presencial,Pública,RS,Pública,4,24.0,21.0,0.875
 1487166,Presencial,Pública,RS,Pública,3,10.0,7.0,0.7
-109890,Presencial,Privada,SP,Pública,5,19.0,18.0,0.947
-1341949,EaD,Privada,SP,Pública,4,27.0,21.0,0.778
+109890,Presencial,Pública,SP,Pública,5,19.0,18.0,0.947
+1341949,EaD,Pública,SP,Pública,4,27.0,21.0,0.778
 14698,Presencial,Pública,PR,Pública,4,57.0,48.0,0.842
 15056,Presencial,Pública,PR,Pública,3,53.0,32.0,0.604
 21689,Presencial,Pública,PR,Pública,4,26.0,22.0,0.846
@@ -439,13 +439,13 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 15100,Presencial,Privada,RS,Sociedade Porvir Cientifico,4,91.0,78.0,0.857
 1427360,EaD,Privada,RS,Sociedade Porvir Cientifico,3,63.0,40.0,0.635
 1390285,EaD,Privada,SC,Fundacao Educacional Regional Jaraguaense,4,13.0,10.0,0.769
-1453483,Presencial,Privada,PE,Pública,2,44.0,24.0,0.545
+1453483,Presencial,Pública,PE,Pública,2,44.0,24.0,0.545
 15228,Presencial,Privada,SE,Associacao De Ensino E Cultura Pio Decimo Ltda,2,24.0,14.0,0.583
 1183586,EaD,Privada,RJ,Associacao Salgado De Oliveira De Educacao E Cultura,2,23.0,11.0,0.478
 1452146,EaD,Privada,ES,Sociedade Educacao E Gestao De Excelencia I Vila Velha S.A,4,24.0,19.0,0.792
-64854,Presencial,Privada,SP,Pública,5,23.0,21.0,0.913
-1152586,EaD,Privada,SP,Pública,3,84.0,55.0,0.655
-1321344,EaD,Privada,SP,Pública,5,31.0,28.0,0.903
+64854,Presencial,Pública,SP,Pública,5,23.0,21.0,0.913
+1152586,EaD,Pública,SP,Pública,3,84.0,55.0,0.655
+1321344,EaD,Pública,SP,Pública,5,31.0,28.0,0.903
 15412,Presencial,Pública,BA,Pública,5,63.0,60.0,0.952
 19911,Presencial,Privada,AM,Centro De Ensino Superior Nilton Lins,2,32.0,15.0,0.469
 1495612,EaD,Privada,AM,Centro De Ensino Superior Nilton Lins,3,34.0,25.0,0.735
@@ -454,10 +454,10 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1457107,EaD,Privada,SP,Casa De Nossa Senhora Da Paz Acao Social Franciscana,3,132.0,83.0,0.629
 87280,EaD,Privada,MS,Cogna,2,52.0,27.0,0.519
 91795,EaD,Privada,MS,Unigran Educacional,1,538.0,213.0,0.396
-1333652,Presencial,Privada,PE,Pública,1,21.0,8.0,0.381
+1333652,Presencial,Pública,PE,Pública,1,21.0,8.0,0.381
 94363,EaD,Privada,MG,Instituto Educacional Tecsoma Ltda,1,4.0,0.0,0.0
-1177389,Presencial,Privada,PE,Pública,2,38.0,20.0,0.526
-1258815,Presencial,Privada,PE,Pública,2,22.0,10.0,0.455
+1177389,Presencial,Pública,PE,Pública,2,38.0,20.0,0.526
+1258815,Presencial,Pública,PE,Pública,2,22.0,10.0,0.455
 19039,Presencial,Pública,BA,Pública,4,77.0,66.0,0.857
 19040,Presencial,Pública,BA,Pública,4,39.0,30.0,0.769
 19041,Presencial,Pública,BA,Pública,3,24.0,17.0,0.708
@@ -478,7 +478,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 44076,Presencial,Pública,RO,Pública,3,33.0,22.0,0.667
 62083,Presencial,Pública,RO,Pública,4,40.0,32.0,0.8
 116782,Presencial,Pública,RO,Pública,2,35.0,18.0,0.514
-1216372,Presencial,Privada,PE,Pública,1,9.0,3.0,0.333
+1216372,Presencial,Pública,PE,Pública,1,9.0,3.0,0.333
 55236,Presencial,Privada,RJ,Promind Educacao Internacional Ltda,3,23.0,17.0,0.739
 1598045,EaD,Privada,RJ,Promind Educacao Internacional Ltda,2,13.0,6.0,0.462
 16125,Presencial,Privada,SP,Associacao De Escolas Reunidas Ltda.,3,3.0,2.0,0.667
@@ -505,9 +505,9 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1548309,EaD,Privada,SP,Instituto Santa Teresa,5,5.0,5.0,1.0
 16549,Presencial,Privada,ES,Uniao Social Camiliana,5,12.0,11.0,0.917
 16590,Presencial,Pública,CE,Pública,4,108.0,82.0,0.759
-50891,Presencial,Privada,TO,Pública,3,3.0,2.0,0.667
+50891,Presencial,Pública,TO,Pública,3,3.0,2.0,0.667
 1415477,EaD,Privada,MG,Confraria N. S. Da Piedade Da Paroquia De N. S. Da Piedade De Para De Minas,1,9.0,3.0,0.333
-16655,Presencial,Privada,PE,Pública,4,24.0,18.0,0.75
+16655,Presencial,Pública,PE,Pública,4,24.0,18.0,0.75
 16676,Presencial,Pública,PI,Pública,4,47.0,40.0,0.851
 16689,Presencial,Pública,PI,Pública,2,14.0,8.0,0.571
 20387,Presencial,Pública,PI,Pública,3,20.0,13.0,0.65
@@ -529,7 +529,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1400679,EaD,Privada,RJ,Associacao Carioca De Ensino Superior,3,18.0,13.0,0.722
 17028,Presencial,Privada,PR,Unimeo-Uniao Educacional Do Medio Oeste Paranaense Ltda - Epp,3,12.0,8.0,0.667
 1441028,EaD,Privada,MA,Ceuma-Associacao De Ensino Superior,4,5.0,4.0,0.8
-17098,Presencial,Privada,GO,Pública,3,29.0,19.0,0.655
+17098,Presencial,Pública,GO,Pública,3,29.0,19.0,0.655
 1441704,Presencial,Privada,MG,Instituto Presbiteriano Gammon,5,5.0,5.0,1.0
 1313149,Presencial,Pública,TO,Pública,3,14.0,9.0,0.643
 1575302,Presencial,Pública,TO,Pública,3,15.0,10.0,0.667
@@ -548,7 +548,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1293114,EaD,Privada,SP,Instituto Superior De Educacao Santa Cecilia,2,329.0,152.0,0.462
 17665,Presencial,Privada,SP,Centro De Estudos Unificados Bandeirante,4,12.0,10.0,0.833
 96655,EaD,Privada,SP,Centro De Estudos Unificados Bandeirante,1,444.0,172.0,0.387
-109893,Presencial,Privada,PE,Pública,3,30.0,22.0,0.733
+109893,Presencial,Pública,PE,Pública,3,30.0,22.0,0.733
 101986,Presencial,Pública,RJ,Pública,4,27.0,24.0,0.889
 1465672,EaD,Pública,RJ,Pública,3,209.0,141.0,0.675
 113052,Presencial,Pública,MS,Pública,3,23.0,17.0,0.739
@@ -624,7 +624,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 48831,Presencial,Privada,SP,Sociedade Cultural E Educacional De Itapeva S/S Ltda,4,5.0,4.0,0.8
 48522,Presencial,Privada,SP,Fepec - Fundacao De Ensino E Pesquisa Em Engenharia E Custos Ltda,1,26.0,6.0,0.231
 83040,Presencial,Privada,PR,Faculdades Integradas E Tecnologicas Do Parana Ltda,2,8.0,4.0,0.5
-19823,Presencial,Privada,SP,Pública,4,7.0,6.0,0.857
+19823,Presencial,Pública,SP,Pública,4,7.0,6.0,0.857
 107020,Presencial,Privada,SP,Sociedade Educacional Das Americas S.A.,2,32.0,17.0,0.531
 1190047,EaD,Privada,SP,Sociedade Educacional Das Americas S.A.,2,287.0,125.0,0.436
 1258129,Presencial,Privada,AL,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,1,19.0,4.0,0.211
@@ -645,7 +645,7 @@ curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
 1286097,EaD,Privada,SC,Ânima,2,21.0,12.0,0.571
 1443740,Presencial,Privada,SC,Ânima,5,10.0,10.0,1.0
 20257,Presencial,Privada,SP,Fundacao Educacional Dr Raul Bauab-Jahu,4,16.0,12.0,0.75
-20309,Presencial,Privada,SP,Pública,4,15.0,12.0,0.8
+20309,Presencial,Pública,SP,Pública,4,15.0,12.0,0.8
 1150659,Presencial,Pública,RJ,Pública,4,23.0,19.0,0.826
 1279591,Presencial,Privada,MG,Segoc - Sociedade Educacional Governador Ozanam Coelho Ltda,4,17.0,14.0,0.824
 100510,Presencial,Privada,BA,Fundacao Visconde De Cairu,3,19.0,14.0,0.737

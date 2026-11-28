@@ -460,7 +460,7 @@ function drawEstrategia() {
   const g = byYM(); const d = y => dCohen(g[y + '|EaD'], g[y + '|Presencial']); const m = (y, mo, k = 'nt_ger') => mean(g[y + '|' + mo], k);
   const sh = y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; };
   const cc = CC.filter(r => r.conceito !== 'SC'); const c12 = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * x.filter(r => r.conceito === '1' || r.conceito === '2').length / (x.length || 1); };
-  const pp = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * d3.sum(x, r => r.n_padrao1) / (d3.sum(x, r => r.n_part) || 1); };
+  const pp = (mo, re) => { const x = CC.filter(r => r.modl === mo && r.rede === re && (!S.rede || r.rede === S.rede)); /* todos os participantes, inclusive de cursos sem conceito */ return 100 * d3.sum(x, r => r.n_padrao1) / (d3.sum(x, r => r.n_part) || 1); };
   const I = (y, mo, k) => ind(g[y + '|' + mo], k);
   const L1 = (c, y) => LM.find(r => r.comparacao === c && r.ano === y) || {};
   const cg = y => { const r = CB.find(z => z.ano === y && z.grupo === 'Cogna'); return r || {}; };

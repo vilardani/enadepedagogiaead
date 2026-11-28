@@ -18,7 +18,7 @@ Faz parte de uma pesquisa de doutorado em Administração sobre as respostas das
 2005 e 2008 ficam fora da tabela: o ENADE avaliou poucos cursos EaD (4 e 22), a amostra não é comparável com o Censo e, em 2005, a diferença não é estatisticamente distinta de zero.
 
 - Na prova de 2005 a 2021, a desvantagem da EaD foi maior no Componente Específico do que na Formação Geral em todas as edições.
-- Em 2025, 61% dos cursos EaD privados tiveram conceito 1 ou 2, contra 33% dos presenciais privados e 16% dos presenciais públicos. No padrão 1 de proficiência ou acima ficaram 44% dos concluintes EaD privados e 83% dos presenciais públicos.
+- Em 2025, 62% dos cursos EaD privados tiveram conceito 1 ou 2, contra 33% dos presenciais privados e 17% dos presenciais públicos. No padrão 1 de proficiência ou acima ficaram 44% dos concluintes EaD privados, 64% dos presenciais privados e 82% dos presenciais públicos. A categoria "Especial" conta como rede pública, como no Censo.
 - Parte da distância é composição de rede: só na rede privada, a diferença em 2025 é de −7,6 pontos (−12,7 no total), ainda robusta à ausência.
 - A EaD pública (em geral UAB) supera a EaD privada em todas as edições desde 2008. A vantagem sobre o presencial privado é robusta em 2017 e 2021, mas não em 2024–2025, quando 41% dos inscritos da EaD pública ficaram sem nota válida.
 - O concluinte EaD é mais velho (35,7 contra 29,3 anos em 2025), trabalha mais e tem mães com menos escolaridade. Essa diferença de perfil é estável, enquanto a diferença de desempenho cresceu.
