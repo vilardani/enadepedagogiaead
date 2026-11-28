@@ -1,0 +1,1201 @@
+curso,modl,rede,uf,grupo,conceito,n_part,n_padrao1,pct_padrao1
+6,Presencial,Pública,MT,Pública,5,68.0,64.0,0.941
+105652,EaD,Pública,MT,Pública,2,12.0,5.0,0.417
+150,Presencial,Pública,DF,Pública,5,111.0,107.0,0.964
+163,Presencial,Pública,DF,Pública,5,64.0,62.0,0.969
+112170,EaD,Pública,DF,Pública,3,10.0,6.0,0.6
+315,Presencial,Pública,SE,Pública,5,72.0,67.0,0.931
+95057,Presencial,Pública,SE,Pública,4,41.0,35.0,0.854
+381,Presencial,Pública,AM,Pública,4,84.0,75.0,0.893
+101614,Presencial,Pública,AM,Pública,1,44.0,17.0,0.386
+101639,Presencial,Pública,AM,Pública,3,22.0,16.0,0.727
+112100,Presencial,Pública,AM,Pública,4,29.0,24.0,0.828
+1584443,Presencial,Pública,AM,Pública,4,4.0,3.0,0.75
+33221,Presencial,Pública,PI,Pública,4,33.0,28.0,0.848
+73192,Presencial,Pública,PI,Pública,5,84.0,78.0,0.929
+104726,EaD,Pública,PI,Pública,1,4.0,1.0,0.25
+116642,Presencial,Pública,PI,Pública,4,35.0,27.0,0.771
+1599444,Presencial,Pública,PI,Pública,2,83.0,42.0,0.506
+111504,EaD,Pública,MG,Pública,5,11.0,10.0,0.909
+112606,Presencial,Pública,MG,Pública,4,31.0,27.0,0.871
+109353,EaD,Pública,SP,Pública,4,24.0,20.0,0.833
+115076,Presencial,Pública,SP,Pública,5,66.0,65.0,0.985
+115558,Presencial,Pública,SP,Pública,5,68.0,63.0,0.926
+697,Presencial,Pública,MG,Pública,5,63.0,62.0,0.984
+92260,Presencial,Pública,PR,Pública,4,118.0,106.0,0.898
+850,Presencial,Privada,PR,Associacao Paranaense De Cultura - Apc,5,34.0,33.0,0.971
+1483449,EaD,Privada,PR,Associacao Paranaense De Cultura - Apc,5,54.0,52.0,0.963
+954,Presencial,Privada,PE,Associacao Antonio Vieira,4,128.0,96.0,0.75
+1537933,EaD,Privada,PE,Associacao Antonio Vieira,4,15.0,13.0,0.867
+111450,Presencial,Pública,RS,Pública,5,69.0,66.0,0.957
+71413,EaD,Privada,RS,Fundacao Universidade De Caxias Do Sul,3,41.0,29.0,0.707
+98307,Presencial,Privada,RS,Fundacao Universidade De Caxias Do Sul,4,12.0,9.0,0.75
+98308,Presencial,Privada,RS,Fundacao Universidade De Caxias Do Sul,4,30.0,25.0,0.833
+112239,Presencial,Privada,RS,Associacao Antonio Vieira,4,16.0,13.0,0.813
+1189846,EaD,Privada,RS,Associacao Antonio Vieira,4,37.0,31.0,0.838
+1326,Presencial,Privada,RJ,Associacao Faculdades Catolicas Petropolitanas,4,9.0,8.0,0.889
+1071817,EaD,Privada,RJ,Associacao Faculdades Catolicas Petropolitanas,3,10.0,7.0,0.7
+1435,Presencial,Pública,MG,Pública,4,73.0,64.0,0.877
+103018,Presencial,Pública,MG,Pública,4,69.0,52.0,0.754
+1457529,EaD,Privada,RS,Associacao Pelotense De Assistencia E Cultura,4,10.0,8.0,0.8
+1648,Presencial,Privada,SP,Sociedade Campineira De Educacao E Instrucao,5,33.0,32.0,0.97
+1741,Presencial,Privada,RS,Fundacao Universidade De Passo Fundo,2,13.0,7.0,0.538
+1592788,EaD,Privada,RS,Fundacao Universidade De Passo Fundo,2,20.0,10.0,0.5
+1882,Presencial,Privada,RS,Uniao Brasileira De Educacao E Assistencia,4,118.0,96.0,0.814
+2014,Presencial,Privada,SP,Instituto Presbiteriano Mackenzie,4,21.0,18.0,0.857
+1382642,EaD,Privada,SP,Instituto Presbiteriano Mackenzie,5,132.0,124.0,0.939
+2085,Presencial,Privada,RS,Associacao Pro Ensino Superior Em Novo Hamburgo,5,3.0,3.0,1.0
+1458729,EaD,Privada,RS,Associacao Pro Ensino Superior Em Novo Hamburgo,4,23.0,19.0,0.826
+2110,Presencial,Pública,BA,Pública,5,62.0,58.0,0.935
+2148,Presencial,Privada,MG,Fundacao Comunitaria Tricordiana De Educacao Em Recuperacao Judicial,4,4.0,3.0,0.75
+101350,EaD,Privada,MG,Fundacao Comunitaria Tricordiana De Educacao Em Recuperacao Judicial,2,12.0,6.0,0.5
+2204,Presencial,Pública,CE,Pública,4,18.0,14.0,0.778
+2208,Presencial,Pública,CE,Pública,4,60.0,48.0,0.8
+2211,Presencial,Pública,CE,Pública,4,40.0,35.0,0.875
+2212,Presencial,Pública,CE,Pública,4,76.0,62.0,0.816
+2215,Presencial,Pública,CE,Pública,4,43.0,37.0,0.86
+2216,Presencial,Pública,CE,Pública,5,179.0,168.0,0.939
+2221,Presencial,Pública,CE,Pública,3,8.0,5.0,0.625
+1151646,EaD,Pública,CE,Pública,SC,,,
+1575229,EaD,Privada,MG,Fundacao De Ensino E Tecnologia De Alfenas,2,2.0,1.0,0.5
+83344,Presencial,Pública,BA,Pública,5,164.0,151.0,0.921
+83353,Presencial,Pública,BA,Pública,5,54.0,51.0,0.944
+83356,Presencial,Pública,BA,Pública,3,40.0,28.0,0.7
+83358,Presencial,Pública,BA,Pública,4,58.0,50.0,0.862
+83390,Presencial,Pública,BA,Pública,3,37.0,27.0,0.73
+83392,Presencial,Pública,BA,Pública,5,24.0,22.0,0.917
+83394,Presencial,Pública,BA,Pública,3,25.0,18.0,0.72
+83402,Presencial,Pública,BA,Pública,5,87.0,79.0,0.908
+83404,Presencial,Pública,BA,Pública,3,29.0,18.0,0.621
+83411,Presencial,Pública,BA,Pública,5,23.0,21.0,0.913
+83415,Presencial,Pública,BA,Pública,5,22.0,21.0,0.955
+83417,Presencial,Pública,BA,Pública,3,55.0,38.0,0.691
+85683,Presencial,Pública,BA,Pública,3,23.0,16.0,0.696
+1160471,Presencial,Pública,BA,Pública,2,2.0,1.0,0.5
+1203134,EaD,Pública,BA,Pública,2,74.0,43.0,0.581
+1399011,Presencial,Pública,BA,Pública,4,12.0,9.0,0.75
+5000474,Presencial,Pública,BA,Pública,4,25.0,20.0,0.8
+2529,Presencial,Pública,SC,Pública,4,68.0,60.0,0.882
+1125448,EaD,Pública,SC,Pública,3,34.0,23.0,0.676
+2626,Presencial,Pública,GO,Pública,3,46.0,34.0,0.739
+21799,Presencial,Pública,GO,Pública,3,9.0,6.0,0.667
+21824,Presencial,Pública,GO,Pública,2,25.0,13.0,0.52
+21873,Presencial,Pública,GO,Pública,SC,1.0,,
+21874,Presencial,Pública,GO,Pública,2,19.0,9.0,0.474
+21875,Presencial,Pública,GO,Pública,4,29.0,24.0,0.828
+21880,Presencial,Pública,GO,Pública,2,28.0,14.0,0.5
+21885,Presencial,Pública,GO,Pública,3,28.0,19.0,0.679
+21895,Presencial,Pública,GO,Pública,2,22.0,10.0,0.455
+39269,Presencial,Pública,GO,Pública,2,23.0,13.0,0.565
+39393,Presencial,Pública,GO,Pública,2,17.0,7.0,0.412
+1149137,Presencial,Pública,GO,Pública,3,31.0,20.0,0.645
+1430478,Presencial,Pública,GO,Pública,SC,1.0,,
+1430649,Presencial,Pública,GO,Pública,3,28.0,17.0,0.607
+1453458,EaD,Pública,GO,Pública,SC,1.0,,
+2700,Presencial,Pública,SP,Pública,5,36.0,35.0,0.972
+2716,Presencial,Pública,SP,Pública,5,41.0,39.0,0.951
+2898,Presencial,Pública,SP,Pública,5,111.0,111.0,1.0
+51972,Presencial,Pública,SP,Pública,5,50.0,50.0,1.0
+3132,Presencial,Pública,SP,Pública,4,78.0,69.0,0.885
+3166,Presencial,Pública,SP,Pública,4,69.0,57.0,0.826
+3209,Presencial,Pública,SP,Pública,4,45.0,38.0,0.844
+3214,Presencial,Pública,SP,Pública,5,50.0,48.0,0.96
+61074,Presencial,Pública,SP,Pública,4,43.0,38.0,0.884
+73449,Presencial,Pública,SP,Pública,5,49.0,48.0,0.98
+1333118,EaD,Pública,SP,Pública,3,288.0,199.0,0.691
+3397,Presencial,Pública,PR,Pública,4,27.0,24.0,0.889
+3416,Presencial,Pública,PR,Pública,4,65.0,56.0,0.862
+3536,Presencial,Privada,SP,Fundacao Educacional De Penapolis,3,17.0,11.0,0.647
+3561,Presencial,Pública,RN,Pública,5,107.0,97.0,0.907
+18410,Presencial,Pública,RN,Pública,5,34.0,31.0,0.912
+18414,Presencial,Pública,RN,Pública,5,38.0,37.0,0.974
+18417,Presencial,Pública,RN,Pública,5,29.0,27.0,0.931
+1178271,Presencial,Privada,PE,Pública,1,24.0,9.0,0.375
+1160932,Presencial,Privada,PE,Pública,2,22.0,13.0,0.591
+3664,Presencial,Privada,SC,Pública,4,14.0,12.0,0.857
+1595675,EaD,Privada,SC,Fundacao Universidade Para O Desenvolvimento Do Alto Vale Do Itajai - Unidavi -,3,21.0,13.0,0.619
+122910,Presencial,Privada,SC,Fundacao Educacional Da Regiao De Joinville,4,19.0,17.0,0.895
+1484134,EaD,Privada,SC,Fundacao Educacional Da Regiao De Joinville,5,7.0,7.0,1.0
+3843,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,5,13.0,12.0,0.923
+19407,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,2,19.0,11.0,0.579
+70813,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,4,8.0,7.0,0.875
+150071,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,5,18.0,17.0,0.944
+150072,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,4,10.0,8.0,0.8
+1515754,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,5,3.0,3.0,1.0
+1543038,EaD,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,4,14.0,12.0,0.857
+1613042,Presencial,Privada,SC,Fundacao Universidade Do Oeste De Santa Catarina,4,30.0,23.0,0.767
+121260,EaD,Privada,SC,Fundacao Universidade Do Vale Do Itajai,3,40.0,27.0,0.675
+1445677,Presencial,Privada,SC,Fundacao Universidade Do Vale Do Itajai,3,21.0,15.0,0.714
+19879,Presencial,Privada,SC,Fundacao Educacional De Brusque - Febe,4,13.0,11.0,0.846
+1615488,Presencial,Privada,SC,Fundacao Educacional De Brusque - Febe,4,31.0,27.0,0.871
+4090,Presencial,Pública,CE,Pública,5,30.0,27.0,0.9
+1651038,EaD,Pública,CE,Pública,3,106.0,65.0,0.613
+1671026,Presencial,Pública,CE,Pública,4,20.0,16.0,0.8
+4196,Presencial,Pública,MG,Pública,5,19.0,18.0,0.947
+1190683,EaD,Privada,SP,Associacao Sao Bento De Ensino,1,13.0,5.0,0.385
+1143412,EaD,Privada,SP,Associacao Educacional De Araras,1,26.0,5.0,0.192
+4373,Presencial,Privada,SP,Acao Educacional Claretiana,4,17.0,15.0,0.882
+85058,EaD,Privada,SP,Acao Educacional Claretiana,3,76.0,46.0,0.605
+4401,Presencial,Privada,SP,Instituto Das Apostolas Do Sagrado Coracao De Jesus,3,37.0,27.0,0.73
+1349714,EaD,Privada,SP,Instituto Das Apostolas Do Sagrado Coracao De Jesus,5,4.0,4.0,1.0
+4464,Presencial,Privada,SP,Organizacao Educacional Barao De Maua,5,17.0,17.0,1.0
+1518367,EaD,Privada,SP,Organizacao Educacional Barao De Maua,3,3.0,2.0,0.667
+4502,Presencial,Privada,RJ,Fundacao Educacional Severino Sombra,3,148.0,94.0,0.635
+1472665,Presencial,Privada,RJ,Fundacao Educacional Severino Sombra,3,58.0,40.0,0.69
+4591,Presencial,Privada,MG,Sociedade Educacional Uberabense,5,14.0,13.0,0.929
+110000,EaD,Privada,MG,Sociedade Educacional Uberabense,2,525.0,213.0,0.406
+20298,Presencial,Privada,SP,Sociedade De Educacao E Cultura De Sao Jose Do Rio Preto Ltda.,3,23.0,14.0,0.609
+1259021,EaD,Privada,SP,Sociedade De Educacao E Cultura De Sao Jose Do Rio Preto Ltda.,2,31.0,15.0,0.484
+63726,Presencial,Privada,SP,Fundacao Dom Aguirre,4,29.0,25.0,0.862
+1595699,EaD,Privada,SP,Fundacao Dom Aguirre,3,14.0,10.0,0.714
+1644138,Presencial,Privada,SP,Fundacao Dom Aguirre,5,5.0,5.0,1.0
+1323048,Presencial,Privada,RJ,Sociedade Civil Conservatorio Brasileiro De Musica,2,10.0,5.0,0.5
+4838,Presencial,Privada,PE,Centro Brasileiro De Profissionalizacao Empresarial Ltda,5,4.0,4.0,1.0
+4848,Presencial,Privada,PE,Congregacao De Santa Doroteia Do Brasil,4,42.0,36.0,0.857
+4865,Presencial,Privada,SP,Fundacao Sao Paulo,5,23.0,22.0,0.957
+1520277,EaD,Privada,SP,Febasp Ltda,3,5.0,3.0,0.6
+21913,Presencial,Privada,RJ,Yduqs,3,15.0,9.0,0.6
+21921,Presencial,Privada,RJ,Yduqs,2,22.0,12.0,0.545
+41240,Presencial,Privada,RJ,Yduqs,3,29.0,21.0,0.724
+41263,Presencial,Privada,RJ,Yduqs,3,23.0,17.0,0.739
+41322,Presencial,Privada,RJ,Yduqs,4,20.0,17.0,0.85
+41505,Presencial,Privada,RJ,Yduqs,3,22.0,15.0,0.682
+49712,Presencial,Privada,RJ,Yduqs,2,9.0,4.0,0.444
+49873,Presencial,Privada,RJ,Yduqs,5,2.0,2.0,1.0
+59402,Presencial,Privada,RJ,Yduqs,SC,1.0,,
+63550,Presencial,Privada,RJ,Yduqs,3,11.0,8.0,0.727
+63558,Presencial,Privada,RJ,Yduqs,5,11.0,10.0,0.909
+69386,Presencial,Privada,RJ,Yduqs,4,6.0,5.0,0.833
+73064,Presencial,Privada,RJ,Yduqs,4,9.0,7.0,0.778
+73131,Presencial,Privada,RJ,Yduqs,4,16.0,13.0,0.813
+1116879,EaD,Privada,RJ,Yduqs,2,2626.0,1512.0,0.576
+1116904,Presencial,Privada,RJ,Yduqs,4,8.0,6.0,0.75
+1355582,Presencial,Privada,RJ,Yduqs,2,10.0,5.0,0.5
+1363957,Presencial,Privada,RJ,Yduqs,1,7.0,2.0,0.286
+1367365,Presencial,Privada,RJ,Yduqs,SC,,,
+1486723,Presencial,Privada,RJ,Yduqs,5,22.0,21.0,0.955
+5071,Presencial,Privada,RJ,Grupo Antares Educacional S.A.,4,5.0,4.0,0.8
+49033,Presencial,Privada,RJ,Grupo Antares Educacional S.A.,5,2.0,2.0,1.0
+1313000,EaD,Privada,RJ,Grupo Antares Educacional S.A.,4,54.0,46.0,0.852
+96771,Presencial,Privada,MG,Fundacao Educandario Santarritense,5,6.0,6.0,1.0
+5119,Presencial,Privada,SP,Instituto Metodista De Ensino Superior,4,13.0,10.0,0.769
+92355,EaD,Privada,SP,Instituto Metodista De Ensino Superior,3,25.0,18.0,0.72
+5355,Presencial,Privada,RJ,Fundacao Tecnico Educacional Souza Marques,4,10.0,8.0,0.8
+1415700,EaD,Privada,RJ,Fundacao Tecnico Educacional Souza Marques,4,22.0,17.0,0.773
+5478,Presencial,Privada,SP,Ânima,4,22.0,19.0,0.864
+1546262,EaD,Privada,SP,Ânima,3,71.0,44.0,0.62
+18284,Presencial,Privada,SP,Instituicao Educacional Professor Pasquale Cascino,2,52.0,28.0,0.538
+1375411,EaD,Privada,SP,Instituicao Educacional Professor Pasquale Cascino,2,229.0,100.0,0.437
+5579,Presencial,Privada,SP,Instituicao Universitaria Moura Lacerda,4,18.0,14.0,0.778
+1525602,Presencial,Privada,SP,Pública,4,15.0,13.0,0.867
+5805,Presencial,Privada,SP,Associacao De Ensino Dom Bosco De Monte Aprazivel,2,18.0,10.0,0.556
+5818,Presencial,Privada,RJ,Associacao De Ensino Superior Sao Judas Tadeu,2,9.0,4.0,0.444
+70488,Presencial,Privada,SP,Cruzeiro do Sul Educacional,SC,1.0,,
+70492,Presencial,Privada,SP,Cruzeiro do Sul Educacional,2,9.0,5.0,0.556
+1258528,EaD,Privada,SP,Cruzeiro do Sul Educacional,2,4622.0,1894.0,0.41
+1497563,Presencial,Privada,SP,Cruzeiro do Sul Educacional,SC,1.0,,
+5882,Presencial,Privada,SP,Fundacao Educacional De Votuporanga,4,9.0,8.0,0.889
+5949,Presencial,Privada,SP,Sociedade Visconde De S Leopoldo,4,58.0,50.0,0.862
+1606210,EaD,Privada,SP,Sociedade Visconde De S Leopoldo,4,25.0,19.0,0.76
+6025,Presencial,Privada,SP,Fundacao Educacional Joao Ramalho,4,34.0,29.0,0.853
+6159,Presencial,Privada,SP,Cogna,4,14.0,11.0,0.786
+1519062,EaD,Privada,SP,Cogna,2,220.0,108.0,0.491
+81548,Presencial,Privada,SP,Fundacao Instituto De Ensino Para Osasco,3,6.0,4.0,0.667
+6330,Presencial,Privada,SP,Associacao Educativa Campos Salles,3,38.0,26.0,0.684
+1547366,EaD,Privada,SP,Fundacao Educacional Miguel Mofarrej,4,9.0,7.0,0.778
+6478,Presencial,Privada,SP,Associacao Prudentina De Educacao E Cultura Apec,5,17.0,16.0,0.941
+1352554,EaD,Privada,SP,Associacao Prudentina De Educacao E Cultura Apec,2,54.0,28.0,0.519
+6568,Presencial,Privada,SP,Fundacao Valeparaibana De Ensino,5,14.0,14.0,1.0
+114044,Presencial,Privada,RJ,Sociedade Unificada De Ensino Augusto Motta,3,15.0,9.0,0.6
+1438997,EaD,Privada,RJ,Sociedade Unificada De Ensino Augusto Motta,3,93.0,57.0,0.613
+32470,Presencial,Privada,RS,Sociedade Educacional Tres De Maio,5,7.0,7.0,1.0
+6750,Presencial,Privada,RS,Associacao Pro Ensino Em Santa Cruz Do Sul,3,16.0,11.0,0.688
+1457080,EaD,Privada,RS,Associacao Pro Ensino Em Santa Cruz Do Sul,4,5.0,4.0,0.8
+1577558,EaD,Privada,RS,Fundacao Attila Taborda,3,3.0,2.0,0.667
+19234,Presencial,Privada,PR,Cogna,4,8.0,7.0,0.875
+89380,EaD,Privada,PR,Cogna,1,2963.0,1030.0,0.348
+102029,Presencial,Privada,PR,Cogna,SC,,,
+87464,Presencial,Privada,MG,Fundacao Presidente Antonio Carlos,4,8.0,7.0,0.875
+1591657,EaD,Privada,MG,Fundacao Presidente Antonio Carlos,3,17.0,11.0,0.647
+102176,Presencial,Privada,SP,Grupo Uninove,2,167.0,93.0,0.557
+107380,Presencial,Privada,SP,Grupo Uninove,2,35.0,16.0,0.457
+107383,Presencial,Privada,SP,Grupo Uninove,2,44.0,23.0,0.523
+112052,Presencial,Privada,SP,Grupo Uninove,1,140.0,53.0,0.379
+113025,EaD,Privada,SP,Grupo Uninove,1,4144.0,1120.0,0.27
+1279605,Presencial,Privada,SP,Grupo Uninove,2,73.0,39.0,0.534
+1204294,EaD,Privada,SP,Ceisp Servicos Educacionais Ltda,3,11.0,8.0,0.727
+7304,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),4,19.0,17.0,0.895
+19534,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),4,49.0,41.0,0.837
+38807,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),SC,1.0,,
+59628,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),4,13.0,10.0,0.769
+59988,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),SC,1.0,,
+59993,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),3,25.0,17.0,0.68
+60266,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),SC,,,
+62458,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),SC,1.0,,
+75203,Presencial,Privada,SP,Grupo UNIP (Assupero/Assobes),3,21.0,14.0,0.667
+100305,EaD,Privada,SP,Grupo UNIP (Assupero/Assobes),2,2278.0,993.0,0.436
+19300,Presencial,Privada,RJ,Associacao De Ensino Superior De Nova Iguacu,2,206.0,119.0,0.578
+1597017,EaD,Privada,RJ,Associacao De Ensino Superior De Nova Iguacu,3,7.0,5.0,0.714
+7500,Presencial,Privada,MG,Sociedade Mineira De Cultura,5,32.0,30.0,0.938
+1596054,EaD,Privada,MG,Sociedade Mineira De Cultura,4,25.0,22.0,0.88
+123284,EaD,Privada,MG,Yduqs,4,26.0,21.0,0.808
+72947,Presencial,Privada,MG,Ânima,4,13.0,11.0,0.846
+1342870,EaD,Privada,MG,Ânima,4,66.0,50.0,0.758
+1364633,Presencial,Privada,MG,Ânima,4,12.0,10.0,0.833
+1405026,Presencial,Privada,MG,Ânima,4,4.0,3.0,0.75
+1520540,Presencial,Privada,MG,Ânima,3,6.0,4.0,0.667
+1443184,Presencial,Privada,MG,Ânima,4,9.0,8.0,0.889
+1488085,EaD,Privada,PB,Cruzeiro do Sul Educacional,2,106.0,49.0,0.462
+7709,Presencial,Privada,PR,Set Sociedade Civil Educacional Tuiuti Limitada,2,17.0,9.0,0.529
+110846,Presencial,Pública,MG,Pública,5,40.0,36.0,0.9
+110854,Presencial,Pública,MG,Pública,5,11.0,10.0,0.909
+110860,Presencial,Pública,MG,Pública,1,9.0,3.0,0.333
+110870,Presencial,Pública,MG,Pública,2,11.0,5.0,0.455
+110876,Presencial,Pública,MG,Pública,4,6.0,5.0,0.833
+110882,Presencial,Pública,MG,Pública,5,23.0,21.0,0.913
+110888,Presencial,Pública,MG,Pública,4,20.0,15.0,0.75
+110900,Presencial,Pública,MG,Pública,3,9.0,6.0,0.667
+7944,Presencial,Privada,SP,Faculdades Metropolitanas Unidas Educacionais Ltda.,4,35.0,28.0,0.8
+1321506,EaD,Privada,SP,Faculdades Metropolitanas Unidas Educacionais Ltda.,2,217.0,91.0,0.419
+94994,EaD,Privada,SP,Obras Sociais E Educacionais De Luz,2,430.0,196.0,0.456
+98301,Presencial,Privada,SP,Obras Sociais E Educacionais De Luz,3,43.0,29.0,0.674
+103112,Presencial,Privada,SP,Cogna,SC,,,
+1166455,Presencial,Privada,SP,Cogna,4,25.0,19.0,0.76
+1166499,Presencial,Privada,SP,Cogna,SC,1.0,,
+110861,Presencial,Privada,PA,Ser Educacional,4,17.0,14.0,0.824
+1331875,Presencial,Privada,PA,Ser Educacional,3,63.0,46.0,0.73
+1422098,EaD,Privada,PA,Ser Educacional,1,359.0,100.0,0.279
+90414,Presencial,Privada,GO,Associacao Educativa Evangelica,3,29.0,20.0,0.69
+1451964,EaD,Privada,GO,Associacao Educativa Evangelica,2,22.0,10.0,0.455
+97507,EaD,Privada,BA,Ânima,2,130.0,57.0,0.438
+1385788,Presencial,Privada,BA,Ânima,SC,,,
+1483522,Presencial,Privada,BA,Ânima,3,5.0,3.0,0.6
+73267,Presencial,Privada,GO,Sociedade Anhanguera De Ensino Ltda,3,22.0,16.0,0.727
+1491647,EaD,Privada,GO,Sociedade Anhanguera De Ensino Ltda,2,44.0,19.0,0.432
+8160,Presencial,Privada,MS,Missao Salesiana De Mato Grosso,4,8.0,7.0,0.875
+1358040,EaD,Privada,MS,Missao Salesiana De Mato Grosso,4,24.0,18.0,0.75
+121222,EaD,Privada,SE,Sociedade De Educacao Tiradentes S.A,1,285.0,102.0,0.358
+1485527,EaD,Privada,DF,Centro De Ensino Unificado De Brasilia Ceub,5,14.0,13.0,0.929
+8337,Presencial,Privada,DF,Uniao Brasileira De Educacao Catolica,3,41.0,30.0,0.732
+103866,EaD,Privada,DF,Uniao Brasileira De Educacao Catolica,3,63.0,44.0,0.698
+1458371,Presencial,Privada,DF,Uniao Brasileira De Educacao Catolica,2,32.0,17.0,0.531
+8425,Presencial,Pública,PE,Pública,5,38.0,35.0,0.921
+8439,Presencial,Pública,PE,Pública,4,40.0,33.0,0.825
+103494,Presencial,Pública,PE,Pública,5,61.0,55.0,0.902
+102869,Presencial,Privada,SP,Cruzeiro do Sul Educacional,2,14.0,7.0,0.5
+103338,EaD,Privada,SP,Cruzeiro do Sul Educacional,1,3424.0,1293.0,0.378
+1484100,EaD,Privada,SP,Associacao De Ensino De Marilia Ltda,2,229.0,104.0,0.454
+8788,Presencial,Privada,RS,Fundacao Regional Integrada,2,18.0,10.0,0.556
+8803,Presencial,Privada,RS,Fundacao Regional Integrada,5,2.0,2.0,1.0
+1457368,EaD,Privada,RS,Fundacao Regional Integrada,5,6.0,6.0,1.0
+102532,Presencial,Privada,RS,Soc Carit E Lit Sao Francisco De Assis Zona Norte,SC,1.0,,
+1330872,EaD,Privada,PR,Instituto Filadelfia De Londrina,2,58.0,30.0,0.517
+9001,Presencial,Privada,MG,Associacao Santa Marcelina,5,15.0,14.0,0.933
+103038,Presencial,Privada,PR,Unipar - Sociedade Empresarial Ltda.,4,13.0,10.0,0.769
+103046,Presencial,Privada,PR,Unipar - Sociedade Empresarial Ltda.,1,19.0,7.0,0.368
+1292694,EaD,Privada,PR,Unipar - Sociedade Empresarial Ltda.,2,94.0,45.0,0.479
+9082,Presencial,Privada,SP,Fundacao Educacional De Ituverava,SC,1.0,,
+150203,EaD,Privada,SP,Fundacao Educacional De Ituverava,2,11.0,5.0,0.455
+1142158,EaD,Privada,SC,Pública,5,5.0,5.0,1.0
+1624256,Presencial,Privada,SC,Pública,2,14.0,8.0,0.571
+9265,Presencial,Privada,RS,Ânima,SC,1.0,,
+1315468,Presencial,Privada,RS,Ânima,SC,,,
+1442120,EaD,Privada,RS,Ânima,3,64.0,41.0,0.641
+97851,EaD,Privada,RS,Aelbra Educacao Superior - Graduacao E Pos-Graduacao S.A. Em Recuperacao Judicial,2,144.0,86.0,0.597
+9422,Presencial,Privada,PA,Aelbra Educacao Superior - Graduacao E Pos-Graduacao S.A. Em Recuperacao Judicial,4,9.0,7.0,0.778
+9466,Presencial,Privada,SP,Instituto Santanense De Ensino Superior,SC,1.0,,
+1465718,EaD,Privada,SP,Instituto Santanense De Ensino Superior,2,2.0,1.0,0.5
+9535,Presencial,Privada,SP,Associacao De Ensino Imperium,3,8.0,5.0,0.625
+9642,Presencial,Privada,SP,Ânima,5,10.0,9.0,0.9
+102828,Presencial,Privada,SP,Ânima,3,11.0,7.0,0.636
+1151679,EaD,Privada,SP,Ânima,2,673.0,355.0,0.527
+1327335,EaD,Privada,RJ,Afya (Unigranrio/IBES),3,121.0,80.0,0.661
+9765,Presencial,Privada,RJ,Associacao Educacional Dom Bosco,2,19.0,11.0,0.579
+9816,Presencial,Privada,SP,Sociedade Paulista De Ensino E Pesquisa S/S Ltda,3,46.0,31.0,0.674
+1404979,EaD,Privada,SP,Sociedade Paulista De Ensino E Pesquisa S/S Ltda,1,104.0,36.0,0.346
+102012,Presencial,Privada,SC,Fundacao Educacional De Criciuma,4,37.0,33.0,0.892
+1516680,EaD,Privada,SC,Fundacao Educacional De Criciuma,2,53.0,28.0,0.528
+10002,Presencial,Privada,RJ,Fundacao Educacional D Andre Arcoverde,5,10.0,10.0,1.0
+1337054,EaD,Privada,RJ,Fundacao Educacional D Andre Arcoverde,3,41.0,30.0,0.732
+10022,Presencial,Privada,SP,Associacao Amparo Aos Praianos Do Guaruja,2,14.0,7.0,0.5
+1599747,EaD,Privada,SP,Associacao Amparo Aos Praianos Do Guaruja,SC,1.0,,
+95205,EaD,Privada,SC,Fundacao Universidade Do Sul De Santa Catarina-Unisul,3,28.0,20.0,0.714
+112248,Presencial,Privada,SC,Fundacao Universidade Do Sul De Santa Catarina-Unisul,3,10.0,7.0,0.7
+95295,EaD,Privada,SP,Cruzeiro do Sul Educacional,1,2520.0,875.0,0.347
+10240,Presencial,Privada,SP,Ânima,4,16.0,14.0,0.875
+1454674,EaD,Privada,SP,Ânima,5,2.0,2.0,1.0
+98229,Presencial,Privada,MG,Fundacao Percival Farquhar,3,21.0,15.0,0.714
+1525260,EaD,Privada,RJ,Sobeu - Associacao Barramansense De Ensino,2,5.0,2.0,0.4
+1563008,EaD,Privada,RJ,Cogna,1,140.0,45.0,0.321
+10462,Presencial,Privada,SP,Associacao Jaboticabalense De Educacao E Cultura,2,38.0,20.0,0.526
+1331212,EaD,Privada,SP,Associacao Jaboticabalense De Educacao E Cultura,2,32.0,18.0,0.563
+1116091,Presencial,Privada,DF,Centro De Ensino Unificado Do Distrito Federal Ltda,4,12.0,9.0,0.75
+10499,Presencial,Privada,BA,Associacao Universitaria E Cultural Da Bahia,3,3.0,2.0,0.667
+1486945,EaD,Privada,BA,Associacao Universitaria E Cultural Da Bahia,3,11.0,7.0,0.636
+97882,Presencial,Privada,SP,Organizacao Mogiana De Educacao E Cultura Sociedade Simples Limitada,5,34.0,31.0,0.912
+1331229,EaD,Privada,SP,Organizacao Mogiana De Educacao E Cultura Sociedade Simples Limitada,3,20.0,14.0,0.7
+1341058,Presencial,Privada,RJ,Instituto Superior De Ensino Celso Lisboa,2,48.0,25.0,0.521
+1466610,EaD,Privada,RJ,Instituto Superior De Ensino Celso Lisboa,3,60.0,39.0,0.65
+10738,Presencial,Privada,SP,Cruzeiro do Sul Educacional,5,2.0,2.0,1.0
+117588,EaD,Privada,SP,Cruzeiro do Sul Educacional,1,395.0,138.0,0.349
+10793,Presencial,Privada,GO,Sociedade Goiana De Cultura,4,28.0,22.0,0.786
+1527404,EaD,Privada,GO,Sociedade Goiana De Cultura,4,21.0,16.0,0.762
+10861,Presencial,Privada,RJ,Faculdades Catolicas,4,19.0,17.0,0.895
+100298,Presencial,Privada,RS,Fundacao De Integracao  Desenvolvimento E Educacao Do Noroeste Do Estado Do Rio Grande Do Sul - Fide,3,3.0,2.0,0.667
+1497313,EaD,Privada,RS,Fundacao De Integracao  Desenvolvimento E Educacao Do Noroeste Do Estado Do Rio Grande Do Sul - Fide,5,10.0,9.0,0.9
+11231,Presencial,Privada,SP,Fundacao Sao Paulo,5,22.0,21.0,0.955
+11314,Presencial,Pública,RJ,Pública,4,106.0,89.0,0.84
+19565,Presencial,Pública,RJ,Pública,4,107.0,90.0,0.841
+71247,EaD,Pública,RJ,Pública,4,276.0,233.0,0.844
+83160,Presencial,Pública,RJ,Pública,4,204.0,182.0,0.892
+11432,Presencial,Pública,MA,Pública,5,86.0,82.0,0.953
+11449,Presencial,Pública,MA,Pública,4,60.0,52.0,0.867
+11456,Presencial,Pública,MA,Pública,2,24.0,14.0,0.583
+1153620,EaD,Pública,MA,Pública,3,64.0,45.0,0.703
+11535,Presencial,Pública,AC,Pública,4,39.0,33.0,0.846
+11548,Presencial,Pública,AC,Pública,4,32.0,26.0,0.813
+11605,Presencial,Pública,PB,Pública,5,86.0,79.0,0.919
+114099,Presencial,Pública,PB,Pública,4,100.0,77.0,0.77
+11893,Presencial,Pública,MA,Pública,4,37.0,29.0,0.784
+19733,Presencial,Pública,MA,Pública,2,41.0,21.0,0.512
+81640,Presencial,Pública,MA,Pública,4,59.0,51.0,0.864
+94821,Presencial,Pública,MA,Pública,4,8.0,7.0,0.875
+1404084,Presencial,Pública,MA,Pública,3,3.0,2.0,0.667
+1404086,Presencial,Pública,MA,Pública,2,22.0,13.0,0.591
+1404271,Presencial,Pública,MA,Pública,4,4.0,3.0,0.75
+1442026,Presencial,Pública,MA,Pública,SC,1.0,,
+11996,Presencial,Pública,PA,Pública,4,280.0,237.0,0.846
+12048,Presencial,Pública,PA,Pública,4,51.0,41.0,0.804
+12061,Presencial,Pública,PA,Pública,4,75.0,63.0,0.84
+12069,Presencial,Pública,PA,Pública,4,122.0,102.0,0.836
+12085,Presencial,Pública,PA,Pública,5,63.0,57.0,0.905
+12111,Presencial,Pública,PA,Pública,4,42.0,36.0,0.857
+38276,Presencial,Pública,PA,Pública,4,111.0,87.0,0.784
+12353,Presencial,Pública,RN,Pública,5,46.0,43.0,0.935
+20938,Presencial,Pública,RN,Pública,5,168.0,166.0,0.988
+1193519,EaD,Pública,RN,Pública,4,15.0,12.0,0.8
+12557,Presencial,Pública,PR,Pública,5,148.0,138.0,0.932
+41077,EaD,Pública,PR,Pública,1,5.0,1.0,0.2
+12690,Presencial,Pública,RJ,Pública,5,167.0,155.0,0.928
+12717,Presencial,Pública,RJ,Pública,4,45.0,40.0,0.889
+123704,Presencial,Pública,RJ,Pública,4,53.0,40.0,0.755
+12819,Presencial,Pública,ES,Pública,5,109.0,104.0,0.954
+49010,EaD,Pública,ES,Pública,2,12.0,5.0,0.417
+1278626,Presencial,Pública,ES,Pública,4,34.0,28.0,0.824
+96483,Presencial,Pública,RJ,Pública,5,50.0,47.0,0.94
+97018,Presencial,Pública,RJ,Pública,5,35.0,33.0,0.943
+12973,Presencial,Pública,MG,Pública,5,126.0,123.0,0.976
+13105,Presencial,Pública,MG,Pública,5,61.0,56.0,0.918
+114089,EaD,Pública,MG,Pública,4,18.0,15.0,0.833
+13213,Presencial,Pública,AL,Pública,5,283.0,257.0,0.908
+20558,EaD,Pública,AL,Pública,SC,,,
+1151166,Presencial,Pública,AL,Pública,3,76.0,53.0,0.697
+1151779,Presencial,Pública,AL,Pública,4,53.0,44.0,0.83
+1598354,Presencial,Pública,AL,Pública,2,55.0,22.0,0.4
+13298,Presencial,Pública,BA,Pública,5,77.0,75.0,0.974
+1438321,EaD,Pública,BA,Pública,4,162.0,127.0,0.784
+13418,Presencial,Pública,PB,Pública,5,217.0,200.0,0.922
+107356,Presencial,Pública,PB,Pública,4,44.0,38.0,0.864
+109626,Presencial,Pública,PB,Pública,4,93.0,75.0,0.806
+109950,EaD,Pública,PB,Pública,5,22.0,20.0,0.909
+13580,Presencial,Pública,PE,Pública,5,194.0,189.0,0.974
+101092,Presencial,Pública,PE,Pública,5,62.0,59.0,0.952
+13729,Presencial,Pública,RS,Pública,5,44.0,43.0,0.977
+113347,EaD,Pública,RS,Pública,3,66.0,48.0,0.727
+117717,Presencial,Pública,RS,Pública,5,57.0,53.0,0.93
+121286,Presencial,Pública,RS,Pública,3,19.0,12.0,0.632
+13967,Presencial,Pública,CE,Pública,5,99.0,96.0,0.97
+38273,Presencial,Pública,CE,Pública,5,75.0,72.0,0.96
+21992,Presencial,Pública,GO,Pública,5,107.0,100.0,0.935
+1595700,Presencial,Pública,GO,Pública,5,11.0,10.0,0.909
+14237,Presencial,Pública,SC,Pública,4,86.0,75.0,0.872
+14349,Presencial,Pública,RJ,Pública,5,64.0,62.0,0.969
+91975,Presencial,Pública,PE,Pública,5,27.0,26.0,0.963
+1152584,EaD,Pública,PE,Pública,4,38.0,32.0,0.842
+1383124,Presencial,Pública,RN,Pública,4,47.0,42.0,0.894
+1406118,Presencial,Pública,PA,Pública,5,27.0,25.0,0.926
+101280,Presencial,Pública,SP,Pública,5,101.0,96.0,0.95
+1314420,Presencial,Pública,MG,Pública,4,55.0,49.0,0.891
+96953,Presencial,Pública,MG,Pública,3,36.0,26.0,0.722
+1178745,Presencial,Pública,MG,Pública,3,31.0,23.0,0.742
+1466648,EaD,Pública,MG,Pública,4,30.0,24.0,0.8
+1466075,EaD,Pública,MG,Pública,5,10.0,9.0,0.9
+1496341,EaD,Pública,MA,Pública,SC,1.0,,
+1118531,Presencial,Pública,RS,Pública,4,35.0,29.0,0.829
+1484437,Presencial,Pública,RS,Pública,5,11.0,10.0,0.909
+1484460,Presencial,Pública,RS,Pública,4,24.0,21.0,0.875
+1487166,Presencial,Pública,RS,Pública,3,10.0,7.0,0.7
+109890,Presencial,Privada,SP,Pública,5,19.0,18.0,0.947
+1341949,EaD,Privada,SP,Pública,4,27.0,21.0,0.778
+14698,Presencial,Pública,PR,Pública,4,57.0,48.0,0.842
+15056,Presencial,Pública,PR,Pública,3,53.0,32.0,0.604
+21689,Presencial,Pública,PR,Pública,4,26.0,22.0,0.846
+14875,Presencial,Privada,AL,Fundacao Educacional Jayme De Altavila-Fejal,1,9.0,3.0,0.333
+1524473,EaD,Privada,AL,Fundacao Educacional Jayme De Altavila-Fejal,5,10.0,9.0,0.9
+1126244,EaD,Privada,RS,Campanha Nacional De Escolas Da Comunidade,3,9.0,6.0,0.667
+14987,Presencial,Pública,RS,Pública,5,19.0,19.0,1.0
+113783,Presencial,Pública,RS,Pública,4,32.0,26.0,0.813
+15084,Presencial,Privada,RJ,Fama Consultoria Educacional Ltda,1,9.0,3.0,0.333
+15100,Presencial,Privada,RS,Sociedade Porvir Cientifico,4,91.0,78.0,0.857
+1427360,EaD,Privada,RS,Sociedade Porvir Cientifico,3,63.0,40.0,0.635
+1390285,EaD,Privada,SC,Fundacao Educacional Regional Jaraguaense,4,13.0,10.0,0.769
+1453483,Presencial,Privada,PE,Pública,2,44.0,24.0,0.545
+15228,Presencial,Privada,SE,Associacao De Ensino E Cultura Pio Decimo Ltda,2,24.0,14.0,0.583
+1183586,EaD,Privada,RJ,Associacao Salgado De Oliveira De Educacao E Cultura,2,23.0,11.0,0.478
+1452146,EaD,Privada,ES,Sociedade Educacao E Gestao De Excelencia I Vila Velha S.A,4,24.0,19.0,0.792
+64854,Presencial,Privada,SP,Pública,5,23.0,21.0,0.913
+1152586,EaD,Privada,SP,Pública,3,84.0,55.0,0.655
+1321344,EaD,Privada,SP,Pública,5,31.0,28.0,0.903
+15412,Presencial,Pública,BA,Pública,5,63.0,60.0,0.952
+19911,Presencial,Privada,AM,Centro De Ensino Superior Nilton Lins,2,32.0,15.0,0.469
+1495612,EaD,Privada,AM,Centro De Ensino Superior Nilton Lins,3,34.0,25.0,0.735
+15471,Presencial,Privada,SP,Casa De Nossa Senhora Da Paz Acao Social Franciscana,3,25.0,15.0,0.6
+20704,Presencial,Privada,SP,Casa De Nossa Senhora Da Paz Acao Social Franciscana,5,4.0,4.0,1.0
+1457107,EaD,Privada,SP,Casa De Nossa Senhora Da Paz Acao Social Franciscana,3,132.0,83.0,0.629
+87280,EaD,Privada,MS,Cogna,2,52.0,27.0,0.519
+91795,EaD,Privada,MS,Unigran Educacional,1,538.0,213.0,0.396
+1333652,Presencial,Privada,PE,Pública,1,21.0,8.0,0.381
+94363,EaD,Privada,MG,Instituto Educacional Tecsoma Ltda,1,4.0,0.0,0.0
+1177389,Presencial,Privada,PE,Pública,2,38.0,20.0,0.526
+1258815,Presencial,Privada,PE,Pública,2,22.0,10.0,0.455
+19039,Presencial,Pública,BA,Pública,4,77.0,66.0,0.857
+19040,Presencial,Pública,BA,Pública,4,39.0,30.0,0.769
+19041,Presencial,Pública,BA,Pública,3,24.0,17.0,0.708
+15785,Presencial,Pública,RJ,Pública,5,63.0,58.0,0.921
+57278,EaD,Pública,RJ,Pública,4,211.0,183.0,0.867
+1128934,Presencial,Pública,RJ,Pública,5,57.0,55.0,0.965
+15842,Presencial,Pública,MS,Pública,4,30.0,26.0,0.867
+15851,Presencial,Pública,MS,Pública,4,30.0,23.0,0.767
+15861,Presencial,Pública,MS,Pública,4,18.0,14.0,0.778
+18383,Presencial,Pública,MS,Pública,2,30.0,16.0,0.533
+121798,Presencial,Pública,MS,Pública,1,2.0,0.0,0.0
+1270651,Presencial,Pública,MS,Pública,1,16.0,4.0,0.25
+1292684,Presencial,Pública,MS,Pública,4,30.0,23.0,0.767
+1598848,Presencial,Pública,MS,Pública,2,45.0,26.0,0.578
+16002,Presencial,Pública,RO,Pública,4,17.0,15.0,0.882
+16007,Presencial,Pública,RO,Pública,2,13.0,6.0,0.462
+43743,Presencial,Pública,RO,Pública,3,28.0,19.0,0.679
+44076,Presencial,Pública,RO,Pública,3,33.0,22.0,0.667
+62083,Presencial,Pública,RO,Pública,4,40.0,32.0,0.8
+116782,Presencial,Pública,RO,Pública,2,35.0,18.0,0.514
+1216372,Presencial,Privada,PE,Pública,1,9.0,3.0,0.333
+55236,Presencial,Privada,RJ,Promind Educacao Internacional Ltda,3,23.0,17.0,0.739
+1598045,EaD,Privada,RJ,Promind Educacao Internacional Ltda,2,13.0,6.0,0.462
+16125,Presencial,Privada,SP,Associacao De Escolas Reunidas Ltda.,3,3.0,2.0,0.667
+1069370,EaD,Privada,SP,Associacao De Escolas Reunidas Ltda.,2,12.0,7.0,0.583
+1442981,EaD,Privada,RJ,Ânima,3,59.0,39.0,0.661
+16214,Presencial,Privada,SP,Unifac Associacao De Ensino De Botucatu,1,9.0,1.0,0.111
+42019,Presencial,Privada,RN,Ânima,3,55.0,36.0,0.655
+1170433,EaD,Privada,RN,Ânima,2,231.0,118.0,0.511
+1399534,Presencial,Privada,RN,Ânima,3,23.0,14.0,0.609
+16265,Presencial,Pública,MT,Pública,2,21.0,10.0,0.476
+16271,Presencial,Pública,MT,Pública,4,21.0,17.0,0.81
+80922,Presencial,Pública,MT,Pública,1,26.0,9.0,0.346
+1385361,EaD,Pública,MT,Pública,2,9.0,4.0,0.444
+1621182,Presencial,Pública,MT,Pública,2,19.0,11.0,0.579
+1676991,Presencial,Pública,MT,Pública,1,29.0,8.0,0.276
+1680853,Presencial,Pública,MT,Pública,2,29.0,15.0,0.517
+1292745,Presencial,Pública,PE,Pública,SC,1.0,,
+18215,Presencial,Privada,RN,Centro Integrado Para Formacao De Executivos,5,19.0,18.0,0.947
+16392,Presencial,Pública,PR,Pública,5,76.0,73.0,0.961
+120769,EaD,Pública,PR,Pública,SC,1.0,,
+16483,Presencial,Privada,SP,Instituto Maria Imaculada,4,17.0,15.0,0.882
+1357741,EaD,Privada,SP,Uniao Social Camiliana,5,7.0,7.0,1.0
+57376,Presencial,Privada,SP,Instituto Santa Teresa,4,11.0,9.0,0.818
+1548309,EaD,Privada,SP,Instituto Santa Teresa,5,5.0,5.0,1.0
+16549,Presencial,Privada,ES,Uniao Social Camiliana,5,12.0,11.0,0.917
+16590,Presencial,Pública,CE,Pública,4,108.0,82.0,0.759
+50891,Presencial,Privada,TO,Pública,3,3.0,2.0,0.667
+1415477,EaD,Privada,MG,Confraria N. S. Da Piedade Da Paroquia De N. S. Da Piedade De Para De Minas,1,9.0,3.0,0.333
+16655,Presencial,Privada,PE,Pública,4,24.0,18.0,0.75
+16676,Presencial,Pública,PI,Pública,4,47.0,40.0,0.851
+16689,Presencial,Pública,PI,Pública,2,14.0,8.0,0.571
+20387,Presencial,Pública,PI,Pública,3,20.0,13.0,0.65
+43229,Presencial,Pública,PI,Pública,3,15.0,9.0,0.6
+43242,Presencial,Pública,PI,Pública,3,11.0,8.0,0.727
+43336,Presencial,Pública,PI,Pública,3,15.0,9.0,0.6
+43463,Presencial,Pública,PI,Pública,4,26.0,22.0,0.846
+84880,Presencial,Pública,PI,Pública,5,5.0,5.0,1.0
+85260,Presencial,Pública,PI,Pública,5,20.0,20.0,1.0
+85276,Presencial,Pública,PI,Pública,2,17.0,9.0,0.529
+85380,Presencial,Pública,PI,Pública,5,45.0,43.0,0.956
+1364551,Presencial,Privada,PA,Ser Educacional,3,19.0,14.0,0.737
+16819,Presencial,Privada,MT,Cogna,1,3.0,0.0,0.0
+16902,Presencial,Pública,RR,Pública,3,18.0,13.0,0.722
+111798,Presencial,Privada,SP,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,2,52.0,28.0,0.538
+19594,Presencial,Privada,MT,Iemat Sociedade Educacional Ltda,4,4.0,3.0,0.75
+116120,Presencial,Privada,RJ,Associacao Carioca De Ensino Superior,5,4.0,4.0,1.0
+118510,Presencial,Privada,RJ,Associacao Carioca De Ensino Superior,4,4.0,3.0,0.75
+1400679,EaD,Privada,RJ,Associacao Carioca De Ensino Superior,3,18.0,13.0,0.722
+17028,Presencial,Privada,PR,Unimeo-Uniao Educacional Do Medio Oeste Paranaense Ltda - Epp,3,12.0,8.0,0.667
+1441028,EaD,Privada,MA,Ceuma-Associacao De Ensino Superior,4,5.0,4.0,0.8
+17098,Presencial,Privada,GO,Pública,3,29.0,19.0,0.655
+1441704,Presencial,Privada,MG,Instituto Presbiteriano Gammon,5,5.0,5.0,1.0
+1313149,Presencial,Pública,TO,Pública,3,14.0,9.0,0.643
+1575302,Presencial,Pública,TO,Pública,3,15.0,10.0,0.667
+17199,Presencial,Pública,AP,Pública,5,36.0,33.0,0.917
+1270476,Presencial,Pública,AP,Pública,3,28.0,17.0,0.607
+1321319,Presencial,Pública,AP,Pública,3,52.0,35.0,0.673
+41798,Presencial,Pública,SP,Pública,5,15.0,15.0,1.0
+109873,Presencial,Pública,SP,Pública,4,28.0,23.0,0.821
+57422,Presencial,Privada,SP,Associacao De Educacao Santa Rita De Cassia,2,9.0,4.0,0.444
+17517,Presencial,Privada,MS,Costa Educacional Eireli  - Me,1,8.0,3.0,0.375
+1427634,EaD,Privada,PR,Uniao Educacional De Cascavel - Univel Ltda,4,24.0,19.0,0.792
+55782,Presencial,Privada,SP,Grupo Uninove,1,18.0,7.0,0.389
+1304914,EaD,Privada,SP,Grupo Uninove,1,30.0,9.0,0.3
+1562997,EaD,Privada,MS,Cogna,1,169.0,57.0,0.337
+64704,Presencial,Privada,SP,Instituto Superior De Educacao Santa Cecilia,3,3.0,2.0,0.667
+1293114,EaD,Privada,SP,Instituto Superior De Educacao Santa Cecilia,2,329.0,152.0,0.462
+17665,Presencial,Privada,SP,Centro De Estudos Unificados Bandeirante,4,12.0,10.0,0.833
+96655,EaD,Privada,SP,Centro De Estudos Unificados Bandeirante,1,444.0,172.0,0.387
+109893,Presencial,Privada,PE,Pública,3,30.0,22.0,0.733
+101986,Presencial,Pública,RJ,Pública,4,27.0,24.0,0.889
+1465672,EaD,Pública,RJ,Pública,3,209.0,141.0,0.675
+113052,Presencial,Pública,MS,Pública,3,23.0,17.0,0.739
+113054,Presencial,Pública,MS,Pública,2,17.0,10.0,0.588
+113056,Presencial,Pública,MS,Pública,3,26.0,19.0,0.731
+113058,Presencial,Pública,MS,Pública,3,23.0,17.0,0.739
+1104085,EaD,Pública,MS,Pública,1,6.0,2.0,0.333
+1520037,EaD,Privada,SP,Liceu Coracao De Jesus,4,37.0,28.0,0.757
+2675,Presencial,Pública,MG,Pública,5,141.0,129.0,0.915
+7078,Presencial,Pública,MG,Pública,3,26.0,19.0,0.731
+11140,Presencial,Pública,MG,Pública,4,24.0,19.0,0.792
+56134,Presencial,Pública,MG,Pública,4,44.0,34.0,0.773
+70732,Presencial,Pública,MG,Pública,3,31.0,23.0,0.742
+89269,Presencial,Pública,MG,Pública,4,24.0,20.0,0.833
+105352,Presencial,Pública,MG,Pública,4,24.0,18.0,0.75
+106732,Presencial,Pública,MG,Pública,3,28.0,19.0,0.679
+108586,Presencial,Pública,MG,Pública,2,23.0,13.0,0.565
+113311,Presencial,Pública,MG,Pública,4,71.0,55.0,0.775
+1155387,Presencial,Pública,MG,Pública,2,24.0,13.0,0.542
+100483,Presencial,Privada,MS,Associacao De Ensino E Cultura De Mato Grosso Do Sul,1,6.0,2.0,0.333
+5300,Presencial,Privada,RS,Fundacao Vale Do Taquari De Educacao E Desenvolvimento Social - Fuvates,5,2.0,2.0,1.0
+1419769,EaD,Privada,RS,Fundacao Vale Do Taquari De Educacao E Desenvolvimento Social - Fuvates,3,41.0,26.0,0.634
+101715,Presencial,Privada,PR,Cruzeiro do Sul Educacional,5,11.0,10.0,0.909
+1313050,Presencial,Privada,PR,Cruzeiro do Sul Educacional,4,7.0,6.0,0.857
+1343142,EaD,Privada,PR,Cruzeiro do Sul Educacional,2,391.0,186.0,0.476
+83173,Presencial,Privada,SP,Associacao Educacional De Ensino Superior,4,14.0,12.0,0.857
+1441834,EaD,Privada,SP,Associacao Educacional De Ensino Superior,2,10.0,5.0,0.5
+1288676,EaD,Privada,SP,Instituto De Ensino Medio E Superior Francois Marie Arouet Ltda,2,57.0,27.0,0.474
+88152,Presencial,Privada,BA,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,3,29.0,19.0,0.655
+1303429,EaD,Privada,DF,Cesb - Centro De Educacao Superior De Brasilia Ltda,3,80.0,53.0,0.663
+5000581,Presencial,Privada,DF,Cesb - Centro De Educacao Superior De Brasilia Ltda,4,31.0,26.0,0.839
+1369415,EaD,Privada,PB,Grupo Sociedade De Ensino Superior Da Paraiba Sociedade Simples Ltda,3,10.0,7.0,0.7
+1496488,Presencial,Privada,PE,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,2,9.0,5.0,0.556
+1457902,EaD,Privada,PR,Cei - Centro Educacional Integrado Ltda,3,18.0,13.0,0.722
+1458551,EaD,Privada,SP,Escola De Educacao Superior Sao Jorge,2,13.0,7.0,0.538
+18042,Presencial,Privada,SP,Associacao De Ensino Superior De Osvaldo Cruz,3,18.0,12.0,0.667
+101662,Presencial,Pública,PR,Pública,4,21.0,16.0,0.762
+101751,Presencial,Pública,PR,Pública,4,57.0,49.0,0.86
+101762,Presencial,Pública,PR,Pública,4,18.0,14.0,0.778
+101766,Presencial,Pública,PR,Pública,4,17.0,15.0,0.882
+150286,EaD,Pública,PR,Pública,3,26.0,19.0,0.731
+74199,Presencial,Privada,PE,Instituto Duarte Coelho,2,38.0,19.0,0.5
+58907,Presencial,Privada,RJ,Associacao De Cultura E Educacao Santa Teresa,SC,1.0,,
+1368571,EaD,Privada,RJ,Associacao De Cultura E Educacao Santa Teresa,2,12.0,5.0,0.417
+35172,Presencial,Privada,SP,Sociedade De Educacao Nossa Senhora Do Patrocinio S/S Ltda,SC,,,
+1382773,Presencial,Privada,SP,Sociedade De Educacao Nossa Senhora Do Patrocinio S/S Ltda,SC,1.0,,
+1481787,EaD,Privada,RJ,Associacao Sociedade Brasileira De Instrucao - Em Recuperacao Judicial,3,57.0,37.0,0.649
+1556081,EaD,Privada,GO,Centro Tecnologico Cambury Ltda,5,2.0,2.0,1.0
+1407981,EaD,Privada,MT,Uniflor-Uniao Das Faculdades De Alta Floresta,1,21.0,6.0,0.286
+18303,Presencial,Privada,DF,Cogna,5,6.0,6.0,1.0
+1307941,EaD,Privada,BA,Grupo Antares Educacional S.A.,2,41.0,21.0,0.512
+1343942,Presencial,Privada,BA,Grupo Antares Educacional S.A.,5,12.0,12.0,1.0
+18346,Presencial,Privada,SP,Sociedade Empresaria De Ensino Superior Do Litoral Norte Ltda,2,6.0,3.0,0.5
+111344,Presencial,Privada,SC,Fundacao Das Escolas Unidas Do Planalto Catarinense,3,21.0,14.0,0.667
+1291468,EaD,Privada,SC,Fundacao Das Escolas Unidas Do Planalto Catarinense,3,18.0,11.0,0.611
+111270,EaD,Privada,PR,Vitru,2,6441.0,3404.0,0.528
+79377,EaD,Privada,PR,Ser Educacional,1,1747.0,558.0,0.319
+19668,Presencial,Privada,SP,Associacao Educacional De Jales,3,10.0,7.0,0.7
+1595943,EaD,Privada,SP,Associacao Educacional De Jales,2,17.0,8.0,0.471
+1564463,EaD,Privada,SP,Unisepe Uniao Das Instituicoes De Servico  Ensino E Pesquisa Ltda,4,8.0,7.0,0.875
+54373,Presencial,Privada,SP,Fundacao Pinhalense De Ensino,5,8.0,8.0,1.0
+1420440,EaD,Privada,PR,Associacao De Ensino Catedra,2,17.0,8.0,0.471
+48900,Presencial,Privada,GO,Associacao Educacional Nossa Senhora Aparecida - Aensa,2,17.0,8.0,0.471
+22087,Presencial,Privada,GO,Centro De Educacao E Cultura De Goiania Eireli,SC,,,
+1155663,Presencial,Privada,ES,Empresa Brasileira De Ensino Pesquisa E Extensao S/A - Multivix,4,25.0,22.0,0.88
+1521170,EaD,Privada,PE,Yduqs,4,13.0,10.0,0.769
+19770,Presencial,Privada,PR,Cogna,SC,1.0,,
+19854,Presencial,Privada,SP,Associacao De Ensino E Cultura Urubupunga Aecu,2,38.0,19.0,0.5
+21287,Presencial,Privada,SP,Yduqs,5,11.0,10.0,0.909
+87444,EaD,Privada,SP,Yduqs,2,798.0,408.0,0.511
+97939,Presencial,Privada,SP,Instituto De Ensino Campo Limpo Paulista Ltda,2,11.0,6.0,0.545
+1442869,EaD,Privada,SP,Instituto De Ensino Campo Limpo Paulista Ltda,2,25.0,10.0,0.4
+48831,Presencial,Privada,SP,Sociedade Cultural E Educacional De Itapeva S/S Ltda,4,5.0,4.0,0.8
+48522,Presencial,Privada,SP,Fepec - Fundacao De Ensino E Pesquisa Em Engenharia E Custos Ltda,1,26.0,6.0,0.231
+83040,Presencial,Privada,PR,Faculdades Integradas E Tecnologicas Do Parana Ltda,2,8.0,4.0,0.5
+19823,Presencial,Privada,SP,Pública,4,7.0,6.0,0.857
+107020,Presencial,Privada,SP,Sociedade Educacional Das Americas S.A.,2,32.0,17.0,0.531
+1190047,EaD,Privada,SP,Sociedade Educacional Das Americas S.A.,2,287.0,125.0,0.436
+1258129,Presencial,Privada,AL,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,1,19.0,4.0,0.211
+99900,Presencial,Privada,SP,Fundacao Educacional De Fernandopolis,3,24.0,15.0,0.625
+1186197,Presencial,Pública,GO,Pública,3,18.0,13.0,0.722
+20124,Presencial,Privada,ES,Novo Milenio Educacao Ltda,4,8.0,7.0,0.875
+19950,Presencial,Privada,SP,Associacao Educacional Americanense,4,23.0,20.0,0.87
+1388233,EaD,Privada,SP,Associacao Educacional Americanense,3,33.0,24.0,0.727
+1184189,Presencial,Privada,SP,Instituicao Chaddad De Ensino Ltda,4,7.0,6.0,0.857
+20020,Presencial,Privada,ES,Multivix Serra - Ensino Pesquisa E Extensao Ltda,4,15.0,13.0,0.867
+1284023,EaD,Privada,ES,Multivix Serra - Ensino Pesquisa E Extensao Ltda,2,418.0,203.0,0.486
+1365933,Presencial,Privada,PE,Soec Sociedade Olindense De Educacao E Cultura,1,47.0,16.0,0.34
+20001,Presencial,Privada,PR,Fundacao Assis Gurgacz,4,13.0,11.0,0.846
+1261598,EaD,Privada,PR,Fundacao Assis Gurgacz,1,60.0,21.0,0.35
+21737,Presencial,Privada,SP,Cogna,3,45.0,27.0,0.6
+20398,Presencial,Privada,CE,Associacao Multiversa Educacional - Ame,3,28.0,19.0,0.679
+1549176,EaD,Privada,CE,Associacao Multiversa Educacional - Ame,2,10.0,4.0,0.4
+1286097,EaD,Privada,SC,Ânima,2,21.0,12.0,0.571
+1443740,Presencial,Privada,SC,Ânima,5,10.0,10.0,1.0
+20257,Presencial,Privada,SP,Fundacao Educacional Dr Raul Bauab-Jahu,4,16.0,12.0,0.75
+20309,Presencial,Privada,SP,Pública,4,15.0,12.0,0.8
+1150659,Presencial,Pública,RJ,Pública,4,23.0,19.0,0.826
+1279591,Presencial,Privada,MG,Segoc - Sociedade Educacional Governador Ozanam Coelho Ltda,4,17.0,14.0,0.824
+100510,Presencial,Privada,BA,Fundacao Visconde De Cairu,3,19.0,14.0,0.737
+1306174,EaD,Privada,BA,Fundacao Visconde De Cairu,1,3.0,1.0,0.333
+19800,Presencial,Privada,SP,Instituto Adventista De Ensino,3,8.0,5.0,0.625
+20412,Presencial,Privada,SP,Instituto Adventista De Ensino,4,24.0,19.0,0.792
+22075,Presencial,Privada,SP,Instituto Adventista De Ensino,4,15.0,12.0,0.8
+1438435,EaD,Privada,SP,Instituto Adventista De Ensino,3,210.0,151.0,0.719
+20472,Presencial,Privada,MT,Unifama - Uniao Das Faculdades De Mato Grosso Ltda,1,2.0,0.0,0.0
+1365654,EaD,Privada,SP,Ars Ensino Superior Ltda,2,150.0,69.0,0.46
+21489,Presencial,Privada,PR,Uniao Dinamica De Faculdades Cataratas Udc Ltda,3,21.0,15.0,0.714
+1270213,EaD,Privada,PR,Uniao Dinamica De Faculdades Cataratas Udc Ltda,4,16.0,12.0,0.75
+68594,Presencial,Privada,PR,Servico Nacional De Aprendizagem Industrial - Senai,4,12.0,10.0,0.833
+1518426,EaD,Privada,SP,Yduqs,SC,1.0,,
+37777,Presencial,Privada,SP,Fundacao Dracenense De Educacao E Cultura,4,9.0,8.0,0.889
+41677,Presencial,Privada,AM,Ser Educacional,1,22.0,7.0,0.318
+1376182,EaD,Privada,AM,Ser Educacional,1,41.0,15.0,0.366
+1419729,Presencial,Privada,AM,Ser Educacional,2,18.0,10.0,0.556
+1287044,EaD,Privada,RS,Cruzeiro do Sul Educacional,2,95.0,46.0,0.484
+1454386,Presencial,Privada,RS,Cruzeiro do Sul Educacional,5,11.0,11.0,1.0
+1427734,EaD,Privada,PR,Unidade De Ensino Superior Inga Ltda,1,266.0,90.0,0.338
+85750,Presencial,Privada,SP,Aceb Associacao Cultural E Educacional De Bertioga,3,14.0,9.0,0.643
+21247,Presencial,Privada,AM,R. C. Da S. Junior Ltda,2,30.0,16.0,0.533
+20753,Presencial,Privada,GO,Sociedade Trindadense De Educacao E Cultura Ltda,4,13.0,11.0,0.846
+21070,Presencial,Privada,SP,Associacao Limeirense De Educacao E Cultura,4,16.0,14.0,0.875
+99578,Presencial,Privada,BA,Associacao Educativa E Cultural Maria Emilia,4,22.0,18.0,0.818
+21660,Presencial,Privada,SP,Cogna,SC,,,
+21484,Presencial,Privada,MG,Fundacao Carmelitana Mario Palmerio,2,23.0,12.0,0.522
+102280,EaD,Privada,SC,Vitru,2,9907.0,4200.0,0.424
+47584,Presencial,Privada,SP,Cogna,3,47.0,30.0,0.638
+1189097,Presencial,Privada,ES,Yduqs,SC,,,
+1425394,EaD,Privada,PR,Dom Bosco Ensino Superior Ltda.,2,145.0,80.0,0.552
+90523,Presencial,Privada,RJ,Associacao Educacional Souza Graff S/S Ltda,2,15.0,8.0,0.533
+1420345,EaD,Privada,SP,Instituto Educacional Jaguary Ltda,2,16.0,9.0,0.563
+48908,Presencial,Privada,PR,Uninter Educacional S/A,3,3.0,2.0,0.667
+98892,EaD,Privada,PR,Uninter Educacional S/A,3,4571.0,3217.0,0.704
+43399,Presencial,Privada,GO,Centro Educacional Alves Faria Ltda.,4,12.0,10.0,0.833
+112940,Presencial,Privada,ES,Yduqs,SC,1.0,,
+37781,Presencial,Privada,SP,Cogna,2,21.0,12.0,0.571
+110724,Presencial,Privada,PR,Uniao De Ensino Superior Do Iguacu Ltda,4,15.0,12.0,0.8
+1306441,EaD,Privada,PR,Unifamma - Uniao De Faculdades Metropolitanas De Maringa Ltda,1,236.0,74.0,0.314
+118876,Presencial,Privada,MG,Yduqs,2,12.0,7.0,0.583
+1313272,Presencial,Privada,MG,Yduqs,3,16.0,11.0,0.688
+1379287,EaD,Privada,SC,Yduqs,2,754.0,426.0,0.565
+21828,Presencial,Privada,BA,Ecletica - Nx Educacao E Ciencia Ltda,4,12.0,9.0,0.75
+37794,Presencial,Privada,PR,Centro De Ensino Superior De Pinhais Ltda.,4,8.0,7.0,0.875
+22025,Presencial,Privada,PR,Fateb Educacao Integral Ltda,5,6.0,6.0,1.0
+1192321,EaD,Privada,PR,Fateb Educacao Integral Ltda,1,3.0,1.0,0.333
+1204947,Presencial,Privada,DF,Bcec - Brasil Central De Educacao E Cultura Ltda,2,20.0,9.0,0.45
+1210687,EaD,Privada,DF,Bcec - Brasil Central De Educacao E Cultura Ltda,1,41.0,16.0,0.39
+1202603,Presencial,Privada,SP,Flamingo 2001 Curso Fundamental,1,19.0,5.0,0.263
+1261819,EaD,Privada,SP,Flamingo 2001 Curso Fundamental,2,37.0,16.0,0.432
+22053,Presencial,Privada,RJ,Fundacao Educacional Rosemar Pimentel,4,45.0,38.0,0.844
+37305,Presencial,Privada,MA,Colegio Sao Francisco,1,30.0,7.0,0.233
+49157,Presencial,Privada,PI,Ser Educacional,2,24.0,14.0,0.583
+37291,Presencial,Privada,SP,Unisepe Uniao Das Instituicoes De Servico  Ensino E Pesquisa Ltda,4,5.0,4.0,0.8
+1350801,EaD,Privada,SP,Unisepe Uniao Das Instituicoes De Servico  Ensino E Pesquisa Ltda,1,98.0,35.0,0.357
+1266539,EaD,Privada,MG,Fundacao Mineira De Educacao E Cultura,4,23.0,19.0,0.826
+105374,Presencial,Privada,ES,Uniao De Educacao E Cultura Gildasio Amado Ltda,5,6.0,6.0,1.0
+39672,Presencial,Privada,GO,Faculdade Alfredo Nasser Ltda,5,8.0,8.0,1.0
+1483392,EaD,Privada,MG,Fundacao Cultural De Araxa,2,70.0,35.0,0.5
+1465623,EaD,Pública,RS,Pública,2,130.0,73.0,0.562
+1630327,Presencial,Pública,RS,Pública,5,3.0,3.0,1.0
+5191,Presencial,Privada,MG,Fundacao De Ensino Superior Do Vale Do Sapucai,4,19.0,16.0,0.842
+1439632,Presencial,Privada,MA,Unisaoluis Educacional  Ltda,3,13.0,8.0,0.615
+50389,Presencial,Privada,MG,Associacao Educacional De Coromandel - Aec,3,10.0,7.0,0.7
+100485,Presencial,Privada,PR,Fundacao Assis Gurgacz,5,13.0,13.0,1.0
+1260095,Presencial,Privada,PR,Instituicao Adventista Sul Brasileira De Educacao,3,26.0,18.0,0.692
+49365,Presencial,Privada,PR,Caedrhs - Associacao De Ensino,2,16.0,8.0,0.5
+69069,Presencial,Privada,SP,Dora Riscala Nemi Costa S/S Ltda - Epp,1,9.0,3.0,0.333
+46785,Presencial,Privada,SP,Colegio Net Work S/S Ltda,2,6.0,3.0,0.5
+100487,Presencial,Privada,BA,Ânima,5,12.0,11.0,0.917
+1151003,Presencial,Privada,BA,Sociedade Cientifica E Cultural Anisio Teixeira Ltda,5,11.0,10.0,0.909
+1167953,Presencial,Privada,SP,Yduqs,SC,1.0,,
+74104,Presencial,Privada,DF,Yduqs,3,21.0,13.0,0.619
+1579280,EaD,Privada,DF,Yduqs,2,74.0,37.0,0.5
+97503,Presencial,Privada,DF,Guatag - Sociedade De Assistencia Educacional Ltda,2,8.0,4.0,0.5
+1261824,EaD,Privada,GO,Sociedade De Educacao E Cultura De Goias S/C Ltda,3,86.0,54.0,0.628
+122132,Presencial,Privada,PA,Fundacao Esperanca,4,12.0,9.0,0.75
+1159278,Presencial,Privada,PE,Uniao Das Escolas Superiores De Jaboatao-Unesj,2,20.0,9.0,0.45
+46474,Presencial,Privada,PI,C Vieira Servicos - Epp,5,8.0,8.0,1.0
+46480,Presencial,Privada,PR,Sociedade De Ensino Superior Do Leste Do Parana Ltda,2,2.0,1.0,0.5
+48897,Presencial,Privada,PI,Ser Educacional,2,26.0,15.0,0.577
+49301,Presencial,Privada,SP,Grupo Uniao Brasileira Educacional Ltda.,2,19.0,11.0,0.579
+1286923,EaD,Privada,SP,Grupo Uniao Brasileira Educacional Ltda.,1,26.0,8.0,0.308
+66622,Presencial,Privada,PE,Associacao Vitoriense De Educacao  Ciencias E Cultura - Avec,3,41.0,30.0,0.732
+1204697,Presencial,Privada,SP,Fortec Assessoria E Treinamento Ltda,4,5.0,4.0,0.8
+1330982,Presencial,Privada,PR,Aiua Educacional Ltda,4,16.0,13.0,0.813
+1576472,EaD,Privada,PR,Aiua Educacional Ltda,3,119.0,77.0,0.647
+100480,Presencial,Privada,MG,Associacao Vicosense De Ensino E Pesquisa Ltda - Avep - Vicosa - Epp,5,5.0,5.0,1.0
+1299627,Presencial,Privada,SP,Faculdades Xv De Agosto Ltda - Epp,3,5.0,3.0,0.6
+49225,Presencial,Privada,PR,Sociedade Educativa E Cultural Amelia Ltda,5,5.0,5.0,1.0
+1512238,EaD,Privada,PR,Sociedade Educativa E Cultural Amelia Ltda,3,5.0,3.0,0.6
+1387838,Presencial,Privada,SP,Unicesp - Uniao Cultural E Educacional De Sao Paulo,3,15.0,10.0,0.667
+1260609,Presencial,Privada,PR,Uniao Rondonense De Ensino E Cultura Ltda,4,12.0,10.0,0.833
+97455,Presencial,Privada,RJ,Associacao Brasileira De Educadores Lassalistas,2,23.0,13.0,0.565
+123153,Presencial,Privada,SP,Sociedade Educacional Soibra S/S Ltda,4,8.0,6.0,0.75
+1259034,Presencial,Privada,SP,Sociedade Educacional Soibra S/S Ltda,5,3.0,3.0,1.0
+85806,Presencial,Privada,PE,Organizacao Pernambucana De Educacao Ciencia E Cultura,1,113.0,24.0,0.212
+100580,Presencial,Privada,SP,Sociedade Brasileira De Ensino Superior,SC,1.0,,
+97243,Presencial,Privada,PR,Gran Centro Universitario Ltda.,4,29.0,23.0,0.793
+1262853,EaD,Privada,PR,Gran Centro Universitario Ltda.,2,11.0,6.0,0.545
+1538035,EaD,Privada,CE,Yduqs,3,5.0,3.0,0.6
+1445845,EaD,Privada,PE,Yduqs,3,61.0,37.0,0.607
+107623,Presencial,Privada,PE,Ânima,3,16.0,11.0,0.688
+1475239,EaD,Privada,PE,Ânima,3,23.0,15.0,0.652
+1443899,Presencial,Pública,CE,Pública,4,23.0,18.0,0.783
+1319230,Presencial,Pública,ES,Pública,4,21.0,18.0,0.857
+1457327,Presencial,Pública,ES,Pública,5,25.0,23.0,0.92
+1366964,Presencial,Pública,SP,Pública,5,21.0,20.0,0.952
+1375237,Presencial,Pública,SP,Pública,3,34.0,25.0,0.735
+1376267,Presencial,Pública,SP,Pública,4,32.0,25.0,0.781
+1420646,Presencial,Pública,SP,Pública,4,74.0,65.0,0.878
+1515690,Presencial,Pública,SP,Pública,5,34.0,32.0,0.941
+1518897,EaD,Pública,SP,Pública,3,157.0,116.0,0.739
+1556567,Presencial,Pública,SP,Pública,5,17.0,16.0,0.941
+1314351,Presencial,Pública,GO,Pública,4,26.0,20.0,0.769
+1321331,Presencial,Pública,GO,Pública,4,16.0,12.0,0.75
+100589,Presencial,Pública,PA,Pública,4,53.0,46.0,0.868
+101902,Presencial,Privada,GO,Uniao Sul-Americana De Educacao Ltda,3,11.0,7.0,0.636
+49351,Presencial,Privada,SP,Centro De Ensino Superior De Agudos,SC,,,
+6104,Presencial,Privada,SP,Fundacao De Ensino Octavio Bastos,5,19.0,18.0,0.947
+1263050,EaD,Privada,SP,Fundacao De Ensino Octavio Bastos,2,30.0,15.0,0.5
+1524520,EaD,Privada,SP,Associacao Educacional Toledo,2,9.0,5.0,0.556
+1421004,EaD,Privada,SP,Fundacao Paulista De Tecnologia E Educacao,1,412.0,152.0,0.369
+1446658,EaD,Privada,SP,Grupo Oya Educacional Ltda,1,52.0,15.0,0.288
+54182,Presencial,Privada,SP,Acao Educacional Claretiana,4,17.0,15.0,0.882
+1287373,EaD,Privada,PR,Cesa - Centro De Estudo Superior De Apucarana,1,13.0,3.0,0.231
+2588,Presencial,Privada,MG,Fundacao De Ensino E Pesquisa De Itajuba,5,14.0,13.0,0.929
+3497,Presencial,Pública,SP,Pública,1,10.0,2.0,0.2
+1312398,EaD,Privada,PR,Uniao Paranaense De Ensino E Cultura -Unipec,2,82.0,33.0,0.402
+50916,Presencial,Pública,SP,Pública,4,24.0,19.0,0.792
+89890,Presencial,Privada,PR,Assenar - Ensino De Araucaria Ltda - Me,5,10.0,9.0,0.9
+1262336,EaD,Privada,PR,Assenar - Ensino De Araucaria Ltda - Me,2,96.0,49.0,0.51
+1442824,EaD,Privada,PR,Assenar - Ensino De Araucaria Ltda - Me,2,11.0,6.0,0.545
+51067,Presencial,Privada,PE,Sociedade De Ensino Superior Da Escada Ltda - Soese,2,10.0,5.0,0.5
+1259497,Presencial,Privada,SP,Edvac Servicos Educacionais Ltda,2,54.0,29.0,0.537
+1308487,EaD,Privada,SP,Edvac Servicos Educacionais Ltda,2,29.0,16.0,0.552
+1466629,EaD,Privada,CE,Ipade - Instituto Para O Desenvolvimento Da Educacao Ltda.,SC,1.0,,
+101747,Presencial,Privada,SP,Servicos Educacionais Do Litoral Paulista Ltda.,2,37.0,20.0,0.541
+1258343,EaD,Privada,PR,Instituto De Ensino Superior Anchieta,1,38.0,15.0,0.395
+1515548,Presencial,Privada,PR,Instituto De Ensino Superior Anchieta,3,3.0,2.0,0.667
+1388962,Presencial,Privada,PR,Sociedade De Educacao Ltda,2,5.0,2.0,0.4
+88912,Presencial,Privada,PR,Inesul Instituto De Ensino Superior De Londrina S/S Ltda,4,4.0,3.0,0.75
+51229,Presencial,Privada,ES,Centro De Ensino Superior Fabra,3,17.0,12.0,0.706
+1372903,EaD,Privada,ES,Centro De Ensino Superior Fabra,1,8.0,1.0,0.125
+1155078,Presencial,Privada,SC,Univinte Centro Tecnologico Ltda,3,11.0,8.0,0.727
+1371490,EaD,Privada,SC,Univinte Centro Tecnologico Ltda,1,57.0,20.0,0.351
+101282,Presencial,Privada,SP,Instituto Superior De Educacao De Sao Paulo - Isesp,4,63.0,56.0,0.889
+51536,Presencial,Privada,MA,H. M. Simoes Carneiro - Me,3,54.0,33.0,0.611
+1105780,Presencial,Privada,MT,Sociedade Porvir Cientifico,4,4.0,3.0,0.75
+100508,Presencial,Privada,PR,Inesul Instituto De Ensino Superior De Londrina S/S Ltda,SC,1.0,,
+1284791,Presencial,Privada,MG,Fundacao Educacional Fausto Pinto Da Fonseca,2,7.0,4.0,0.571
+113034,Presencial,Privada,SP,Instituto De Educacao Superior Sao Paulo Ltda - Epp,2,11.0,6.0,0.545
+1551266,EaD,Privada,MT,Faculdade Cathedral De Ensino Superior De Barra Do Garcas,1,11.0,4.0,0.364
+97775,Presencial,Privada,RJ,Centro Educacional Nossa Senhora Auxiliadora,4,5.0,4.0,0.8
+1517960,EaD,Privada,CE,Grupo Sociedade De Ensino Superior Da Paraiba Sociedade Simples Ltda,2,4.0,2.0,0.5
+1511000,EaD,Privada,MG,Centro Superior De Estudos De Manhuacu Ltda,3,11.0,7.0,0.636
+1330117,Presencial,Privada,MG,Yduqs,1,16.0,6.0,0.375
+1173141,EaD,Privada,SC,Sociedade Avantis De Ensino E Escola De Aviacao Civil S.A.,2,121.0,64.0,0.529
+67571,Presencial,Privada,MG,Educare Sistema Educacional De Ensino Superior Ltda,2,2.0,1.0,0.5
+1415541,EaD,Privada,MG,Sociedade De Ensino Superior De Manhuacu Ltda,3,9.0,6.0,0.667
+71320,Presencial,Privada,SE,Sesa - Sociedade De Ensino Superior Amadeus Ltda,3,19.0,12.0,0.632
+107633,Presencial,Privada,BA,Centro De Estudos Superiores De Santo Antonio De Jesus S/C - Epp,4,4.0,3.0,0.75
+1324108,EaD,Privada,AP,Igreja Evangelica Assembleia De Deus De Macapa,1,86.0,11.0,0.128
+1290542,EaD,Privada,BA,America Educacional S.A,3,3.0,2.0,0.667
+66671,Presencial,Privada,PA,Centro De Estudos Superiores De Itaituba Ltda - Me,1,8.0,1.0,0.125
+1137223,EaD,Privada,CE,Associacao Igreja Adventista Missionaria - Aiamis,1,219.0,61.0,0.279
+1486622,Presencial,Privada,SE,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,3,16.0,11.0,0.688
+105278,Presencial,Privada,RR,Instituto Superior De Educacao Faceten Ltda - Isef - Me,2,2.0,1.0,0.5
+1389012,EaD,Privada,RR,Instituto Superior De Educacao Faceten Ltda - Isef - Me,1,58.0,13.0,0.224
+99818,Presencial,Privada,AM,Ime Instituto Metropolitano De Ensino Ltda,4,43.0,38.0,0.884
+1453388,Presencial,Privada,AM,Ime Instituto Metropolitano De Ensino Ltda,4,54.0,44.0,0.815
+1487790,EaD,Privada,AM,Ime Instituto Metropolitano De Ensino Ltda,1,85.0,33.0,0.388
+100594,Presencial,Privada,PR,Associacao Missionaria De Beneficencia Das Irmas Servas Do Espirito Santo,3,10.0,6.0,0.6
+74021,Presencial,Privada,MA,Somar - Sociedade Maranhense De Ensino Superior Ltda - Me,4,16.0,12.0,0.75
+90453,EaD,Privada,MA,Somar - Sociedade Maranhense De Ensino Superior Ltda - Me,2,9.0,5.0,0.556
+119032,Presencial,Privada,RS,Associacao Evangelica De Ensino,3,6.0,4.0,0.667
+105409,Presencial,Privada,PR,Instituto Caicara De Pesquisa E Ensino Superior Ltda.,3,11.0,7.0,0.636
+1636860,EaD,Privada,BA,Organizacao Sete De Setembro De Cultura E Ensino Ltda,SC,1.0,,
+58996,Presencial,Privada,SP,Yduqs,4,10.0,8.0,0.8
+1300312,Presencial,Privada,PR,Fundacao Educacional Menonita,5,2.0,2.0,1.0
+1598988,EaD,Privada,GO,Centro Universitario Montes Belos Ltda,3,5.0,3.0,0.6
+100528,Presencial,Privada,SC,Sociedade Educacional Santo Antonio,4,27.0,21.0,0.778
+109205,Presencial,Privada,AP,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,2,11.0,6.0,0.545
+75396,Presencial,Privada,CE,Centro De Ensino Superior Do Ceara,2,12.0,6.0,0.5
+1407526,EaD,Privada,PI,Centro Integrado De Ensino Superior De Floriano Ltda - Me,2,5.0,2.0,0.4
+118358,Presencial,Privada,PA,Faculdades Integradas Brasil Amazonia S/S Ltda,4,17.0,15.0,0.882
+100536,Presencial,Privada,MG,Centro Educacional Dylla Ltda,1,14.0,3.0,0.214
+1405808,EaD,Privada,MG,Associacao Educacional De Joao Pinheiro,5,3.0,3.0,1.0
+1261117,Presencial,Privada,CE,Instituto Superior De Educacao De Itapipoca - Iseit,5,5.0,5.0,1.0
+85724,Presencial,Privada,BA,Unimam - Unidade De Ensino Maria Milza Ltda,5,15.0,14.0,0.933
+1517695,EaD,Privada,SP,Fundacao Universitaria Vida Crista,1,19.0,7.0,0.368
+1136664,Presencial,Privada,CE,Sociedade Educacional Edice Portela Ltda,4,8.0,6.0,0.75
+1457711,EaD,Privada,CE,Sociedade Educacional Edice Portela Ltda,2,32.0,13.0,0.406
+55203,Presencial,Privada,ES,Multivix Cariacica - Ensino  Pesquisa E Extensao Ltda,3,32.0,22.0,0.688
+1259819,Presencial,Privada,MA,Sociedade Educacional Seven Ltda,SC,1.0,,
+1325431,EaD,Privada,PA,Cecam - Centro Educacional E Cultural Da Amazonia - Epp,1,86.0,20.0,0.233
+1261746,EaD,Privada,BA,Grupo Unef Unidade De Ensino Superior De Feira De Santana Ltda,2,100.0,48.0,0.48
+13410,Presencial,Pública,PB,Pública,5,54.0,49.0,0.907
+13452,Presencial,Pública,PB,Pública,5,35.0,32.0,0.914
+74212,Presencial,Privada,BA,Sociedade Educacional Zacarias De Goes Vasconcelos Ltda.,2,19.0,9.0,0.474
+4363,Presencial,Privada,SP,Associacao Cultural E Educacional De Barretos - Aceb,2,35.0,15.0,0.429
+1457056,EaD,Privada,MG,Centro Educacional Hyarte-Ml Ltda,1,3.0,1.0,0.333
+87454,Presencial,Privada,PR,Caes - Centro Amperense De Ensino Superior Ltda - Epp,4,5.0,4.0,0.8
+1104426,EaD,Privada,RS,Grupo Faveni,1,178.0,52.0,0.292
+100516,Presencial,Privada,SP,Associacao Universitaria Interamericana,5,11.0,11.0,1.0
+68408,Presencial,Privada,BA,Instituto Diamantina De Educacao Ltda,3,23.0,16.0,0.696
+1472208,EaD,Privada,BA,Instituto Diamantina De Educacao Ltda,1,55.0,20.0,0.364
+1280608,Presencial,Privada,GO,Cogna,SC,,,
+1257954,Presencial,Privada,GO,Dinamica E Assessoria E Consultoria Empresarial Eireli,3,38.0,23.0,0.605
+1596235,EaD,Privada,GO,Dinamica E Assessoria E Consultoria Empresarial Eireli,4,10.0,8.0,0.8
+4389,Presencial,Privada,SP,Associacao De Educacao E Cultura Do Norte Paulista,4,18.0,14.0,0.778
+1106336,Presencial,Privada,GO,Centro De Ensino Superior De Ipora Ltda - Epp,2,4.0,2.0,0.5
+79961,Presencial,Privada,PR,Inesul Instituto De Ensino Superior De Londrina S/S Ltda,SC,,,
+73571,Presencial,Privada,PR,Instituto Modelo De Ensino Superior Ltda - Epp,3,5.0,3.0,0.6
+100582,Presencial,Privada,PI,Sete - Sociedade Educacional De Teresina Ltda,1,16.0,4.0,0.25
+1321866,EaD,Privada,PE,Ser Educacional,2,1059.0,444.0,0.419
+1549984,Presencial,Privada,PE,Ser Educacional,3,88.0,58.0,0.659
+81060,Presencial,Privada,MA,Centro Regional De Ensino Superior Ltda,2,24.0,13.0,0.542
+1429958,EaD,Privada,RS,Ânima,3,16.0,11.0,0.688
+1148674,Presencial,Privada,DF,Unesba - Uniao De Ensino Superior De Brasilia Ltda,4,7.0,6.0,0.857
+100660,Presencial,Privada,PA,J. Coutinho Sociedade Civil Ltda  - Me,SC,,,
+90625,Presencial,Privada,BA,Cogna,SC,,,
+1192251,Presencial,Privada,PB,Ânima,3,28.0,18.0,0.643
+1404983,EaD,Privada,PB,Ânima,2,16.0,8.0,0.5
+1438364,EaD,Privada,SC,Fundacao Universitaria Do Desenvolvimento Do Oeste,2,4.0,2.0,0.5
+1378999,Presencial,Pública,SC,Pública,5,11.0,10.0,0.909
+113799,Presencial,Pública,AM,Pública,5,65.0,61.0,0.938
+113801,Presencial,Pública,AM,Pública,5,13.0,12.0,0.923
+121315,Presencial,Pública,AM,Pública,2,32.0,16.0,0.5
+121317,Presencial,Pública,AM,Pública,SC,,,
+1457465,Presencial,Pública,MG,Pública,3,37.0,27.0,0.73
+1404254,Presencial,Pública,MG,Pública,4,32.0,25.0,0.781
+58154,Presencial,Privada,PB,Centro De Ensino Superior Sao Francisco Ltda - Me,2,11.0,5.0,0.455
+86602,Presencial,Privada,BA,Seea-Sociedade De Estudos Empresariais De Alagoinhas Ltda,1,3.0,1.0,0.333
+1484388,EaD,Privada,SP,Grupo Faveni,1,1116.0,265.0,0.237
+16863,Presencial,Privada,MT,Instituto Invest De Educacao Consultoria E Assessoria Ltda,4,5.0,4.0,0.8
+1386222,EaD,Privada,MT,Instituto Invest De Educacao Consultoria E Assessoria Ltda,1,2.0,0.0,0.0
+4186,Presencial,Privada,PB,Centro Educacional De Ensino Superior De Patos Ltda,3,15.0,9.0,0.6
+1427406,EaD,Privada,RS,Centro Superior De Tecnologia Tecbrasil Ltda,4,29.0,22.0,0.759
+66917,Presencial,Pública,RS,Pública,3,18.0,12.0,0.667
+66926,Presencial,Pública,RS,Pública,2,15.0,8.0,0.533
+150122,Presencial,Pública,RS,Pública,3,12.0,8.0,0.667
+1188184,Presencial,Pública,RS,Pública,5,13.0,12.0,0.923
+104696,Presencial,Privada,RS,Instituto De Desenvolvimento Educacional Do Alto Uruguai Ltda,4,11.0,9.0,0.818
+114186,EaD,Privada,MG,Fundacao De Ensino E Pesquisa Do Sul De Minas,2,106.0,61.0,0.575
+7758,Presencial,Privada,MG,Fundacao Educacional De Patos De Minas,3,17.0,11.0,0.647
+1403989,EaD,Privada,MG,Fundacao Educacional De Patos De Minas,2,14.0,8.0,0.571
+1385838,EaD,Privada,MG,Fundacao Educacional De Lavras,4,10.0,8.0,0.8
+1350580,Presencial,Privada,PE,Associacao Cultural Teologica Do Nordeste,1,31.0,9.0,0.29
+1454783,Presencial,Privada,RN,Sociedade Seridoense De Educacao E Cultura S/C. Ltda - Epp,2,14.0,8.0,0.571
+107082,Presencial,Privada,RS,Cesuca - Complexo De Ensino Superior De Cachoeirinha Ltda,4,6.0,5.0,0.833
+19944,Presencial,Privada,PE,Associacao Do Ensino Superior Da Vitoria De Sto Antao,4,11.0,9.0,0.818
+1507725,Presencial,Privada,SC,Pgp Educacao S/A,2,17.0,9.0,0.529
+1455001,EaD,Privada,SP,Fundacao De Ensino Euripides Soares Da Rocha,3,7.0,5.0,0.714
+1365255,EaD,Privada,BA,Afya (Unigranrio/IBES),2,17.0,8.0,0.471
+56724,Presencial,Privada,PR,Complexo De Ensino Superior Do Brasil Ltda.,4,14.0,11.0,0.786
+1477452,EaD,Privada,PR,Complexo De Ensino Superior Do Brasil Ltda.,4,12.0,9.0,0.75
+98922,Presencial,Privada,SP,Cogna,4,6.0,5.0,0.833
+1387156,EaD,Privada,GO,Sbce - Sociedade Brasileira De Cultura E Ensino Superior Ltda - Me,SC,1.0,,
+100542,Presencial,Privada,GO,Sociedade De Ensino Superior Fenix Ltda - Me,3,7.0,5.0,0.714
+1300471,Presencial,Privada,RN,Faculdade Do Complexo Educacional Santo Andre S/S Ltda,1,65.0,19.0,0.292
+115886,Presencial,Privada,SP,Fundacao Educacional De Barretos,1,11.0,4.0,0.364
+1323838,EaD,Privada,PR,Uniao Maringaense De Ensino Ltda - Epp,2,1860.0,952.0,0.512
+1406037,Presencial,Privada,PR,Uniao Maringaense De Ensino Ltda - Epp,4,21.0,16.0,0.762
+1257740,Presencial,Privada,MG,Instituicao Adv De Educ E Assist Social Este Brasileira,3,3.0,2.0,0.667
+1286682,EaD,Privada,MG,Instituto Educacional Alfaunipac S.A.,1,577.0,144.0,0.25
+1205426,Presencial,Privada,AP,Escola Madre Tereza Ltda - Me,3,16.0,11.0,0.688
+1042838,Presencial,Privada,SP,Irep Sociedade De Ensino Superior  Medio E Fundamental Ltda.,2,21.0,10.0,0.476
+1562711,EaD,Privada,PR,Sesg - Sociedade De Educacao Superior Guairaca Ltda,1,5.0,1.0,0.2
+21760,Presencial,Privada,SC,Sociedade De Educacao N.S. Auxiliadora Ltda,3,10.0,7.0,0.7
+1375345,EaD,Privada,SC,Sociedade De Educacao N.S. Auxiliadora Ltda,2,764.0,315.0,0.412
+17144,Presencial,Pública,TO,Pública,2,42.0,17.0,0.405
+40808,Presencial,Pública,TO,Pública,2,16.0,9.0,0.563
+49687,Presencial,Pública,TO,Pública,3,42.0,28.0,0.667
+86224,Presencial,Privada,RN,Ser Educacional,4,51.0,39.0,0.765
+88088,EaD,Privada,RJ,Unyead Educacional S.A.,3,232.0,147.0,0.634
+117644,Presencial,Privada,GO,Instituto De Ensino E Pesquisa Do Planalto Central Ltda - Me,4,12.0,9.0,0.75
+91099,Presencial,Privada,BA,Sociedade Educacional Arnaldo Horacio Ferreira S/C Ltda,1,12.0,3.0,0.25
+103238,Presencial,Privada,MG,Fundacao Educacional De Oliveira,2,20.0,10.0,0.5
+123687,Presencial,Privada,MG,Fundacao Educacional De Caratinga Funec,SC,1.0,,
+1524010,EaD,Privada,MG,Fundacao Educacional De Caratinga Funec,3,8.0,5.0,0.625
+4129,Presencial,Privada,MG,Fundacao Educacional De Machado,1,8.0,3.0,0.375
+112674,Presencial,Pública,GO,Pública,4,19.0,15.0,0.789
+1349759,Presencial,Privada,AP,Faculdade Meta Ltda,5,3.0,3.0,1.0
+1180714,Presencial,Privada,DF,Sociedade Educacional Tecs Cci Eireli,2,27.0,14.0,0.519
+1562405,EaD,Privada,MG,Fundacao Educacional De Formiga-Mg - Fuom,2,15.0,8.0,0.533
+1313320,EaD,Pública,PE,Pública,2,7.0,3.0,0.429
+1285821,EaD,Privada,SP,Servico Nacional De Aprendizagem Comercial Senac,4,213.0,174.0,0.817
+74180,EaD,Privada,PR,Instituto Para O Desenvolvimento Da Educacao E Cidadania Ltda,1,6.0,2.0,0.333
+1571075,EaD,Privada,GO,Centro De Estudos Octavio Dias De Oliveira,3,8.0,5.0,0.625
+118826,Presencial,Privada,SP,Sociedade Cultural E Educacional Do Interior Paulista S/S Ltda,3,7.0,5.0,0.714
+105992,Presencial,Privada,SP,Didaciebe Centro Integrado De Educacao Brasil - Europa Ltda,4,25.0,19.0,0.76
+100547,Presencial,Pública,RJ,Pública,2,56.0,28.0,0.5
+1308929,EaD,Pública,RJ,Pública,2,51.0,25.0,0.49
+8034,Presencial,Privada,SP,Escolas Padre Anchieta Ltda,4,35.0,28.0,0.8
+1485963,EaD,Privada,SP,Escolas Padre Anchieta Ltda,3,68.0,49.0,0.721
+1443195,Presencial,Privada,PR,Ânima,SC,1.0,,
+1406224,EaD,Privada,RS,Qi Faculdade E Escola Tecnicaa Ltda,3,3.0,2.0,0.667
+1279792,Presencial,Privada,PR,Grupo Escola Tecnologica De Curitiba Ltda - Epp,SC,1.0,,
+1385465,EaD,Privada,PR,Grupo Escola Tecnologica De Curitiba Ltda - Epp,2,36.0,20.0,0.556
+1047968,Presencial,Privada,PE,Ser Educacional,3,30.0,21.0,0.7
+1539116,EaD,Privada,PE,Ser Educacional,2,77.0,42.0,0.545
+47793,Presencial,Privada,SC,Fundacao Educacional Barriga Verde,3,30.0,18.0,0.6
+92054,Presencial,Privada,SP,Sociedade Educacional Atual Da Amazonia Ltda,1,20.0,5.0,0.25
+1389485,Presencial,Privada,PB,Unifuturo Faculdades Integradas Do Brasil Eireli,2,14.0,6.0,0.429
+1056475,Presencial,Privada,AM,Sociedade De Ensino Superior Estacio Amazonas Ltda,2,51.0,21.0,0.412
+1161601,EaD,Pública,MG,Pública,3,187.0,116.0,0.62
+1457132,Presencial,Pública,MG,Pública,2,21.0,12.0,0.571
+1458339,EaD,Pública,MG,Pública,1,12.0,3.0,0.25
+17079,Presencial,Pública,GO,Pública,3,11.0,7.0,0.636
+5702,Presencial,Privada,RJ,Fundacao Educacional Unificada Campograndense,3,22.0,15.0,0.682
+1136373,Presencial,Pública,BA,Pública,3,89.0,61.0,0.685
+15857,Presencial,Pública,MS,Pública,2,29.0,15.0,0.517
+1305187,Presencial,Privada,SC,Sociedade Educacional Palmitos Ltda,4,4.0,3.0,0.75
+19778,Presencial,Privada,BA,Instituicao Adventista Nordeste Brasileira De Educacao E Assistencia Social,4,32.0,26.0,0.813
+1178385,Presencial,Privada,DF,Apogeu Centro Integrado De Educacao Ltda,1,5.0,1.0,0.2
+1140278,Presencial,Privada,SP,Grupo Faveni,4,18.0,14.0,0.778
+1153884,EaD,Privada,SP,Grupo Faveni,1,163.0,50.0,0.307
+1436676,EaD,Privada,RO,Unidas Sociedade De Educacao E Cultura Ltda,1,35.0,7.0,0.2
+98178,Presencial,Privada,RS,Instituto De Desenvolvimento Educacional De Caxias Do Sul Ltda,SC,1.0,,
+117246,Presencial,Privada,RS,Instituto De Desenvolvimento Educacional De Passo Fundo Ltda,2,6.0,3.0,0.5
+117630,Presencial,Privada,SP,Cogna,SC,,,
+106143,Presencial,Privada,SP,Cogna,4,13.0,10.0,0.769
+1365129,EaD,Privada,PR,Uniao Brasileira De Faculdades - Unibf,2,47.0,26.0,0.553
+1260135,Presencial,Privada,GO,Centro Tecnologico Delta Ltda - Me,3,5.0,3.0,0.6
+1133262,Presencial,Privada,GO,Centro De Ensino Noroeste Ltda - Me,1,4.0,0.0,0.0
+1479827,EaD,Privada,GO,Centro De Ensino Noroeste Ltda - Me,1,8.0,3.0,0.375
+1404097,Presencial,Privada,PE,Ibgm - Instituto Brasileiro De Gestao & Marketing Ltda - Epp,2,9.0,5.0,0.556
+5000885,EaD,Privada,SP,Instituto Nossa Senhora Aparecida - Insa,2,17.0,8.0,0.471
+1330398,Presencial,Privada,BA,Unidade De Ensino  Pesquisa E Extensao De Riachao Do Jacuipe Eireli,3,14.0,9.0,0.643
+1304724,Presencial,Privada,PR,Centro Educacional Fatecie Ltda,2,16.0,9.0,0.563
+1440383,EaD,Privada,PR,Centro Educacional Fatecie Ltda,1,829.0,297.0,0.358
+1454982,Presencial,Privada,PR,Omega Sistema De Ensino Paranaense Ltda,4,17.0,14.0,0.824
+1523189,Presencial,Privada,MG,Ânima,2,22.0,13.0,0.591
+1635267,EaD,Pública,RO,Pública,4,12.0,9.0,0.75
+1577678,Presencial,Pública,TO,Pública,2,51.0,21.0,0.412
+1305192,Presencial,Privada,RS,Foil Ltda - Epp,5,5.0,5.0,1.0
+112712,Presencial,Privada,SP,Cogna,SC,1.0,,
+110754,Presencial,Privada,SP,Cogna,SC,,,
+118342,Presencial,Privada,SP,Faconnect Ltda,SC,1.0,,
+1498418,EaD,Privada,SP,Faconnect Ltda,1,16.0,5.0,0.313
+1422063,EaD,Privada,MG,Fundacao Educacional Monsenhor Messias,2,8.0,4.0,0.5
+118266,Presencial,Privada,MA,Grupo Educa Ltda,SC,,,
+1304820,Presencial,Privada,SP,Unimundi Educacional S.A,SC,1.0,,
+1306500,EaD,Privada,SP,Unimundi Educacional S.A,5,2.0,2.0,1.0
+1152082,Presencial,Pública,RJ,Pública,3,188.0,120.0,0.638
+1150406,Presencial,Pública,RJ,Pública,4,17.0,14.0,0.824
+1150343,Presencial,Pública,RJ,Pública,2,19.0,11.0,0.579
+1386483,EaD,Privada,PR,Sao Braz Educacional Ltda  - Me,1,418.0,150.0,0.359
+1125934,Presencial,Pública,SC,Pública,4,25.0,21.0,0.84
+1179300,Presencial,Pública,SC,Pública,5,15.0,14.0,0.933
+1307282,Presencial,Pública,SC,Pública,5,20.0,19.0,0.95
+1330648,Presencial,Pública,SC,Pública,4,28.0,21.0,0.75
+1419858,Presencial,Pública,SC,Pública,1,4.0,0.0,0.0
+1200363,Presencial,Privada,SP,Unipaulista Educacional Ltda,1,5.0,1.0,0.2
+1150372,Presencial,Pública,RJ,Pública,2,27.0,12.0,0.444
+1153477,Presencial,Pública,RJ,Pública,4,28.0,22.0,0.786
+98556,Presencial,Pública,RR,Pública,4,13.0,11.0,0.846
+1097023,EaD,Privada,RJ,Instituto De Gestao Educacional Signorelli Ltda.,4,5.0,4.0,0.8
+1126994,Presencial,Privada,SP,Fundacao Padre Albino,5,10.0,10.0,1.0
+103666,Presencial,Privada,AL,Fundacao Educacional Do Baixo Sao Francisco Dr. Raimundo Marinho,3,19.0,12.0,0.632
+9979,Presencial,Pública,AL,Pública,4,35.0,28.0,0.8
+18947,Presencial,Pública,AL,Pública,5,45.0,42.0,0.933
+85688,Presencial,Pública,AL,Pública,3,80.0,59.0,0.738
+1420814,Presencial,Pública,AL,Pública,4,10.0,8.0,0.8
+38186,Presencial,Privada,RS,Fundacao Educacional Encosta Inferior Do Nordeste,4,11.0,9.0,0.818
+21303,Presencial,Privada,SP,Instituicao Educacional Atibaiense Limitada,4,25.0,22.0,0.88
+6725,Presencial,Privada,SC,Associacao Catarinense De Ensino,5,12.0,11.0,0.917
+104292,Presencial,Pública,RS,Pública,3,13.0,9.0,0.692
+1483873,EaD,Privada,MG,Instituto Ensinar Brasil,2,147.0,61.0,0.415
+121081,EaD,Privada,PR,Opet Organizacao Paranaense De Ensino Tecnico Ltda,2,73.0,43.0,0.589
+1349494,Presencial,Privada,DF,Uniao Educacional Do Planalto Central S.A,4,33.0,27.0,0.818
+1473646,Presencial,Privada,SP,Grupo Oya Educacional Ltda,4,5.0,4.0,0.8
+1521667,EaD,Privada,SP,Grupo Oya Educacional Ltda,5,2.0,2.0,1.0
+17120,Presencial,Privada,MT,Sear - Sociedade Educacional Do Araguaia Ltda,4,15.0,12.0,0.8
+1147178,Presencial,Pública,AP,Pública,5,53.0,49.0,0.925
+122404,Presencial,Pública,SC,Pública,4,72.0,59.0,0.819
+1498073,Presencial,Privada,PE,Instituto Optometrico De Pernambuco,2,25.0,11.0,0.44
+1006200,Presencial,Privada,SP,Cogna,SC,1.0,,
+1204898,Presencial,Privada,GO,Instituto Metropolitano De Educacao E Cultura Ltda - Me,4,34.0,27.0,0.794
+1009421,Presencial,Privada,SC,Centro De Ensino Superior Santa Rita Ltda - Me,1,32.0,12.0,0.375
+1417315,EaD,Privada,RN,Facep-Faculdade Evolucao Alto Oeste Potiguar Ltda - Me,4,25.0,22.0,0.88
+1135960,Presencial,Privada,BA,Associacao Aparecidense De Educacao,SC,,,
+1455226,EaD,Privada,RJ,Sociedade Metropolitana De Educacao  Cultura E Tecnologia Sao Carlos S/S Ltda - Me,1,4.0,1.0,0.25
+1285208,Presencial,Privada,SP,Associacao Mogiana De Educacao E Cultura - Amec,SC,,,
+1440309,EaD,Privada,SP,Instituto Nacional De Cursos Integrados Ltda,SC,,,
+1300498,Presencial,Privada,BA,Fatec -Ba Faculdade De Tecnologia E Ciencias Da Bahia Ltda,3,3.0,2.0,0.667
+1075632,Presencial,Privada,SP,Associacao Sequencial De Ensino Superior,2,13.0,7.0,0.538
+1305982,EaD,Privada,RJ,Sociedade De Educacao  Cultura E Tecnologia Sao Fidelis Ltda,1,11.0,1.0,0.091
+1365061,EaD,Privada,MG,Sistema De Ensino Superior Cidade De Betim Ltda - Me,1,34.0,7.0,0.206
+1262017,Presencial,Privada,PA,Instituicao Adventista De Educacao E Assistencia Social Norte Brasileira,3,14.0,9.0,0.643
+1073856,Presencial,Privada,PR,Associacao Familia De Maria,2,10.0,4.0,0.4
+1397234,Presencial,Privada,MA,Laboro - Centro Educacional De Excelencia Ltda,2,6.0,3.0,0.5
+1481452,EaD,Privada,MA,Laboro - Centro Educacional De Excelencia Ltda,2,37.0,21.0,0.568
+1280497,Presencial,Privada,PA,Ser Educacional,2,19.0,11.0,0.579
+93396,Presencial,Privada,MG,Ânima,4,9.0,7.0,0.778
+73691,Presencial,Privada,MG,Instituto Educacional Alfaunipac S.A.,SC,,,
+121860,Presencial,Privada,MG,Fundacao Presidente Antonio Carlos,4,4.0,3.0,0.75
+1279621,Presencial,Privada,CE,Ser Educacional,5,27.0,25.0,0.926
+1331631,Presencial,Privada,CE,Ser Educacional,3,64.0,44.0,0.688
+1379291,Presencial,Pública,DF,Pública,5,14.0,13.0,0.929
+1258514,Presencial,Privada,SP,Unipiaget/Brasil,4,37.0,29.0,0.784
+1104762,Presencial,Privada,PE,Ser Educacional,4,34.0,30.0,0.882
+8973,Presencial,Pública,PR,Pública,3,14.0,10.0,0.714
+1445827,Presencial,Pública,PR,Pública,3,21.0,13.0,0.619
+1446762,Presencial,Pública,PR,Pública,4,11.0,9.0,0.818
+1108930,Presencial,Privada,DF,Instituto De Educacao Superior Horizonte Ltda,1,11.0,3.0,0.273
+1111568,Presencial,Privada,BA,Sociedade De Ensino Superior Do Nordeste Da Bahia Ltda - Me,3,10.0,6.0,0.6
+16185,Presencial,Pública,PR,Pública,4,33.0,25.0,0.758
+16336,Presencial,Pública,PR,Pública,3,30.0,21.0,0.7
+9100,Presencial,Privada,SC,Fundacao Universidade Alto Vale Do Rio Do Peixe - Funiarp,5,7.0,7.0,1.0
+9125,Presencial,Privada,SC,Fundacao Universidade Alto Vale Do Rio Do Peixe - Funiarp,3,14.0,9.0,0.643
+1446088,EaD,Privada,SC,Fundacao Universidade Alto Vale Do Rio Do Peixe - Funiarp,1,9.0,3.0,0.333
+12040,Presencial,Pública,PA,Pública,4,32.0,27.0,0.844
+1395909,Presencial,Pública,PA,Pública,4,78.0,66.0,0.846
+1419770,Presencial,Pública,PR,Pública,2,43.0,22.0,0.512
+5000402,Presencial,Pública,SC,Pública,4,18.0,15.0,0.833
+5000403,Presencial,Pública,RS,Pública,4,28.0,24.0,0.857
+1405774,EaD,Privada,SE,Cesul-Centro De Educacao Superior Ltda - Epp,1,214.0,31.0,0.145
+20438,Presencial,Privada,MG,Fundacao Presidente Antonio Carlos,5,8.0,8.0,1.0
+1396156,EaD,Privada,MT,Academia Juinense De Ensino Superior Ltda - Me,2,18.0,8.0,0.444
+1177880,Presencial,Privada,PA,Faculdade Para O Desenvolvimento Sustentavel Da Amazonia Ltda. - Me,SC,,,
+1332677,Presencial,Privada,MT,Associacao Dom Aquino Correa - Adac,1,18.0,5.0,0.278
+1313489,EaD,Privada,MG,Faculdade Unica Ltda,1,205.0,62.0,0.302
+46546,Presencial,Privada,MG,Ânima,5,4.0,4.0,1.0
+95284,Presencial,Privada,MG,Fundacao Presidente Antonio Carlos,4,9.0,8.0,0.889
+1272856,Presencial,Pública,BA,Pública,2,40.0,23.0,0.575
+1272863,Presencial,Pública,CE,Pública,4,37.0,31.0,0.838
+1517797,EaD,Pública,AP,Pública,SC,1.0,,
+1304841,EaD,Privada,SP,Associacao Educacional Latino Americana,2,38.0,16.0,0.421
+1439562,EaD,Privada,SP,Associacao Educacional Latino Americana,1,229.0,84.0,0.367
+1503751,EaD,Privada,RS,Sociedade Brasileira Para O Ensino E Pesquisa Ltda - Me,5,5.0,5.0,1.0
+1483835,Presencial,Pública,ES,Pública,5,31.0,28.0,0.903
+1142393,Presencial,Privada,SP,Iert- Instituicoes De Ensino Reunidas Tiete Ltda,4,9.0,7.0,0.778
+1526998,EaD,Privada,SP,Metropolitan Educacao Ltda.,2,148.0,68.0,0.459
+1332396,Presencial,Privada,PA,Instituto De Ciencia  Educacao E Cultura Da Amazonia - Iceca,1,19.0,5.0,0.263
+1161924,Presencial,Privada,PA,Instituto Educacional Seven Ltda,3,36.0,25.0,0.694
+1354454,EaD,Privada,PB,Centro Educacional Tres Marias Eireli,1,176.0,44.0,0.25
+1386864,Presencial,Privada,PB,Centro Educacional Tres Marias Eireli,2,11.0,6.0,0.545
+1498135,EaD,Privada,PB,Centro Educacional Tres Marias Eireli,1,72.0,22.0,0.306
+1179383,Presencial,Privada,MA,Soespe Sociedade De Educacao Superior De Pedreiras Ltda,1,56.0,19.0,0.339
+1193853,Presencial,Privada,PA,Sociedade De Educacao Amazonia Marajoara - Seama Ltda,1,35.0,10.0,0.286
+1331442,Presencial,Privada,SP,Unibr Faculdade De Botucatu Ltda.,2,2.0,1.0,0.5
+1389563,EaD,Privada,SP,Instituto Nacional De Especializacao  Educacao E Qualificacao Profissional - Ineeq,1,18.0,6.0,0.333
+1184563,Presencial,Privada,CE,Iestec- Instituto De Ensino Superior Teologico Cristao - Me,1,35.0,13.0,0.371
+1350088,EaD,Privada,CE,Iestec- Instituto De Ensino Superior Teologico Cristao - Me,1,676.0,184.0,0.272
+1331428,Presencial,Privada,SP,Frb- Faculdades Reunidas De Botucatu Ltda,4,9.0,7.0,0.778
+1185946,Presencial,Privada,CE,Instituto Educacional Integrado Ltda,2,12.0,7.0,0.583
+1206922,Presencial,Privada,MA,Faculdade De Educacao De Sao Mateus Ltda,1,17.0,5.0,0.294
+1188523,Presencial,Privada,PE,Soevasf Sociedade De Desenvolvimento Educacional  Cultural E Social Do Vale Do Sao Francisco Ltda,2,45.0,23.0,0.511
+1206349,Presencial,Privada,SP,Federal Educacional Ltda.,3,11.0,8.0,0.727
+1454501,EaD,Privada,SP,Federal Educacional Ltda.,1,110.0,40.0,0.364
+1204902,Presencial,Privada,BA,Ieb - Instituto Educacional Do Sul Da Bahia Ltda,1,18.0,2.0,0.111
+1206303,Presencial,Privada,PI,Academia De Educacao Sul Do Piaui Ltda,1,26.0,8.0,0.308
+1284212,Presencial,Privada,RS,Sociedade Educacional Sarandi  Ltda,4,7.0,6.0,0.857
+1349488,Presencial,Privada,GO,Dinamica Administracao Consultoria & Gestao S/S Ltda,4,9.0,7.0,0.778
+1442114,EaD,Pública,SP,Pública,4,1067.0,849.0,0.796
+1262371,Presencial,Privada,SP,Uniao Catalana Da Gestao Do Conhecimento Ltda,SC,,,
+12076,Presencial,Pública,PA,Pública,5,26.0,24.0,0.923
+1358414,Presencial,Privada,MG,Ânima,3,3.0,2.0,0.667
+3644,Presencial,Pública,PR,Pública,3,25.0,17.0,0.68
+8765,Presencial,Pública,PR,Pública,4,26.0,23.0,0.885
+15719,Presencial,Pública,PR,Pública,4,27.0,22.0,0.815
+95213,Presencial,Pública,PR,Pública,4,52.0,42.0,0.808
+1185841,Presencial,Pública,PR,Pública,4,26.0,20.0,0.769
+1262469,Presencial,Privada,MA,Sociedade Fam De Educacao E Tecnologias Ltda,1,10.0,2.0,0.2
+1386384,EaD,Privada,MG,Instituto Mineiro De Educacao Superior,2,293.0,161.0,0.549
+1385569,Presencial,Privada,AM,Centro De Estudos Juridicos Do Amazonas Ltda,4,12.0,9.0,0.75
+1455371,Presencial,Privada,BA,Ânima,3,3.0,2.0,0.667
+1268512,Presencial,Privada,PI,Cesp - Centro De Educacao Superior Piauiense Eireli,1,151.0,51.0,0.338
+1268503,Presencial,Privada,PI,Faeve - Faculdade Elesbao Veloso Ltda,1,15.0,0.0,0.0
+1481238,EaD,Privada,PI,Centro Educacional Malta Ltda,1,386.0,74.0,0.192
+1453829,Presencial,Pública,CE,Pública,4,14.0,11.0,0.786
+113747,Presencial,Privada,AL,Fundacao Educacional Do Baixo Sao Francisco Dr. Raimundo Marinho,1,13.0,5.0,0.385
+1441956,EaD,Privada,MG,Faculdade De Administracao  Ciencias E Educacao - Famart Ltda,2,48.0,25.0,0.521
+1414239,EaD,Privada,PB,Reboucas Educacional Ltda,1,27.0,7.0,0.259
+1283817,Presencial,Privada,ES,Multivix Vila Velha - Ensino  Pesquisa E Extensao Ltda,4,36.0,27.0,0.75
+1284294,Presencial,Privada,CE,Centro De Ensino Superior Brasileiro Ltda,2,63.0,30.0,0.476
+1307553,Presencial,Privada,SP,Instituto De Servicos Educacionais Vale Do Paranapanema Ltda,3,9.0,6.0,0.667
+1288031,Presencial,Privada,BA,Atmos Educacao - Reconcavo Ltda,3,15.0,10.0,0.667
+1292298,Presencial,Privada,BA,Ânima,4,4.0,3.0,0.75
+113821,Presencial,Privada,MG,Centro Universitario Imepac Ltda,SC,,,
+1304947,Presencial,Privada,SP,Faculdade Unita Ltda,SC,1.0,,
+1515195,EaD,Privada,CE,Instituto Audy Azevedo,4,8.0,6.0,0.75
+1388488,Presencial,Privada,PE,Centro De Ensino Superior Santissima Trindade Limitada,3,48.0,34.0,0.708
+1416631,EaD,Privada,MT,Mantenedora Educacional Pelegrino Cipriani Ltda,3,13.0,8.0,0.615
+1306367,Presencial,Privada,SP,Instituto Educacional E Cultural Xv De Novembro,3,5.0,3.0,0.6
+1417127,EaD,Privada,RO,Uniao Das Instituicoes De Ensino Superior Sapiens S.A,4,10.0,8.0,0.8
+1322936,Presencial,Privada,SP,Instituto Professor Amaro De Araujo Lima Sobrinho,2,12.0,5.0,0.417
+1325693,Presencial,Privada,CE,Cen - Centro De Ensino Superior E Capacitacao Ltda - Epp,2,17.0,10.0,0.588
+1350609,Presencial,Privada,PR,Unise Educacional Ltda,2,9.0,5.0,0.556
+1333183,Presencial,Privada,PE,Alpha Sistemas Educacionais E Treinamentos - Eireli,2,38.0,18.0,0.474
+1396211,Presencial,Privada,CE,Uniao Estudantil Do Sertao Central - Unesc Ltda,1,27.0,6.0,0.222
+1333567,Presencial,Privada,CE,Instituto Teologico Padre Giuliano - Itepagi,2,54.0,32.0,0.593
+1336781,Presencial,Privada,PA,Sociedade Educacional Atual Da Amazonia Ltda,3,16.0,10.0,0.625
+1411529,EaD,Privada,GO,Hrn Participacoes Ltda,2,36.0,17.0,0.472
+1336543,Presencial,Privada,SE,Sociedade De Educacao Superior Do Centro Sul De Sergipe Ltda,1,101.0,21.0,0.208
+1350106,Presencial,Privada,SP,Associacao Potencial De Ensino,3,9.0,6.0,0.667
+1350336,Presencial,Privada,PE,Iespe- Instituto De Educacao Superior De Pernambuco Ltda - Me,1,23.0,9.0,0.391
+1454591,Presencial,Privada,AM,Faculdade Amazonas Ltda,2,10.0,5.0,0.5
+1350812,Presencial,Privada,CE,Instituto Teologico Padre Giuliano - Itepagi,2,81.0,37.0,0.457
+1479083,EaD,Privada,MA,Faculdade Supremo Redentor Ltda - Epp,1,28.0,6.0,0.214
+1352010,Presencial,Privada,SP,Associacao Pedagogica Rudolf Steiner,4,12.0,9.0,0.75
+1372219,Presencial,Privada,CE,Cesma - Centro De Ensino Superior De Maracanau Ltda,2,16.0,8.0,0.5
+1390170,Presencial,Privada,MA,Instituto Maranhao Amazonia De Ensino Superior Ltda,2,6.0,3.0,0.5
+1470479,EaD,Privada,MG,Centro Educacional Sul Mineiro Ltda - Me,1,25.0,6.0,0.24
+1365557,Presencial,Privada,CE,Instituto Melo De Educacao Ltda,2,59.0,27.0,0.458
+1367635,Presencial,Privada,PI,Faculdade De Ensino Superior De Parnaiba Ltda S/S,4,15.0,12.0,0.8
+1478757,EaD,Privada,PI,Faculdade De Ensino Superior De Parnaiba Ltda S/S,1,38.0,9.0,0.237
+1416849,EaD,Privada,PE,Centro De Ensino Grau T Ltda.,3,30.0,18.0,0.6
+1409767,EaD,Privada,SP,Associacao De Educacao E Novas Tecnologias Phorte,1,3.0,1.0,0.333
+1474297,EaD,Privada,MG,Instituto De Educacao Superior Latinoamericano - Iesla,SC,,,
+2500068,Presencial,Pública,PR,Pública,4,12.0,9.0,0.75
+1395806,Presencial,Privada,SP,Faculdade Sao Paulo Ltda - Me,1,4.0,1.0,0.25
+1385952,Presencial,Privada,RN,Complexo Educacional  Eventos  Editora E Educacao De Ensino Superior Ltda,2,15.0,7.0,0.467
+1406728,Presencial,Privada,PE,Faculdade Vale Do Pajeu Ltda - Epp,4,8.0,6.0,0.75
+1385020,Presencial,Privada,MS,Instituto Sul-Matogrossense De Ensino Superior Ltda,3,10.0,6.0,0.6
+1417220,EaD,Privada,MS,Instituto Sul-Matogrossense De Ensino Superior Ltda,1,8.0,3.0,0.375
+1386407,Presencial,Privada,SP,Enau Educacional Ltda,4,17.0,14.0,0.824
+1406711,Presencial,Privada,PB,Sucesso Formacao Profissional Ltda,1,59.0,10.0,0.169
+1408201,EaD,Privada,PB,Sucesso Formacao Profissional Ltda,1,335.0,95.0,0.284
+1389030,Presencial,Privada,SP,Faculdade Vanguarda Ltda,4,8.0,7.0,0.875
+1416434,EaD,Privada,RS,Centro Educacional Unintese Ltda - Me,3,14.0,10.0,0.714
+1428649,EaD,Privada,GO,Instituto De Educacao Do Norte Goiano Ltda - Me,1,153.0,10.0,0.065
+1508912,EaD,Privada,SC,Sociedade De Educacao  Cultura E Tecnologia Sao Fidelis Ltda,2,223.0,92.0,0.413
+1509279,Presencial,Privada,GO,Faculdades Integradas Da America Do Sul Ltda,2,9.0,4.0,0.444
+1428844,EaD,Privada,SP,Faculdade Book Play Ltda,1,2.0,0.0,0.0
+1527407,Presencial,Privada,MG,Ânima,5,4.0,4.0,1.0
+1412306,EaD,Privada,PR,Sopec - Sociedade De Pesquisa  Ensino E Cultura Eireli - Me - Me,1,10.0,1.0,0.1
+1429277,EaD,Privada,MG,Ibe - Instituto Brasileiro De Ensino Ltda - Me,1,16.0,3.0,0.188
+1427802,EaD,Privada,SP,Associacao Keppe E Pacheco,4,106.0,81.0,0.764
+1428233,EaD,Privada,GO,Instituto De Educacao Superior De Porangatu Ltda,1,63.0,7.0,0.111
+1435329,EaD,Privada,ES,Instituicao Superior De Ensino  Pesquisa E Extensao Ltda,1,25.0,9.0,0.36
+1428780,EaD,Privada,ES,Shift+ Tecnologia Educacional - Eireli,4,9.0,7.0,0.778
+1431158,EaD,Privada,BA,Dominius Centro Educacional Ltda,1,150.0,21.0,0.14
+1434098,EaD,Privada,BA,Arque Consultoria Educacional Ltda  - Me,1,90.0,29.0,0.322
+1572124,Presencial,Privada,SC,Ânima,SC,1.0,,
+94307,Presencial,Pública,MA,Pública,4,44.0,36.0,0.818
+1486479,Presencial,Pública,MA,Pública,3,14.0,10.0,0.714
+1625070,Presencial,Pública,MA,Pública,2,27.0,16.0,0.593
+1625083,Presencial,Pública,MA,Pública,2,33.0,18.0,0.545
+1625090,Presencial,Pública,MA,Pública,2,31.0,13.0,0.419
+1625095,Presencial,Pública,MA,Pública,1,34.0,11.0,0.324
+1547957,Presencial,Privada,SP,Igreja Batista Da Cidade De Sao Jose Dos Campos,2,16.0,8.0,0.5
+1536410,Presencial,Privada,CE,Associacao Educacional  Cultural E Social Da Ibiapaba (Aecsi),2,37.0,21.0,0.568
+14122,Presencial,Pública,GO,Pública,4,31.0,24.0,0.774
+91969,Presencial,Pública,PE,Pública,5,63.0,60.0,0.952
+104156,Presencial,Pública,PI,Pública,5,35.0,35.0,1.0
+14090,Presencial,Pública,GO,Pública,4,28.0,22.0,0.786
+23,Presencial,Pública,MT,Pública,3,19.0,14.0,0.737
+17142,Presencial,Pública,TO,Pública,2,59.0,35.0,0.593

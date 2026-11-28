@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ENADE Pedagogia 2005–2025</title>
+<meta name="description" content="Desempenho e perfil dos concluintes de Pedagogia no ENADE, presencial e EaD, de 2005 a 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+/* Layout: cabeçalho, filtros, abas; cartões em grade fluida. Presencial = azul, EaD = laranja em todo o painel. */
+:root{--fg:#1d2430;--muted:#5b6474;--bg:#f6f7f9;--panel:#ffffff;--line:#dde1e7;--grid:#e9ecf0;--axis:#9aa3b0;
+--pres:#2f6db5;--ead:#d9822b;--pub:#2e9a6a;--bad:#c8362b;--good:#2e7d4f;--warn:#b7791f;
+--c1:#c8362b;--c2:#e08a4a;--c3:#c9c3b6;--c4:#6aa5d6;--c5:#2f6db5;--sc:#9aa3b0;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,serif;--r:8px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fg:#e6e9ee;--muted:#a3abb8;--bg:#14181f;--panel:#1c222b;--line:#2d3540;--grid:#262e38;--axis:#6c7685;
+--pres:#6ea2e6;--ead:#f0a35c;--pub:#5cc28a;--bad:#f07167;--good:#5cc28a;--warn:#e0a84a;--c1:#f07167;--c2:#f0a35c;--c3:#59616d;--c4:#8bbcea;--c5:#6ea2e6;--sc:#6c7685;color-scheme:dark}}
+:root[data-theme="dark"]{--fg:#e6e9ee;--muted:#a3abb8;--bg:#14181f;--panel:#1c222b;--line:#2d3540;--grid:#262e38;--axis:#6c7685;
+--pres:#6ea2e6;--ead:#f0a35c;--pub:#5cc28a;--bad:#f07167;--good:#5cc28a;--warn:#e0a84a;--c1:#f07167;--c2:#f0a35c;--c3:#59616d;--c4:#8bbcea;--c5:#6ea2e6;--sc:#6c7685;color-scheme:dark}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.5}
+.wrap{max-width:1280px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:17px;font-weight:600;margin:0;text-wrap:balance}
+h3{font-size:15px;font-weight:600;margin:0}
+p{margin:0;max-width:78ch}
+.lede{font-size:16px}
+.note{color:var(--muted);font-size:12.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.ctl label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+select{appearance:none;font:inherit;font-size:14px;color:var(--fg);background-color:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 30px 6px 10px;max-width:100%;
+background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+select:focus-visible,.tab:focus-visible,th:focus-visible{outline:2px solid var(--pres);outline-offset:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line)}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;padding:8px 12px;border-bottom:2px solid transparent;cursor:pointer}
+.tab[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--fg)}
+.sec{display:flex;flex-direction:column;gap:20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.kpi .lab{font-size:12px;color:var(--muted)}
+.kpi .val{font-family:var(--serif);font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.chart{position:relative;min-height:250px;width:100%}
+.chart svg{display:block;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.tick{fill:var(--muted);font-size:12px;font-family:var(--sans)}
+.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:0 4px 14px rgba(20,30,50,.14);border-radius:6px;padding:6px 8px;font-size:12px;white-space:nowrap;z-index:5;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child,.tx{text-align:left}
+td.tx{max-width:30ch;overflow:hidden;text-overflow:ellipsis}
+th{color:var(--muted);font-weight:600;white-space:normal;vertical-align:bottom}
+th[data-k]{cursor:pointer;user-select:none}
+th[aria-sort="descending"]::after{content:" ↓"} th[aria-sort="ascending"]::after{content:" ↑"}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,38%) 1fr auto;gap:8px;align-items:center;font-size:12.5px}
+.bar .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tr{height:12px;background:var(--grid);border-radius:2px;overflow:hidden;display:flex}
+.bar .vl{color:var(--muted);font-variant-numeric:tabular-nums;min-width:9ch;text-align:right}
+.find{display:flex;flex-direction:column;gap:14px;max-width:84ch}
+.find li{margin-bottom:6px}
+.find h3{margin-top:6px}
+.pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:12px;border:1px solid var(--line)}
+details{border-top:1px solid var(--line);padding-top:8px}
+details summary{cursor:pointer;font-weight:600}
+details ul{line-height:1.55;max-width:84ch}
+.foot{color:var(--muted);font-size:12px}
+.foot a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <h1>ENADE Pedagogia: desempenho e perfil dos concluintes, presencial e EaD (2005–2025)</h1>
+    <p class="lede" id="lede">Carregando os dados…</p>
+    <p class="note">Fonte: microdados do ENADE (INEP) de 2005, 2008, 2011, 2014, 2017, 2021, 2024 e 2025 (Pedagogia, concluintes) e conceitos Enade das Licenciaturas 2025.</p>
+  </header>
+
+  <div class="ctl" id="filtros">
+    <label for="f-rede">Rede<select id="f-rede"><option value="">Todas</option><option>Pública</option><option>Privada</option></select></label>
+    <label for="f-reg">Região do curso<select id="f-reg"><option value="">Brasil</option><option>Norte</option><option>Nordeste</option><option>Sudeste</option><option>Sul</option><option>Centro-Oeste</option></select></label>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Seções">
+    <button class="tab" role="tab" data-tab="sintese" aria-selected="true">Síntese</button>
+    <button class="tab" role="tab" data-tab="historico" aria-selected="false">Desempenho 2005–2021</button>
+    <button class="tab" role="tab" data-tab="nova" aria-selected="false">Nova prova 2024–2025</button>
+    <button class="tab" role="tab" data-tab="dist" aria-selected="false">Distribuição das notas</button>
+    <button class="tab" role="tab" data-tab="perfil" aria-selected="false">Perfil do aluno</button>
+    <button class="tab" role="tab" data-tab="grupos" aria-selected="false">Instituições e grupos</button>
+    <button class="tab" role="tab" data-tab="estrategia" aria-selected="false">Análises estratégicas</button>
+    <button class="tab" role="tab" data-tab="metodo" aria-selected="false">Método</button>
+  </nav>
+
+  <!-- SÍNTESE -->
+  <section class="sec" id="sintese">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid">
+      <div class="card">
+        <h2>A distância entre EaD e presencial cresceu a cada edição</h2>
+        <p class="note">Diferença de média (EaD − presencial) em desvios-padrão (d de Cohen), para comparar a prova antiga (escala 0–100 clássica) e a nova (TRI). Valores negativos: EaD abaixo do presencial.</p>
+        <div class="chart" id="ch-d"></div>
+      </div>
+      <div class="card">
+        <h2>EaD já é a maioria dos concluintes avaliados</h2>
+        <p class="note">Participação da EaD entre os concluintes presentes com nota válida.</p>
+        <div class="chart" id="ch-share"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTÓRICO -->
+  <section class="sec" id="historico" hidden>
+    <p class="note">Prova antiga (2005–2021): nota geral = 25% Formação Geral (FG) + 75% Componente Específico (CE), escala 0–100. Cada edição tem uma prova diferente: compare EaD e presencial dentro do mesmo ano; a queda geral de 2021 reflete uma prova mais difícil, sobretudo em FG.</p>
+    <div class="legend"><span><i class="sw" style="background:var(--pres)"></i>Presencial</span><span><i class="sw" style="background:var(--ead)"></i>EaD</span></div>
+    <div class="grid">
+      <div class="card"><h2>Nota geral</h2><div class="chart" id="ch-ger"></div></div>
+      <div class="card"><h2>Formação Geral (FG)</h2><div class="chart" id="ch-fg"></div></div>
+      <div class="card"><h2>Componente Específico (CE)</h2><div class="chart" id="ch-ce"></div></div>
+      <div class="card"><h2>Diferença EaD − presencial (pontos)</h2><p class="note">Barras abaixo de zero: EaD com média menor.</p><div class="chart" id="ch-gap"></div></div>
+    </div>
+    <div class="card">
+      <h2>Tabela por edição</h2>
+      <div class="tw"><table id="tb-hist"><thead><tr><th>Ano</th><th>Presentes EaD</th><th>Presentes presencial</th><th>Geral EaD</th><th>Geral pres.</th><th>FG EaD</th><th>FG pres.</th><th>CE EaD</th><th>CE pres.</th><th>d (EaD − pres.)</th></tr></thead><tbody></tbody></table></div>
+      <p class="note">2005 e 2008 foram amostrais (médias ponderadas pelo peso amostral). Nesses anos, a modalidade foi identificada pelo código do curso para 78% e 90% dos presentes; o restante fica fora da comparação.</p>
+    </div>
+  </section>
+
+  <!-- NOVA PROVA -->
+  <section class="sec" id="nova" hidden>
+    <p class="note">Enade das Licenciaturas: 2024 foi uma edição experimental (sem conceito publicado); em 2025 a prova passou a ser a da Prova Nacional Docente, com TRI e conceito pelo percentual de concluintes no padrão 1 de proficiência ou acima. As notas não são comparáveis com 2005–2021.</p>
+    <div class="grid">
+      <div class="card"><h2>Notas médias por modalidade</h2><div class="legend"><span><i class="sw" style="background:var(--pres)"></i>Presencial</span><span><i class="sw" style="background:var(--ead)"></i>EaD</span></div><div class="chart" id="ch-nova"></div></div>
+      <div class="card"><h2>Concluintes no padrão 1 de proficiência ou acima (2025)</h2><p class="note">Soma dos concluintes no padrão ÷ participantes, por modalidade e rede (arquivo oficial de conceitos).</p><div class="bars" id="bars-padrao"></div></div>
+    </div>
+    <div class="card">
+      <h2>Distribuição dos cursos por Conceito Enade 2025</h2>
+      <div class="legend"><span><i class="sw" style="background:var(--c1)"></i>1</span><span><i class="sw" style="background:var(--c2)"></i>2</span><span><i class="sw" style="background:var(--c3)"></i>3</span><span><i class="sw" style="background:var(--c4)"></i>4</span><span><i class="sw" style="background:var(--c5)"></i>5</span><span><i class="sw" style="background:var(--sc)"></i>Sem conceito</span></div>
+      <div class="bars" id="bars-conceito"></div>
+      <p class="note">Percentual de todos os cursos de cada grupo, incluindo os sem conceito. Ao lado, o número de cursos e a parcela com conceito 1 ou 2 sobre esse total. Nos cartões da Síntese e nas Análises, a parcela exclui os cursos sem conceito.</p>
+    </div>
+  </section>
+
+  <!-- DISTRIBUIÇÃO -->
+  <section class="sec" id="dist" hidden>
+    <div class="ctl"><label for="f-ano-dist">Edição<select id="f-ano-dist"></select></label></div>
+    <div class="grid">
+      <div class="card">
+        <h2>Distribuição da nota geral dos concluintes</h2>
+        <div class="legend"><span><i class="sw" style="background:var(--pres)"></i>Presencial</span><span><i class="sw" style="background:var(--ead)"></i>EaD</span></div>
+        <div class="chart" id="ch-hist"></div>
+        <p class="note">Percentual dos presentes de cada modalidade em faixas de 5 pontos.</p>
+      </div>
+      <div class="card">
+        <h2>Médias dos cursos</h2>
+        <p class="note">Cada ponto é um curso (média dos seus concluintes); tamanho proporcional aos presentes. A linha marca a média da modalidade.</p>
+        <div class="chart" id="ch-strip"></div>
+      </div>
+    </div>
+    <div class="card"><h2>Resumo da distribuição</h2><div class="tw"><table id="tb-dist"><thead><tr><th>Modalidade</th><th>Presentes</th><th>Média</th><th>Desvio-padrão</th><th>P25</th><th>Mediana</th><th>P75</th><th>% abaixo de 30</th></tr></thead><tbody></tbody></table></div><p class="note">Percentis aproximados a partir das faixas de 5 pontos.</p></div>
+  </section>
+
+  <!-- PERFIL -->
+  <section class="sec" id="perfil" hidden>
+    <div class="ctl"><label for="f-ind">Indicador<select id="f-ind"></select></label></div>
+    <div class="grid">
+      <div class="card"><h2 id="perfil-tit">Indicador ao longo das edições</h2><div class="legend"><span><i class="sw" style="background:var(--pres)"></i>Presencial</span><span><i class="sw" style="background:var(--ead)"></i>EaD</span></div><div class="chart" id="ch-perfil"></div><p class="note" id="perfil-nota"></p></div>
+      <div class="card"><h2>Diferença de perfil na edição mais recente disponível</h2><p class="note">EaD − presencial, em pontos percentuais (idade em anos).</p><div class="bars" id="bars-perfil"></div></div>
+    </div>
+    <div class="card"><h2>Todos os indicadores por edição</h2><div class="tw"><table id="tb-perfil"><thead></thead><tbody></tbody></table></div><p class="note">Percentuais sobre as respostas válidas. Os itens do questionário mudam entre edições: cada indicador usa a pergunta equivalente de cada ano (ver Método).</p></div>
+  </section>
+
+  <!-- GRUPOS -->
+  <section class="sec" id="grupos" hidden>
+    <div class="ctl">
+      <label for="f-ano-g">Edição<select id="f-ano-g"></select></label>
+      <label for="f-mod-g">Modalidade<select id="f-mod-g"><option value="EaD">EaD</option><option value="Presencial">Presencial</option><option value="">Todas</option></select></label>
+    </div>
+    <div class="grid">
+      <div class="card"><h2>Grupos com mais concluintes avaliados</h2><p class="note">Barra: presentes. Valor: nota média dos concluintes do grupo e, entre parênteses, a diferença para a média da edição.</p><div class="bars" id="bars-grupos"></div></div>
+      <div class="card"><h2>Conceito Enade 2025 por grupo (EaD privada)</h2><p class="note">Concluintes no padrão 1 ou acima e cursos com conceito 1 ou 2. Grupos com mais participantes.</p><div class="tw"><table id="tb-conc-g"><thead><tr><th data-k="grupo" class="tx">Grupo</th><th data-k="cursos">Cursos</th><th data-k="part">Participantes</th><th data-k="p">% no padrão 1+</th><th data-k="c12">% cursos 1–2</th></tr></thead><tbody></tbody></table></div></div>
+    </div>
+    <div class="card"><h2>Cursos da edição</h2><p class="note">Clique no cabeçalho para ordenar.</p><div class="tw"><table id="tb-cursos"><thead><tr><th data-k="ies_nome" class="tx">IES</th><th data-k="grupo" class="tx">Grupo</th><th data-k="modl" class="tx">Modalidade</th><th data-k="rede" class="tx">Rede</th><th data-k="uf">UF</th><th data-k="pres">Presentes</th><th data-k="nt_ger">Nota geral</th><th data-k="conceito">Conceito 2025</th></tr></thead><tbody></tbody></table></div><p class="note">Os 60 cursos com mais presentes no filtro atual.</p></div>
+  </section>
+
+  <!-- ESTRATÉGIA -->
+  <section class="sec" id="estrategia" hidden>
+    <div class="card find" id="achados"></div>
+  </section>
+
+  <!-- MÉTODO -->
+  <section class="sec" id="metodo" hidden>
+    <details open><summary>Bases e tratamento</summary><ul>
+      <li>Microdados do ENADE (INEP), área Pedagogia (código 20 em 2005–2008; 2001 a partir de 2011), apenas concluintes. 2005 e 2008 foram amostrais e incluíam ingressantes: aqui só concluintes, com o peso amostral.</li>
+      <li>Nos microdados públicos (LGPD), cada arquivo tem as linhas embaralhadas de forma independente; a única chave comum é o código do curso. Por isso todos os indicadores são calculados por curso e depois somados. Não é possível cruzar nota e perfil do mesmo estudante.</li>
+      <li>Nota válida: presença com resultado válido (código 555). Médias ponderadas pelos presentes de cada curso.</li>
+      <li>Modalidade: variável oficial a partir de 2011. Em 2005 e 2008, inferida pelo código do curso em edições posteriores do ENADE e no Censo da Educação Superior 2009 (78% e 90% dos presentes identificados).</li>
+      <li>Rede pública: categorias federal, estadual, municipal e especial. Região: a do curso no cadastro; na EaD, em geral a da sede.</li>
+      <li>Validação: FG 2021 = 29,0 e CE 2008 (concluintes) = 49,1, iguais aos relatórios de síntese do INEP; FG 2014 = 49,2, idem.</li>
+    </ul></details>
+    <details><summary>Comparabilidade</summary><ul>
+      <li>2005–2021: prova com FG (25%) e CE (75%), escala 0–100, diferente a cada edição. Comparações válidas dentro de cada ano; tendências de nível entre anos devem ser lidas com cautela.</li>
+      <li>2024: Enade das Licenciaturas experimental, com TRI e sem conceito publicado. 2025: instrumento da Prova Nacional Docente, com TRI; conceito pelo percentual de concluintes no padrão 1 de proficiência ou acima.</li>
+      <li>Para comparar eras, o painel usa a diferença padronizada (d de Cohen): diferença de médias dividida pelo desvio-padrão combinado das duas modalidades.</li>
+    </ul></details>
+    <details><summary>Indicadores de perfil</summary><ul>
+      <li>Pretos, pardos e indígenas; mãe com no máximo o ensino fundamental; ensino médio todo em escola pública (até 2021); renda familiar de até cerca de 3 salários mínimos (até 3 SM em 2005–2008; até 1,5 + 1,5–3 SM depois); trabalha durante o curso (a partir de 2011); estuda no máximo 2–3 horas por semana fora da aula; ensino médio no Curso Normal/magistério (até 2021); escolheu o curso por ser a distância (2014–2021); pretende exercer o magistério como atuação principal (2024–2025); avaliação média do curso (itens 27–68, escala 1–6, 2014–2021).</li>
+    </ul></details>
+  </section>
+
+  <p class="foot">Painel estático; dados e scripts em <a href="https://github.com/vilardani/enadepedagogiaead">github.com/vilardani/enadepedagogiaead</a>.</p>
+</div>
+
+<script>
+const S = {rede: '', reg: '', anoDist: 2025, ind: 'idade', anoG: 2025, modG: 'EaD', sortC: {k: 'pres', d: -1}, sortG: {k: 'part', d: -1}};
+const L = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$', '']});
+const F = {i: v => v == null || isNaN(v) ? '—' : L.format(',d')(Math.round(v)), d1: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v),
+  d2: v => v == null || isNaN(v) ? '—' : L.format(',.2f')(v), p: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v) + '%',
+  sg: v => v == null || isNaN(v) ? '—' : (v > 0 ? '+' : '') + L.format(',.1f')(v)};
+const UFS = {11:'RO',12:'AC',13:'AM',14:'RR',15:'PA',16:'AP',17:'TO',21:'MA',22:'PI',23:'CE',24:'RN',25:'PB',26:'PE',27:'AL',28:'SE',29:'BA',31:'MG',32:'ES',33:'RJ',35:'SP',41:'PR',42:'SC',43:'RS',50:'MS',51:'MT',52:'GO',53:'DF'};
+const COL = {Presencial: 'var(--pres)', EaD: 'var(--ead)'};
+const ANT = [2005, 2008, 2011, 2014, 2017, 2021], NOVA = [2024, 2025], ANOS = ANT.concat(NOVA);
+const IND = [
+  ['idade', 'Idade média (anos)', 'a'], ['idade30', '30 anos ou mais', '%'], ['fem', 'Mulheres', '%'], ['ppi', 'Pretos, pardos e indígenas', '%'],
+  ['mae_fund', 'Mãe com até o ensino fundamental', '%'], ['em_publica', 'Ensino médio todo em escola pública', '%'], ['renda_3sm', 'Renda familiar até cerca de 3 SM', '%'],
+  ['trabalha', 'Trabalha durante o curso', '%'], ['estudo_pouco', 'Estuda até 2–3 h por semana fora da aula', '%'], ['em_normal', 'Ensino médio no Curso Normal (magistério)', '%'],
+  ['escolha_ead', 'Escolheu o curso por ser a distância', '%'], ['magisterio', 'Pretende exercer o magistério como atuação principal', '%'], ['aval', 'Avaliação média do curso (1–6)', 'n']];
+let AG, CU, CC;
+
+const filt = r => (!S.rede || r.rede === S.rede) && (!S.reg || r.regiao === S.reg);
+function sum(rows) {
+  const o = {}; rows.forEach(r => { for (const k in r) if (typeof r[k] === 'number') o[k] = (o[k] || 0) + r[k]; }); return o;
+}
+function byYM() { // ano × modalidade, somas
+  const m = new Map();
+  AG.filter(r => filt(r) && r.modl !== 'Não identificada').forEach(r => { const k = r.ano + '|' + r.modl; (m.get(k) || m.set(k, []).get(k)).push(r); });
+  const o = {}; for (const [k, v] of m) o[k] = sum(v); return o;
+}
+const mean = (o, k) => o && o.pres > 0 && o['s_' + k] ? o['s_' + k] / o.pres : null;
+const sdv = (o, k) => { const m = mean(o, k); return m == null ? null : Math.sqrt(Math.max(0, o['q_' + k] / o.pres - m * m)); };
+const pct = (o, k) => o && o[k + '_n'] > 0 ? 100 * o[k + '_s'] / o[k + '_n'] : null;
+function ind(o, k) {
+  if (!o) return null;
+  if (k === 'idade') return o.idade_n > 0 ? o.idade_s / o.idade_n : null;
+  if (k === 'idade30') return o.idade_n > 0 ? 100 * o.idade30_s / o.idade_n : null;
+  if (k === 'aval') return o.aval_n > 0 ? o.aval_s / o.aval_n : null;
+  return pct(o, k);
+}
+function dCohen(e, p) { const me = mean(e, 'nt_ger'), mp = mean(p, 'nt_ger'); if (me == null || mp == null) return null; const s = Math.sqrt((sdv(e, 'nt_ger') ** 2 + sdv(p, 'nt_ger') ** 2) / 2); return (me - mp) / s; }
+
+/* ---------- gráficos ---------- */
+function tip(el) { const t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t);
+  return {show(lines, x, y) { t.replaceChildren(...lines.map(l => { const d = document.createElement('div'); d.textContent = l; return d; })); t.hidden = false; const w = el.clientWidth; t.style.left = Math.max(0, Math.min(w - t.offsetWidth, x + 12)) + 'px'; t.style.top = Math.max(0, y - 10) + 'px'; }, hide() { t.hidden = true; }}; }
+function lines(el, years, series, o = {}) {
+  el.replaceChildren(); const W = Math.max(300, el.clientWidth), H = o.h || 250, m = {t: 14, r: 16, b: 28, l: 44};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', o.aria || '');
+  const vals = series.flatMap(s => s.v).filter(v => v != null);
+  const lo = o.min != null ? o.min : Math.min(0, d3.min(vals)), hi = o.max != null ? o.max : d3.max(vals);
+  const y = d3.scaleLinear().domain([lo, hi]).nice().range([H - m.b, m.t]);
+  const x = d3.scalePoint().domain(years).range([m.l + 8, W - m.r - 8]);
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y).attr('stroke', 'var(--grid)');
+  svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('class', 'tick').attr('x', m.l - 6).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(o.fmt || F.i);
+  svg.append('g').selectAll('text').data(years).join('text').attr('class', 'tick').attr('x', x).attr('y', H - 8).attr('text-anchor', 'middle').text(d => d);
+  if (o.sep) { const xs = (x(2021) + x(2024)) / 2; svg.append('line').attr('x1', xs).attr('x2', xs).attr('y1', m.t).attr('y2', H - m.b).attr('stroke', 'var(--axis)').attr('stroke-dasharray', '3 3');
+    svg.append('text').attr('class', 'tick').attr('x', xs + 4).attr('y', m.t + 10).text('nova prova'); }
+  series.forEach(s => {
+    const pts = years.map((yr, i) => ({yr, v: s.v[i]})).filter(p => p.v != null);
+    const segs = o.sep ? [pts.filter(p => p.yr <= 2021), pts.filter(p => p.yr >= 2024)] : [pts];
+    segs.forEach(sg => svg.append('path').datum(sg).attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', 2.5).attr('d', d3.line().x(p => x(p.yr)).y(p => y(p.v))));
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', p => x(p.yr)).attr('cy', p => y(p.v)).attr('r', 3.5).attr('fill', s.c);
+    const last = pts.at(-1); if (last && o.endLabel !== false) svg.append('text').attr('class', 'tick').attr('x', x(last.yr) + 6).attr('y', y(last.v) + 4).attr('fill', s.c).style('fill', s.c).text((o.fmt || F.d1)(last.v));
+  });
+  const tp = tip(el);
+  svg.append('rect').attr('x', m.l).attr('width', W - m.l - m.r).attr('height', H).attr('fill', 'transparent').on('pointermove', ev => {
+    const [px, py] = d3.pointer(ev); const yr = years.reduce((a, b) => Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a);
+    const i = years.indexOf(yr); tp.show([String(yr), ...series.filter(s => s.v[i] != null).map(s => `${s.n}: ${(o.fmt || F.d1)(s.v[i])}`)], x(yr), py);
+  }).on('pointerleave', () => tp.hide());
+}
+function barsSigned(el, years, vals, o = {}) {
+  el.replaceChildren(); const W = Math.max(300, el.clientWidth), H = o.h || 250, m = {t: 18, r: 12, b: 28, l: 44};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', o.aria || '');
+  const ext = d3.extent(vals.filter(v => v != null).concat([0]));
+  const y = d3.scaleLinear().domain(ext).nice().range([H - m.b, m.t]);
+  const x = d3.scaleBand().domain(years).range([m.l, W - m.r]).padding(0.35);
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y).attr('stroke', 'var(--grid)');
+  svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('class', 'tick').attr('x', m.l - 6).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(o.fmt || F.d1);
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', 'var(--axis)');
+  const d = years.map((yr, i) => ({yr, v: vals[i]})).filter(p => p.v != null);
+  svg.append('g').selectAll('rect').data(d).join('rect').attr('x', p => x(p.yr)).attr('width', x.bandwidth()).attr('y', p => Math.min(y(0), y(p.v))).attr('height', p => Math.abs(y(p.v) - y(0)))
+    .attr('fill', p => o.color ? o.color(p) : 'var(--ead)').append('title').text(p => `${p.yr}: ${(o.fmt || F.d1)(p.v)}`);
+  svg.append('g').selectAll('text').data(d).join('text').attr('class', 'tick').attr('x', p => x(p.yr) + x.bandwidth() / 2).attr('y', p => p.v < 0 ? y(p.v) + 14 : y(p.v) - 4).attr('text-anchor', 'middle').text(p => (o.fmt || F.d1)(p.v));
+  svg.append('g').selectAll('text').data(years).join('text').attr('class', 'tick').attr('x', yr => x(yr) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(d => d);
+}
+function hbars(el, rows, o) {
+  el.replaceChildren(); const mx = o.max || d3.max(rows, r => d3.sum(o.stack ? o.stack.map(s => r[s.k] || 0) : [r[o.v] || 0])) || 1;
+  rows.forEach(r => { const b = document.createElement('div'); b.className = 'bar';
+    const n = document.createElement('span'); n.className = 'nm'; n.textContent = r[o.label]; n.title = r[o.label];
+    const tr = document.createElement('span'); tr.className = 'tr';
+    (o.stack || [{k: o.v, c: o.c}]).forEach(s => { const f = document.createElement('span'); f.style.height = '100%'; f.style.width = (100 * (r[s.k] || 0) / mx) + '%'; f.style.background = typeof s.c === 'function' ? s.c(r) : s.c; f.title = s.t ? s.t(r) : ''; tr.appendChild(f); });
+    const v = document.createElement('span'); v.className = 'vl'; v.textContent = o.fmt(r);
+    b.append(n, tr, v); el.appendChild(b); });
+}
+function table(tb, rows, cols) { tb.replaceChildren(); rows.forEach(r => { const tr = document.createElement('tr'); cols.forEach(([f, tx]) => { const td = document.createElement('td'); if (tx) td.className = 'tx'; const v = f(r); td.textContent = v; if (tx) td.title = v; tr.appendChild(td); }); tb.appendChild(tr); }); }
+
+/* ---------- seções ---------- */
+function drawSintese() {
+  const g = byYM(); const yrs = ANOS;
+  const e = g['2025|EaD'], p = g['2025|Presencial'];
+  const cc = CC.filter(r => (!S.rede || r.rede === S.rede) && r.conceito !== 'SC');
+  const c12 = m => { const x = cc.filter(r => r.modl === m); return x.length ? 100 * x.filter(r => r.conceito === '1' || r.conceito === '2').length / x.length : null; };
+  const k = [
+    ['Concluintes avaliados em 2025', F.i((e?.pres || 0) + (p?.pres || 0)), `${F.p(e && p ? 100 * e.pres / (e.pres + p.pres) : null)} em EaD`],
+    ['Nota média 2025: presencial', F.d1(mean(p, 'nt_ger')), 'escala da nova prova (TRI)'],
+    ['Nota média 2025: EaD', F.d1(mean(e, 'nt_ger')), `${F.sg(mean(e, 'nt_ger') - mean(p, 'nt_ger'))} pontos frente ao presencial`],
+    ['Diferença padronizada 2025', F.d2(dCohen(e, p)), 'na escala de desvios-padrão'],
+    ['Cursos EaD com conceito 1 ou 2 (2025)', F.p(c12('EaD')), `presencial: ${F.p(c12('Presencial'))}`]];
+  const box = document.getElementById('kpis'); box.replaceChildren();
+  k.forEach(([l, v, s]) => { const d = document.createElement('div'); d.className = 'kpi'; d.innerHTML = '<span class="lab"></span><span class="val"></span><span class="sub"></span>'; d.children[0].textContent = l; d.children[1].textContent = v; d.children[2].textContent = s; box.appendChild(d); });
+  const ds = yrs.map(y => dCohen(g[y + '|EaD'], g[y + '|Presencial']));
+  barsSigned(document.getElementById('ch-d'), yrs, ds, {fmt: F.d2, aria: 'Diferença padronizada EaD menos presencial por edição', color: p => p.v < 0 ? 'var(--bad)' : 'var(--good)'});
+  lines(document.getElementById('ch-share'), yrs, [{n: 'EaD', c: COL.EaD, v: yrs.map(y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; })}], {fmt: v => F.i(v) + '%', min: 0, max: 100, aria: 'Participação da EaD entre os concluintes avaliados'});
+  const dl = ds.at(-1), d0 = ds[0];
+  const shr = y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; };
+  const y0 = yrs.find(y => ds[yrs.indexOf(y)] != null); const dd0 = ds[yrs.indexOf(y0)];
+  if (!e || !p) { document.getElementById('lede').textContent = 'Sem dados de 2025 para o filtro escolhido.'; return; }
+  document.getElementById('lede').textContent = `Em 2025, os concluintes de Pedagogia a distância tiveram nota média ${F.d1(Math.abs(mean(e, 'nt_ger') - mean(p, 'nt_ger')))} pontos abaixo dos presenciais, uma diferença de ${F.d2(Math.abs(dl))} desvio-padrão, contra ${F.d2(Math.abs(dd0))} em ${y0}. A EaD passou de ${F.p(shr(y0))} para ${F.p(shr(2025))} dos avaliados no mesmo período.`;
+}
+function drawHistorico() {
+  const g = byYM(), y = ANT;
+  const s = k => ['Presencial', 'EaD'].map(m => ({n: m, c: COL[m], v: y.map(a => mean(g[a + '|' + m], k))}));
+  lines(document.getElementById('ch-ger'), y, s('nt_ger'), {min: 0, fmt: F.d1, aria: 'Nota geral por modalidade 2005 a 2021'});
+  lines(document.getElementById('ch-fg'), y, s('nt_fg'), {min: 0, fmt: F.d1, aria: 'Formação Geral por modalidade'});
+  lines(document.getElementById('ch-ce'), y, s('nt_ce'), {min: 0, fmt: F.d1, aria: 'Componente Específico por modalidade'});
+  barsSigned(document.getElementById('ch-gap'), y, y.map(a => { const e = mean(g[a + '|EaD'], 'nt_ger'), p = mean(g[a + '|Presencial'], 'nt_ger'); return e != null && p != null ? e - p : null; }), {aria: 'Diferença EaD menos presencial em pontos', color: p => p.v < 0 ? 'var(--bad)' : 'var(--good)'});
+  table(document.querySelector('#tb-hist tbody'), y.map(a => ({a, e: g[a + '|EaD'], p: g[a + '|Presencial']})), [
+    [r => r.a], [r => F.i(r.e?.pres)], [r => F.i(r.p?.pres)], [r => F.d1(mean(r.e, 'nt_ger'))], [r => F.d1(mean(r.p, 'nt_ger'))], [r => F.d1(mean(r.e, 'nt_fg'))], [r => F.d1(mean(r.p, 'nt_fg'))],
+    [r => F.d1(mean(r.e, 'nt_ce'))], [r => F.d1(mean(r.p, 'nt_ce'))], [r => F.d2(dCohen(r.e, r.p))]]);
+}
+function drawNova() {
+  const g = byYM(); const el = document.getElementById('ch-nova'); el.replaceChildren();
+  const cats = [['2024', 'nt_ger', 'Geral 2024'], ['2025', 'nt_ger', 'Geral 2025'], ['2024', 'nt_obj', 'Objetiva 2024'], ['2025', 'nt_obj', 'Objetiva 2025'], ['2024', 'nt_dis', 'Discursiva 2024'], ['2025', 'nt_dis', 'Discursiva 2025']];
+  const data = cats.flatMap(([a, k, lab]) => ['Presencial', 'EaD'].map(m => ({lab, m, v: mean(g[a + '|' + m], k)})));
+  const W = Math.max(300, el.clientWidth), H = 260, mg = {t: 14, r: 8, b: 40, l: 36};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Notas médias da nova prova por modalidade');
+  const x0 = d3.scaleBand().domain(cats.map(c => c[2])).range([mg.l, W - mg.r]).padding(0.2), x1 = d3.scaleBand().domain(['Presencial', 'EaD']).range([0, x0.bandwidth()]).padding(0.08);
+  const y = d3.scaleLinear().domain([0, d3.max(data, d => d.v) || 1]).nice().range([H - mg.b, mg.t]);
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', y).attr('y2', y).attr('stroke', 'var(--grid)');
+  svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('class', 'tick').attr('x', mg.l - 6).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(F.i);
+  svg.append('g').selectAll('rect').data(data.filter(d => d.v != null)).join('rect').attr('x', d => x0(d.lab) + x1(d.m)).attr('width', x1.bandwidth()).attr('y', d => y(d.v)).attr('height', d => y(0) - y(d.v)).attr('fill', d => COL[d.m]).append('title').text(d => `${d.lab}, ${d.m}: ${F.d1(d.v)}`);
+  svg.append('g').selectAll('text').data(data.filter(d => d.v != null)).join('text').attr('class', 'tick').attr('x', d => x0(d.lab) + x1(d.m) + x1.bandwidth() / 2).attr('y', d => y(d.v) - 4).attr('text-anchor', 'middle').style('font-size', '10.5px').text(d => F.i(d.v));
+  svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'tick').attr('x', c => x0(c[2]) + x0.bandwidth() / 2).attr('y', H - 22).attr('text-anchor', 'middle').text(c => c[2].split(' ')[0]);
+  svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'tick').attr('x', c => x0(c[2]) + x0.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(c => c[0]);
+  const cc = CC.filter(r => !S.rede || r.rede === S.rede);
+  const grp = [['EaD', 'Privada'], ['EaD', 'Pública'], ['Presencial', 'Privada'], ['Presencial', 'Pública']].filter(([m, r]) => !S.rede || r === S.rede);
+  hbars(document.getElementById('bars-padrao'), grp.map(([m, r]) => { const x = cc.filter(c => c.modl === m && c.rede === r); return {lab: `${m} · ${r}`, p: 100 * d3.sum(x, c => c.n_padrao1) / (d3.sum(x, c => c.n_part) || 1), n: d3.sum(x, c => c.n_part), m}; }),
+    {label: 'lab', v: 'p', max: 100, c: r => COL[r.m], fmt: r => `${F.p(r.p)} de ${F.i(r.n)}`});
+  const cs = ['1', '2', '3', '4', '5', 'SC'], cv = {1: 'var(--c1)', 2: 'var(--c2)', 3: 'var(--c3)', 4: 'var(--c4)', 5: 'var(--c5)', SC: 'var(--sc)'};
+  hbars(document.getElementById('bars-conceito'), grp.map(([m, r]) => { const x = cc.filter(c => c.modl === m && c.rede === r); const o = {lab: `${m} · ${r}`, n: x.length};
+    cs.forEach(c => o['c' + c] = 100 * x.filter(z => z.conceito === c).length / (x.length || 1)); o.c12 = o.c1 + o.c2; return o; }),
+    {label: 'lab', max: 100, stack: cs.map(c => ({k: 'c' + c, c: cv[c], t: r => `Conceito ${c}: ${F.p(r['c' + c])}`})), fmt: r => `${F.i(r.n)} cursos · ${F.p(r.c12)} em 1–2`});
+}
+function quant(o, q) { const h = d3.range(20).map(i => o['h' + String(i).padStart(2, '0')] || 0); const t = d3.sum(h); let acc = 0;
+  for (let i = 0; i < 20; i++) { if (acc + h[i] >= q * t) return 5 * i + 5 * ((q * t - acc) / (h[i] || 1)); acc += h[i]; } return 100; }
+function drawDist() {
+  const g = byYM(), a = S.anoDist; const el = document.getElementById('ch-hist'); el.replaceChildren();
+  const ser = ['Presencial', 'EaD'].map(m => { const o = g[a + '|' + m]; const h = d3.range(20).map(i => o ? o['h' + String(i).padStart(2, '0')] || 0 : 0); const t = d3.sum(h) || 1; return {m, o, h: h.map(v => 100 * v / t)}; });
+  const W = Math.max(300, el.clientWidth), H = 250, mg = {t: 12, r: 10, b: 28, l: 36};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Distribuição da nota geral por modalidade');
+  const x = d3.scaleLinear().domain([0, 100]).range([mg.l, W - mg.r]), y = d3.scaleLinear().domain([0, d3.max(ser.flatMap(s => s.h)) || 1]).nice().range([H - mg.b, mg.t]);
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', y).attr('y2', y).attr('stroke', 'var(--grid)');
+  svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('class', 'tick').attr('x', mg.l - 6).attr('y', d => y(d) + 4).attr('text-anchor', 'end').text(d => d + '%');
+  svg.append('g').selectAll('text').data(d3.range(0, 101, 10)).join('text').attr('class', 'tick').attr('x', x).attr('y', H - 8).attr('text-anchor', 'middle').text(d => d);
+  ser.forEach(s => { svg.append('path').datum(s.h).attr('fill', s.m === 'EaD' ? 'var(--ead)' : 'var(--pres)').attr('fill-opacity', 0.18).attr('stroke', COL[s.m]).attr('stroke-width', 2)
+    .attr('d', d3.area().curve(d3.curveStepAfter).x((v, i) => x(5 * i)).y0(y(0)).y1(v => y(v))(s.h.concat([s.h.at(-1)])));
+    if (s.o) { const md = quant(s.o, 0.5); svg.append('line').attr('x1', x(md)).attr('x2', x(md)).attr('y1', mg.t).attr('y2', H - mg.b).attr('stroke', COL[s.m]).attr('stroke-dasharray', '4 3');
+      svg.append('text').attr('class', 'tick').attr('x', x(md) + 4).attr('y', mg.t + (s.m === 'EaD' ? 12 : 26)).style('fill', COL[s.m]).text('mediana ' + F.d1(md)); } });
+  table(document.querySelector('#tb-dist tbody'), ser.filter(s => s.o), [[s => s.m], [s => F.i(s.o.pres)], [s => F.d1(mean(s.o, 'nt_ger'))], [s => F.d1(sdv(s.o, 'nt_ger'))], [s => F.d1(quant(s.o, .25))], [s => F.d1(quant(s.o, .5))], [s => F.d1(quant(s.o, .75))],
+    [s => F.p(d3.sum(s.h.slice(0, 6)))]]);
+  // pontos por curso
+  const el2 = document.getElementById('ch-strip'); el2.replaceChildren();
+  const cu = CU.filter(r => r.ano === a && filt(r) && r.pres >= 5 && (r.modl === 'EaD' || r.modl === 'Presencial'));
+  const W2 = Math.max(300, el2.clientWidth), H2 = 250, m2 = {t: 10, r: 10, b: 28, l: 90};
+  const sv = d3.select(el2).append('svg').attr('width', W2).attr('height', H2).attr('role', 'img').attr('aria-label', 'Médias dos cursos por modalidade');
+  const xx = d3.scaleLinear().domain([0, 100]).range([m2.l, W2 - m2.r]), yy = d3.scaleBand().domain(['Presencial', 'EaD']).range([m2.t, H2 - m2.b]).padding(0.2);
+  const rr = d3.scaleSqrt().domain([0, d3.max(cu, c => c.pres) || 1]).range([1.5, 12]);
+  sv.append('g').selectAll('text').data(d3.range(0, 101, 20)).join('text').attr('class', 'tick').attr('x', xx).attr('y', H2 - 8).attr('text-anchor', 'middle').text(d => d);
+  sv.append('g').selectAll('text').data(['Presencial', 'EaD']).join('text').attr('class', 'tick').attr('x', m2.l - 10).attr('y', d => yy(d) + yy.bandwidth() / 2 + 4).attr('text-anchor', 'end').text(d => d);
+  const rnd = d3.randomLcg(42); const tp = tip(el2);
+  sv.append('g').selectAll('circle').data(cu).join('circle').attr('cx', c => xx(c.nt_ger)).attr('cy', c => yy(c.modl) + yy.bandwidth() * (0.15 + 0.7 * rnd())).attr('r', c => rr(c.pres))
+    .attr('fill', c => COL[c.modl]).attr('fill-opacity', 0.35).attr('stroke', c => COL[c.modl]).attr('stroke-width', 0.6)
+    .on('pointermove', (ev, c) => { const [px, py] = d3.pointer(ev, el2); tp.show([c.ies_nome || ('Curso ' + c.curso), `${c.modl} · ${c.rede} · ${UFS[c.uf] || ''}`, `Nota média: ${F.d1(c.nt_ger)} (${F.i(c.pres)} presentes)`], px, py); }).on('pointerleave', () => tp.hide());
+  ['Presencial', 'EaD'].forEach(m => { const v = mean(g[a + '|' + m], 'nt_ger'); if (v != null) sv.append('line').attr('x1', xx(v)).attr('x2', xx(v)).attr('y1', yy(m)).attr('y2', yy(m) + yy.bandwidth()).attr('stroke', 'var(--fg)').attr('stroke-width', 2); });
+}
+function drawPerfil() {
+  const g = byYM(); const [k, lab, u] = IND.find(i => i[0] === S.ind); const fmt = u === '%' ? (v => F.i(v) + '%') : F.d1;
+  const yrs = ANOS.filter(y => ['Presencial', 'EaD'].some(m => ind(g[y + '|' + m], k) != null));
+  document.getElementById('perfil-tit').textContent = lab;
+  lines(document.getElementById('ch-perfil'), yrs, ['Presencial', 'EaD'].map(m => ({n: m, c: COL[m], v: yrs.map(y => ind(g[y + '|' + m], k))})), {fmt: u === '%' ? (v => F.d1(v) + '%') : F.d1, min: u === '%' ? 0 : null, max: u === '%' ? 100 : null, sep: yrs.includes(2021) && yrs.includes(2024), aria: lab});
+  document.getElementById('perfil-nota').textContent = yrs.length ? `Disponível em: ${yrs.join(', ')}.` : 'Sem dados para o filtro.';
+  const diffs = IND.map(([kk, ll, uu]) => { const ys = ANOS.filter(y => ind(g[y + '|EaD'], kk) != null && ind(g[y + '|Presencial'], kk) != null); const y = ys.at(-1); if (!y) return null;
+    return {lab: `${ll} (${y})`, v: ind(g[y + '|EaD'], kk) - ind(g[y + '|Presencial'], kk), u: uu}; }).filter(Boolean).filter(r => r.u !== 'n');
+  const mx = d3.max(diffs, r => Math.abs(r.v)) || 1; const box = document.getElementById('bars-perfil'); box.replaceChildren();
+  diffs.forEach(r => { const b = document.createElement('div'); b.className = 'bar'; b.innerHTML = '<span class="nm"></span><span class="tr" style="position:relative"></span><span class="vl"></span>';
+    b.children[0].textContent = r.lab; b.children[0].title = r.lab; const f = document.createElement('span'); const w = 50 * Math.abs(r.v) / mx;
+    f.style.cssText = `position:absolute;top:0;bottom:0;${r.v >= 0 ? 'left:50%' : 'right:50%'};width:${w}%;background:${r.v >= 0 ? 'var(--ead)' : 'var(--pres)'}`;
+    const z = document.createElement('span'); z.style.cssText = 'position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--axis)'; b.children[1].append(f, z);
+    b.children[2].textContent = (r.u === 'a' ? F.sg(r.v) + ' anos' : F.sg(r.v) + ' p.p.'); box.appendChild(b); });
+  const th = document.querySelector('#tb-perfil thead'); th.innerHTML = ''; const hr = document.createElement('tr');
+  ['Indicador', ...ANOS.flatMap(y => [y + ' EaD', y + ' pres.'])].forEach((t, i) => { const c = document.createElement('th'); c.textContent = t; if (!i) c.className = 'tx'; hr.appendChild(c); }); th.appendChild(hr);
+  table(document.querySelector('#tb-perfil tbody'), IND, [[r => r[1], 1], ...ANOS.flatMap(y => ['EaD', 'Presencial'].map(m => [r => { const v = ind(g[y + '|' + m], r[0]); return v == null ? '—' : r[2] === '%' ? F.d1(v) : F.d1(v); }]))]);
+}
+function drawGrupos() {
+  const a = S.anoG, mo = S.modG;
+  const cu = CU.filter(r => r.ano === a && filt(r) && (!mo || r.modl === mo) && r.pres > 0);
+  const tot = d3.sum(cu, r => r.pres), avg = d3.sum(cu, r => r.pres * r.nt_ger) / (tot || 1);
+  const gr = d3.rollups(cu, v => ({pres: d3.sum(v, r => r.pres), nota: d3.sum(v, r => r.pres * r.nt_ger) / d3.sum(v, r => r.pres), cursos: v.length}), r => r.grupo || '—').map(([gname, o]) => ({grupo: gname, ...o}))
+    .sort((x, y) => y.pres - x.pres).slice(0, 15);
+  hbars(document.getElementById('bars-grupos'), gr, {label: 'grupo', v: 'pres', c: COL[mo] || 'var(--axis)', fmt: r => `${F.i(r.pres)} · ${F.d1(r.nota)} (${F.sg(r.nota - avg)})`});
+  const cc = CC.filter(r => r.modl === 'EaD' && r.rede === 'Privada' && r.conceito !== 'SC');
+  let G = d3.rollups(cc, v => ({cursos: v.length, part: d3.sum(v, r => r.n_part), p: 100 * d3.sum(v, r => r.n_padrao1) / (d3.sum(v, r => r.n_part) || 1), c12: 100 * v.filter(r => r.conceito === '1' || r.conceito === '2').length / v.length}), r => r.grupo)
+    .map(([gname, o]) => ({grupo: gname, ...o})).sort((x, y) => y.part - x.part).slice(0, 20);
+  G = G.sort((x, y) => S.sortG.d * (typeof x[S.sortG.k] === 'string' ? x[S.sortG.k].localeCompare(y[S.sortG.k]) : x[S.sortG.k] - y[S.sortG.k]));
+  table(document.querySelector('#tb-conc-g tbody'), G, [[r => r.grupo, 1], [r => F.i(r.cursos)], [r => F.i(r.part)], [r => F.p(r.p)], [r => F.p(r.c12)]]);
+  const rows = cu.slice().sort((x, y) => y.pres - x.pres).slice(0, 60).sort((x, y) => { const k = S.sortC.k; const a1 = x[k], b1 = y[k]; return S.sortC.d * (typeof a1 === 'string' || typeof b1 === 'string' ? String(a1 ?? '').localeCompare(String(b1 ?? '')) : (a1 ?? -1) - (b1 ?? -1)); });
+  table(document.querySelector('#tb-cursos tbody'), rows, [[r => r.ies_nome || ('IES ' + r.ies), 1], [r => r.grupo, 1], [r => r.modl, 1], [r => r.rede, 1], [r => UFS[r.uf] || ''], [r => F.i(r.pres)], [r => F.d1(r.nt_ger)], [r => r.conceito || '—']]);
+  document.querySelectorAll('#tb-cursos th[data-k]').forEach(t => t.setAttribute('aria-sort', t.dataset.k === S.sortC.k ? (S.sortC.d < 0 ? 'descending' : 'ascending') : 'none'));
+  document.querySelectorAll('#tb-conc-g th[data-k]').forEach(t => t.setAttribute('aria-sort', t.dataset.k === S.sortG.k ? (S.sortG.d < 0 ? 'descending' : 'ascending') : 'none'));
+}
+function drawEstrategia() {
+  const g = byYM(); const d = y => dCohen(g[y + '|EaD'], g[y + '|Presencial']); const m = (y, mo, k = 'nt_ger') => mean(g[y + '|' + mo], k);
+  const sh = y => { const a = g[y + '|EaD'], b = g[y + '|Presencial']; return a && b ? 100 * a.pres / (a.pres + b.pres) : null; };
+  const cc = CC.filter(r => r.conceito !== 'SC'); const c12 = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * x.filter(r => r.conceito === '1' || r.conceito === '2').length / (x.length || 1); };
+  const pp = (mo, re) => { const x = cc.filter(r => r.modl === mo && r.rede === re); return 100 * d3.sum(x, r => r.n_padrao1) / (d3.sum(x, r => r.n_part) || 1); };
+  const I = (y, mo, k) => ind(g[y + '|' + mo], k);
+  const html = `
+  <h2>Análises estratégicas (Brasil, filtros atuais)</h2>
+  <p class="note">Leituras derivadas dos dados do painel. São associações descritivas, não efeitos causais.</p>
+  <h3>1. A expansão da EaD veio acompanhada de uma distância de desempenho crescente</h3>
+  <ul><li>A EaD passou de ${F.p(sh(2005))} dos concluintes avaliados em 2005 para ${F.p(sh(2021))} em 2021 e ${F.p(sh(2025))} em 2025.</li>
+  <li>A diferença padronizada (EaD − presencial) foi de ${F.d2(d(2005))} (2005) para ${F.d2(d(2014))} (2014), ${F.d2(d(2021))} (2021) e ${F.d2(d(2025))} (2025). Na prova antiga, a desvantagem da EaD foi maior no Componente Específico do que na Formação Geral em todas as edições, ou seja, no conteúdo pedagógico próprio do curso.</li></ul>
+  <h3>2. A nova prova acentua a diferença e a torna regulatória</h3>
+  <ul><li>Em 2025, ${F.p(c12('EaD', 'Privada'))} dos cursos EaD privados tiveram conceito 1 ou 2, contra ${F.p(c12('Presencial', 'Privada'))} dos presenciais privados e ${F.p(c12('Presencial', 'Pública'))} dos presenciais públicos.</li>
+  <li>No padrão 1 de proficiência ou acima: ${F.p(pp('EaD', 'Privada'))} dos concluintes EaD privados, ${F.p(pp('Presencial', 'Privada'))} dos presenciais privados, ${F.p(pp('EaD', 'Pública'))} dos EaD públicos e ${F.p(pp('Presencial', 'Pública'))} dos presenciais públicos.</li>
+  <li>Conceitos 1 e 2 sustentam medidas de supervisão. Somado ao Decreto nº 12.456/2025, o resultado de 2025 reforça a pressão regulatória sobre o modelo EaD privado, que concentra a maior parte dos concluintes avaliados.</li></ul>
+  <h3>3. A rede pública a distância destoa da privada</h3>
+  <ul><li>Os cursos EaD públicos (em geral UAB) superam a EaD privada em todas as edições desde 2008 e, em 2025, também os presenciais privados no padrão de proficiência (${F.p(pp('EaD', 'Pública'))} contra ${F.p(pp('Presencial', 'Privada'))}). O formato a distância, por si só, não explica o desempenho; o modelo de oferta pesa.</li></ul>
+  <h3>4. O público da EaD é outro, e isso explica parte da distância</h3>
+  <ul><li>Em 2025, idade média de ${F.d1(I(2025, 'EaD', 'idade'))} anos na EaD contra ${F.d1(I(2025, 'Presencial', 'idade'))} no presencial; ${F.p(I(2025, 'EaD', 'idade30'))} com 30 anos ou mais (presencial: ${F.p(I(2025, 'Presencial', 'idade30'))}).</li>
+  <li>${F.p(I(2025, 'EaD', 'trabalha'))} trabalham durante o curso (presencial: ${F.p(I(2025, 'Presencial', 'trabalha'))}) e ${F.p(I(2025, 'EaD', 'mae_fund'))} têm mãe com no máximo o ensino fundamental (presencial: ${F.p(I(2025, 'Presencial', 'mae_fund'))}).</li>
+  <li>Até 2021, a EaD reunia mais egressos do Curso Normal (${F.p(I(2021, 'EaD', 'em_normal'))} contra ${F.p(I(2021, 'Presencial', 'em_normal'))}), isto é, professores já em exercício buscando a licenciatura.</li>
+  <li>A diferença de perfil é estável ao longo do tempo, mas a diferença de desempenho cresceu: o perfil sozinho não explica a piora relativa. Como os microdados não permitem ligar nota e perfil do mesmo aluno, a decomposição exige dados com identificação (acesso restrito do INEP).</li></ul>
+  <h3>5. Implicações para as estratégias das IES após o Decreto</h3>
+  <ul><li>A migração para o semipresencial não resolve sozinha o problema de desempenho: o que distingue a EaD pública da privada sugere que tutoria, estágio e avaliação pesam mais que o formato.</li>
+  <li>Grupos com muitos cursos de conceito 1–2 enfrentam dois riscos ao mesmo tempo: a regra de formato e a supervisão por resultado. Isso tende a acelerar a concentração em menos polos e menos cursos.</li>
+  <li>Para a tese, o ENADE oferece uma medida de legitimidade técnica por IES e grupo (conceito e proficiência) que pode entrar como moderadora da resposta ao Decreto.</li></ul>`;
+  document.getElementById('achados').innerHTML = html;
+}
+
+/* ---------- controles ---------- */
+const DRAW = {sintese: drawSintese, historico: drawHistorico, nova: drawNova, dist: drawDist, perfil: drawPerfil, grupos: drawGrupos, estrategia: drawEstrategia, metodo: () => {}};
+let cur = 'sintese';
+function render() { DRAW[cur](); }
+function open(id) { if (!DRAW[id]) return; cur = id; document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === id ? 'true' : 'false'));
+  document.querySelectorAll('.sec').forEach(s => s.hidden = s.id !== id); try { history.replaceState(null, '', '#' + id); } catch (e) {} render(); }
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => open(b.dataset.tab)));
+document.getElementById('f-rede').addEventListener('change', e => { S.rede = e.target.value; render(); });
+document.getElementById('f-reg').addEventListener('change', e => { S.reg = e.target.value; render(); });
+const fa = document.getElementById('f-ano-dist'); ANOS.slice().reverse().forEach(y => fa.add(new Option(y, y))); fa.addEventListener('change', e => { S.anoDist = +e.target.value; render(); });
+const fg = document.getElementById('f-ano-g'); ANOS.filter(y => y >= 2011).reverse().forEach(y => fg.add(new Option(y, y))); fg.addEventListener('change', e => { S.anoG = +e.target.value; render(); });
+document.getElementById('f-mod-g').addEventListener('change', e => { S.modG = e.target.value; render(); });
+const fi = document.getElementById('f-ind'); IND.forEach(([k, l]) => fi.add(new Option(l, k))); fi.value = S.ind; fi.addEventListener('change', e => { S.ind = e.target.value; render(); });
+document.querySelectorAll('#tb-cursos th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortC = {k, d: S.sortC.k === k ? -S.sortC.d : (['ies_nome', 'grupo', 'modl', 'rede', 'uf'].includes(k) ? 1 : -1)}; render(); }); });
+document.querySelectorAll('#tb-conc-g th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortG = {k, d: S.sortG.k === k ? -S.sortG.d : (k === 'grupo' ? 1 : -1)}; render(); }); });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+
+const numify = rows => rows.map(r => { const o = {}; for (const k in r) { const v = r[k]; o[k] = v !== '' && !isNaN(+v) && !['modl', 'rede', 'regiao', 'grupo', 'ies_nome', 'tipo', 'conceito', 'uf'].includes(k) ? +v : v; } return o; });
+Promise.all(['data/agregado.csv', 'data/cursos.csv', 'data/conceito_2025.csv'].map(f => fetch(f).then(r => r.text()).then(d3.csvParse))).then(([a, c, k]) => {
+  AG = numify(a); CU = numify(c); CC = numify(k);
+  const h = (location.hash || '').slice(1); open(DRAW[h] ? h : 'sintese');
+  if (cur !== 'sintese') drawSintese();
+}).catch(e => { document.getElementById('lede').textContent = 'Não foi possível carregar os dados: ' + e.message; });
+</script>
+</body>
+</html>
