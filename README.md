@@ -31,6 +31,7 @@ Faz parte de uma pesquisa de doutorado em Administração sobre as respostas das
 | Desempenho 2005–2021 | Nota geral, Formação Geral e Componente Específico por modalidade; diferença em pontos |
 | Nova prova 2024–2025 | Notas geral, objetiva e discursiva; proficiência e conceito 2025 por modalidade e rede |
 | Distribuição das notas | Histograma por modalidade, médias dos cursos, percentis |
+| Geografia | Mapa por UF e resumo por região: nota, diferença EaD − presencial, concluintes (ENADE e Censo) e proficiência 2025; EaD pela UF de origem do aluno (2008–2021) |
 | Perfil do aluno | 13 indicadores harmonizados entre edições, por modalidade |
 | Instituições e grupos | Grupos econômicos e cursos com mais concluintes; conceito 2025 por grupo |
 | Análises estratégicas | Leituras e implicações para a pesquisa |
@@ -64,6 +65,7 @@ Filtros: rede (pública ou privada) e região do curso.
 - **Incerteza:** IC 95% com o curso como conglomerado (variância linearizada da razão).
 - **Cobertura por grupo:** inscritos no ENADE ÷ concluintes EaD do Censo variam de 0,23 (Cogna, com 56% de ausência em 2025) a 3,4 (Yduqs). Resultados por grupo dependem de quem é inscrito e comparece.
 - **Questionário:** "não quero declarar" (cor/raça) e "não sei" (escolaridade da mãe) ficam fora do denominador; a taxa de resposta é menor na EaD.
+- **Geografia da EaD:** o ENADE registra o curso EaD na sede da IES (só 32% a 46% dos concluintes EaD fizeram o ensino médio na UF da sede, contra 94% no presencial). De 2008 a 2021, o painel distribui os concluintes de cada curso pela UF onde terminaram o ensino médio e atribui a nota média do curso (estimativa ecológica, que suaviza as diferenças entre UFs).
 - **Falácia ecológica:** só o curso liga os arquivos; relações entre perfil e nota entre cursos não valem para o estudante.
 
 ## Estrutura

@@ -124,3 +124,26 @@ CB = pd.concat(CB); CB = CB[(CB.conc_censo > 0) | (CB.insc > 0)]
 CB['grupo'] = CB.grupo.astype(str).str.replace(',', ' ')
 CB.to_csv(A + r'\cobertura_grupos.csv', index=False)
 print(CB[CB.ano == 2025].sort_values('conc_censo', ascending=False).head(8).to_string(index=False))
+
+# ---------- geografia ----------
+UFC = {11: 'RO', 12: 'AC', 13: 'AM', 14: 'RR', 15: 'PA', 16: 'AP', 17: 'TO', 21: 'MA', 22: 'PI', 23: 'CE', 24: 'RN', 25: 'PB', 26: 'PE', 27: 'AL', 28: 'SE', 29: 'BA',
+       31: 'MG', 32: 'ES', 33: 'RJ', 35: 'SP', 41: 'PR', 42: 'SC', 43: 'RS', 50: 'MS', 51: 'MT', 52: 'GO', 53: 'DF'}
+G = []
+# (a) local do curso: válido para o presencial; para a EaD é a sede
+x = C[(C.pres > 0) & C.modl.isin(['EaD', 'Presencial'])].copy(); x['sg'] = x.uf.map(UFC)
+a = x.groupby(['ano', 'sg', 'modl', 'rede']).agg(n=('pres', 'sum'), s=('s_nt_ger', 'sum'), q=('q_nt_ger', 'sum'), cursos=('curso', 'nunique')).reset_index(); a['base'] = 'curso'
+G.append(a)
+# (b) UF de origem (ensino médio): concluintes de cada curso distribuídos pelas UFs de origem, com a nota média do curso
+U = pd.read_csv(P + r'\dados\enade_ped_uf_origem.csv')
+cm = C[(C.pres > 0) & C.modl.isin(['EaD', 'Presencial'])][['ano', 'curso', 'modl', 'rede', 'pres', 's_nt_ger']].copy(); cm['m'] = cm.s_nt_ger / cm.pres
+u = U.merge(cm, on=['ano', 'curso']); u['sg'] = u.uf.map(UFC)
+u['share'] = u.w / u.groupby(['ano', 'curso']).w.transform('sum'); u['n'] = u.share * u.pres; u['s'] = u.n * u.m
+b = u.groupby(['ano', 'sg', 'modl', 'rede']).agg(n=('n', 'sum'), s=('s', 'sum'), cursos=('curso', 'nunique')).reset_index(); b['q'] = np.nan; b['base'] = 'origem'
+G.append(b)
+GE = pd.concat(G); GE[['n', 's', 'q']] = GE[['n', 's', 'q']].round(2)
+GE.to_csv(A + r'\geo.csv', index=False)
+# (c) concluintes no Censo por UF do local de oferta (polo, na EaD)
+cz = IU[IU.ano.isin([2011, 2014, 2017, 2021, 2024, 2025]) & IU.uf.isin(list(UFC.values()))].copy()
+cz['modl'] = cz['mod'].map({1: 'Presencial', 2: 'EaD', 3: 'Semipresencial'}); cz['rede'] = np.where(cz.rc == 'PUB', 'Pública', 'Privada')
+cz.groupby(['ano', 'uf', 'modl', 'rede']).conc.sum().reset_index().rename(columns={'uf': 'sg'}).to_csv(A + r'\censo_conc_uf.csv', index=False)
+print('geo', GE.shape, GE.groupby(['base', 'ano']).n.sum().round().to_dict())

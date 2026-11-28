@@ -93,6 +93,7 @@ details ul{line-height:1.55;max-width:84ch}
     <button class="tab" role="tab" data-tab="historico" aria-selected="false">Desempenho 2005–2021</button>
     <button class="tab" role="tab" data-tab="nova" aria-selected="false">Nova prova 2024–2025</button>
     <button class="tab" role="tab" data-tab="dist" aria-selected="false">Distribuição das notas</button>
+    <button class="tab" role="tab" data-tab="geo" aria-selected="false">Geografia</button>
     <button class="tab" role="tab" data-tab="perfil" aria-selected="false">Perfil do aluno</button>
     <button class="tab" role="tab" data-tab="grupos" aria-selected="false">Instituições e grupos</button>
     <button class="tab" role="tab" data-tab="estrategia" aria-selected="false">Análises estratégicas</button>
@@ -173,6 +174,33 @@ details ul{line-height:1.55;max-width:84ch}
     <div class="card"><h2>Resumo da distribuição</h2><div class="tw"><table id="tb-dist"><thead><tr><th>Modalidade</th><th>Presentes</th><th>Média</th><th>Desvio-padrão</th><th>P25</th><th>Mediana</th><th>P75</th><th>% abaixo de 30</th></tr></thead><tbody></tbody></table></div><p class="note">Percentis aproximados a partir das faixas de 5 pontos.</p></div>
   </section>
 
+  <!-- GEOGRAFIA -->
+  <section class="sec" id="geo" hidden>
+    <div class="ctl">
+      <label for="f-ano-geo">Edição<select id="f-ano-geo"></select></label>
+      <label for="f-ind-geo">Indicador<select id="f-ind-geo">
+        <option value="nota">Nota média</option><option value="dif">Diferença EaD − presencial (pontos)</option>
+        <option value="n">Concluintes avaliados no ENADE</option><option value="censo">Concluintes no Censo (local de oferta)</option>
+        <option value="padrao">Concluintes no padrão 1 ou acima (2025)</option></select></label>
+      <label for="f-mod-geo">Modalidade<select id="f-mod-geo"><option>EaD</option><option>Presencial</option></select></label>
+      <label for="f-base-geo">Localização da EaD<select id="f-base-geo"><option value="origem">UF de origem do aluno (2008–2021)</option><option value="curso">UF do curso (sede da IES)</option></select></label>
+    </div>
+    <p class="note" id="geo-aviso"></p>
+    <div class="grid">
+      <div class="card"><h2 id="geo-tit">Mapa</h2><div class="legend" id="geo-leg"></div><div class="chart" id="map-geo" style="min-height:420px"></div></div>
+      <div class="card"><h2>Por região</h2><p class="note">Mesmo indicador, agregado por região.</p><div class="bars" id="bars-reg"></div>
+        <h2 style="margin-top:12px">Onde estão as menores notas</h2><p class="note">As 8 UFs com menor nota média na modalidade escolhida, com pelo menos 100 concluintes avaliados.</p><div class="bars" id="bars-piores"></div></div>
+    </div>
+    <div class="card"><h2>Tabela por UF</h2><p class="note">Presencial pela UF do curso; EaD pela localização escolhida. Clique no cabeçalho para ordenar.</p>
+      <div class="tw"><table id="tb-geo"><thead><tr><th data-k="sg">UF</th><th data-k="reg" class="tx">Região</th><th data-k="np">Avaliados presencial</th><th data-k="mp">Nota presencial</th><th data-k="ne">Avaliados EaD</th><th data-k="me">Nota EaD</th><th data-k="dif">Diferença</th><th data-k="ce">Concluintes EaD no Censo</th></tr></thead><tbody></tbody></table></div></div>
+    <details><summary>Como ler a geografia</summary><ul>
+      <li>Presencial: o município do curso é onde o aluno estuda (94% dos concluintes presenciais fizeram o ensino médio na mesma UF do curso).</li>
+      <li>EaD: o ENADE registra o curso na sede da IES. Só 32% a 46% dos concluintes EaD fizeram o ensino médio na UF da sede. Por isso, de 2008 a 2021, o painel distribui os concluintes de cada curso pelas UFs onde concluíram o ensino médio (pergunta do questionário) e atribui a eles a nota média do curso.</li>
+      <li>Essa nota por UF de origem é uma estimativa ecológica: mede a nota média dos cursos frequentados por quem é de cada UF, não a nota individual (os microdados não ligam nota e questionário do mesmo aluno).</li>
+      <li>Em 2024 e 2025 o questionário não pergunta a UF de origem: a EaD só pode ser vista pela sede. Os concluintes do Censo usam o município do polo e mostram onde a EaD de fato forma.</li>
+    </ul></details>
+  </section>
+
   <!-- PERFIL -->
   <section class="sec" id="perfil" hidden>
     <div class="ctl"><label for="f-ind">Indicador<select id="f-ind"></select></label></div>
@@ -235,7 +263,7 @@ details ul{line-height:1.55;max-width:84ch}
 </div>
 
 <script>
-const S = {rede: '', reg: '', anoDist: 2025, ind: 'idade', anoG: 2025, modG: 'EaD', sortC: {k: 'pres', d: -1}, sortG: {k: 'part', d: -1}};
+const S = {anoGeo: 2021, indGeo: 'nota', modGeo: 'EaD', baseGeo: 'origem', sortGeo: {k: 'me', d: 1}, rede: '', reg: '', anoDist: 2025, ind: 'idade', anoG: 2025, modG: 'EaD', sortC: {k: 'pres', d: -1}, sortG: {k: 'part', d: -1}};
 const L = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$', '']});
 const F = {i: v => v == null || isNaN(v) ? '—' : L.format(',d')(Math.round(v)), d1: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v),
   d2: v => v == null || isNaN(v) ? '—' : L.format(',.2f')(v), p: v => v == null || isNaN(v) ? '—' : L.format(',.1f')(v) + '%',
@@ -248,7 +276,7 @@ const IND = [
   ['mae_fund', 'Mãe com até o ensino fundamental', '%'], ['em_publica', 'Ensino médio todo em escola pública', '%'], ['renda_3sm', 'Renda familiar até cerca de 3 SM', '%'],
   ['trabalha', 'Trabalha durante o curso', '%'], ['estudo_pouco', 'Estuda até 2–3 h por semana fora da aula', '%'], ['em_normal', 'Ensino médio no Curso Normal (magistério)', '%'],
   ['escolha_ead', 'Escolheu o curso por ser a distância', '%'], ['magisterio', 'Pretende exercer o magistério como atuação principal', '%'], ['aval', 'Avaliação média do curso (1–6)', 'n']];
-let AG, CU, CC, LM, CB;
+let AG, CU, CC, LM, CB, GEO, CZ, GJ;
 const numKeep = ['comparacao'];
 
 const filt = r => (!S.rede || r.rede === S.rede) && (!S.reg || r.regiao === S.reg);
@@ -494,9 +522,87 @@ function drawEstrategia() {
   document.getElementById('achados').innerHTML = html;
 }
 
+/* ---------- geografia ---------- */
+const UFN = {AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
+const UFREG = {}; Object.entries({Norte:'RO AC AM RR PA AP TO', Nordeste:'MA PI CE RN PB PE AL SE BA', Sudeste:'MG ES RJ SP', Sul:'PR SC RS', 'Centro-Oeste':'MS MT GO DF'}).forEach(([r, l]) => l.split(' ').forEach(u => { UFREG[u] = r; }));
+function geoAgg(a, modl, base) {
+  const o = {};
+  GEO.filter(r => r.ano === a && r.modl === modl && r.base === base && (!S.rede || r.rede === S.rede)).forEach(r => { const x = o[r.sg] || (o[r.sg] = {n: 0, s: 0}); x.n += r.n; x.s += r.s; });
+  return o;
+}
+function geoRows() {
+  const a = S.anoGeo; const bE = (S.baseGeo === 'origem' && a >= 2008 && a <= 2021) ? 'origem' : 'curso';
+  const P = geoAgg(a, 'Presencial', 'curso'), E = geoAgg(a, 'EaD', bE);
+  const cz = {}, czp = {};
+  CZ.filter(r => r.ano === a && (!S.rede || r.rede === S.rede)).forEach(r => { if (r.modl === 'EaD') cz[r.sg] = (cz[r.sg] || 0) + r.conc; if (r.modl === 'Presencial') czp[r.sg] = (czp[r.sg] || 0) + r.conc; });
+  const pd = {};
+  if (a === 2025) CC.filter(r => !S.rede || r.rede === S.rede).forEach(r => { const k = r.uf + '|' + r.modl; const x = pd[k] || (pd[k] = {p: 0, n: 0}); x.p += r.n_padrao1 || 0; x.n += r.n_part || 0; });
+  const pct = k => pd[k] && pd[k].n ? 100 * pd[k].p / pd[k].n : null;
+  const rows = Object.keys(UFN).filter(u => !S.reg || UFREG[u] === S.reg).map(u => {
+    const p = P[u], e = E[u]; const mp = p && p.n > 0 ? p.s / p.n : null, me = e && e.n > 0 ? e.s / e.n : null;
+    return {sg: u, reg: UFREG[u], np: p ? p.n : 0, mp, ne: e ? e.n : 0, me, dif: mp != null && me != null ? me - mp : null,
+      ce: cz[u] ?? null, cp: czp[u] ?? null, pe: pct(u + '|EaD'), pp: pct(u + '|Presencial')};
+  });
+  return {bE, rows};
+}
+function drawGeo() {
+  const {bE, rows} = geoRows(); const ind = S.indGeo, m = S.modGeo, E = m === 'EaD';
+  const val = r => ind === 'nota' ? (E ? r.me : r.mp) : ind === 'dif' ? r.dif : ind === 'n' ? (E ? r.ne : r.np) : ind === 'censo' ? (E ? r.ce : r.cp) : (E ? r.pe : r.pp);
+  const fmt = ind === 'nota' ? F.d1 : ind === 'dif' ? F.sg : ind === 'padrao' ? F.p : F.i;
+  const nomeM = E ? 'EaD' : 'presencial';
+  const titulos = {nota: 'Nota média ' + nomeM + ', ' + S.anoGeo, dif: 'Diferença EaD − presencial, ' + S.anoGeo, n: 'Concluintes avaliados (' + nomeM + '), ' + S.anoGeo,
+    censo: 'Concluintes no Censo (' + nomeM + '), ' + S.anoGeo, padrao: 'No padrão 1 ou acima (' + nomeM + '), 2025, UF do curso'};
+  document.getElementById('geo-tit').textContent = titulos[ind];
+  const av = [];
+  if ((E || ind === 'dif') && ind !== 'censo' && ind !== 'padrao') av.push(bE === 'origem' ? 'EaD pela UF onde o concluinte fez o ensino médio: nota estimada pela média dos cursos frequentados (estimativa ecológica).' : 'Atenção: EaD pela UF da sede da IES, que não é onde o aluno estuda. Use com cautela.');
+  if (ind === 'padrao' && S.anoGeo !== 2025) av.push('O padrão de proficiência só existe em 2025.');
+  if (ind === 'padrao' && E) av.push('Atenção: para a EaD o padrão está pela UF da sede.');
+  if (ind === 'censo' && ![2011, 2014, 2017, 2021, 2024, 2025].includes(S.anoGeo)) av.push('Censo disponível no painel para 2011 e depois.');
+  if (ind === 'dif') av.push('Diferença: nota EaD menos nota presencial (UF do curso).');
+  document.getElementById('geo-aviso').textContent = av.join(' ');
+  const vals = rows.map(val).filter(v => v != null && isFinite(v));
+  const el = document.getElementById('map-geo'); el.replaceChildren();
+  const fc = {type: 'FeatureCollection', features: GJ.features.map(f => ({type: 'Feature', properties: {uf: f.uf, nome: f.nome}, geometry: {type: 'MultiPolygon', coordinates: f.c}}))};
+  const W = Math.max(300, el.clientWidth), H = Math.min(520, Math.round(W * 0.95));
+  const proj = d3.geoIdentity().reflectY(true).fitSize([W, H - 10], fc), path = d3.geoPath(proj);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', titulos[ind]);
+  const R = {}; rows.forEach(r => { R[r.sg] = r; });
+  const div = ind === 'dif'; const lo = d3.min(vals), hi = d3.max(vals); const mx = div ? (d3.max(vals, v => Math.abs(v)) || 1) : 0;
+  const base = ind === 'padrao' ? 'var(--pub)' : (E ? 'var(--ead)' : 'var(--pres)');
+  const color = v => {
+    if (v == null || !isFinite(v)) return 'var(--grid)';
+    if (div) { const t = Math.min(1, Math.abs(v) / mx); return 'color-mix(in srgb, ' + (v < 0 ? 'var(--bad)' : 'var(--pres)') + ' ' + Math.round(15 + 85 * t) + '%, var(--panel))'; }
+    const t = hi > lo ? (v - lo) / (hi - lo) : 1; return 'color-mix(in srgb, ' + base + ' ' + Math.round(12 + 88 * t) + '%, var(--panel))';
+  };
+  const tp = tip(el);
+  svg.append('g').selectAll('path').data(fc.features).join('path').attr('d', path).attr('stroke', 'var(--line)').attr('stroke-width', 0.8)
+    .attr('fill', f => R[f.properties.uf] ? color(val(R[f.properties.uf])) : 'var(--grid)').attr('opacity', f => R[f.properties.uf] ? 1 : 0.3)
+    .on('pointermove', (ev, f) => { const r = R[f.properties.uf]; if (!r) return; const [x, y] = d3.pointer(ev, el);
+      tp.show([UFN[r.sg] + ' (' + r.reg + ')', titulos[ind].split(',')[0] + ': ' + fmt(val(r)), 'Avaliados: presencial ' + F.i(r.np) + ' · EaD ' + F.i(r.ne), 'Nota: presencial ' + F.d1(r.mp) + ' · EaD ' + F.d1(r.me)], x, y); })
+    .on('pointerleave', () => tp.hide());
+  svg.append('g').selectAll('text').data(fc.features.filter(f => R[f.properties.uf] && val(R[f.properties.uf]) != null)).join('text').attr('class', 'tick')
+    .attr('x', f => path.centroid(f)[0]).attr('y', f => path.centroid(f)[1] + 4).attr('text-anchor', 'middle').style('font-size', '10px').style('pointer-events', 'none').style('fill', 'var(--fg)').text(f => f.properties.uf);
+  const lg = document.getElementById('geo-leg'); lg.replaceChildren();
+  const mk = (t, c) => { const sp = document.createElement('span'); const i = document.createElement('i'); i.className = 'sw'; i.style.background = c; sp.append(i, t); lg.appendChild(sp); };
+  if (vals.length) { if (div) { if (lo < 0) mk('EaD abaixo (até ' + F.sg(lo) + ')', 'var(--bad)'); if (hi > 0) mk('EaD acima (até ' + F.sg(hi) + ')', 'var(--pres)'); } else { mk('Menor: ' + fmt(lo), 'color-mix(in srgb, ' + base + ' 12%, var(--panel))'); mk('Maior: ' + fmt(hi), base); } }
+  const rg = d3.rollups(rows, v => { const np = d3.sum(v, r => r.np), ne = d3.sum(v, r => r.ne);
+    return {np, ne, mp: np ? d3.sum(v, r => (r.mp || 0) * r.np) / np : null, me: ne ? d3.sum(v, r => (r.me || 0) * r.ne) / ne : null, ce: d3.sum(v, r => r.ce || 0), cp: d3.sum(v, r => r.cp || 0)}; }, r => r.reg)
+    .map(([reg, o]) => ({lab: reg, ...o, dif: o.mp != null && o.me != null ? o.me - o.mp : null}));
+  const rv = r => ind === 'nota' ? (E ? r.me : r.mp) : ind === 'dif' ? r.dif : ind === 'n' ? (E ? r.ne : r.np) : ind === 'censo' ? (E ? r.ce : r.cp) : null;
+  const rr = rg.map(r => ({lab: r.lab, v: rv(r)})).filter(r => r.v != null && isFinite(r.v));
+  if (div) hbars(document.getElementById('bars-reg'), rr.map(r => ({...r, a: Math.abs(r.v)})).sort((x, y) => x.v - y.v), {label: 'lab', v: 'a', c: r => r.v < 0 ? 'var(--bad)' : 'var(--pres)', fmt: r => F.sg(r.v)});
+  else hbars(document.getElementById('bars-reg'), rr.sort((x, y) => y.v - x.v), {label: 'lab', v: 'v', c: base, fmt: r => fmt(r.v)});
+  const nn = r => E ? r.ne : r.np, mm = r => E ? r.me : r.mp;
+  hbars(document.getElementById('bars-piores'), rows.filter(r => nn(r) >= 100 && mm(r) != null).sort((x, y) => mm(x) - mm(y)).slice(0, 8).map(r => ({lab: UFN[r.sg] + ' (' + r.sg + ')', v: mm(r), n: nn(r)})),
+    {label: 'lab', v: 'v', c: E ? 'var(--ead)' : 'var(--pres)', fmt: r => F.d1(r.v) + ' · ' + F.i(r.n) + ' aval.'});
+  const t = rows.slice().sort((x, y) => { const k = S.sortGeo.k, a1 = x[k], b1 = y[k]; return S.sortGeo.d * (typeof a1 === 'string' ? a1.localeCompare(b1) : (a1 ?? -1e9) - (b1 ?? -1e9)); });
+  table(document.querySelector('#tb-geo tbody'), t, [[r => r.sg], [r => r.reg, 1], [r => F.i(r.np)], [r => F.d1(r.mp)], [r => F.i(r.ne)], [r => F.d1(r.me)], [r => F.sg(r.dif)], [r => F.i(r.ce)]]);
+  document.querySelectorAll('#tb-geo th[data-k]').forEach(th => th.setAttribute('aria-sort', th.dataset.k === S.sortGeo.k ? (S.sortGeo.d < 0 ? 'descending' : 'ascending') : 'none'));
+}
+
 /* ---------- controles ---------- */
 const DRAWX = 0;
-const DRAW = {sintese: drawSintese, historico: drawHistorico, nova: drawNova, dist: drawDist, perfil: drawPerfil, grupos: drawGrupos, estrategia: drawEstrategia, metodo: () => {}};
+const DRAW = {sintese: drawSintese, geo: drawGeo, historico: drawHistorico, nova: drawNova, dist: drawDist, perfil: drawPerfil, grupos: drawGrupos, estrategia: drawEstrategia, metodo: () => {}};
 let cur = 'sintese';
 function render() { DRAW[cur](); }
 function open(id) { if (!DRAW[id]) return; cur = id; document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === id ? 'true' : 'false'));
@@ -510,10 +616,16 @@ document.getElementById('f-mod-g').addEventListener('change', e => { S.modG = e.
 const fi = document.getElementById('f-ind'); IND.forEach(([k, l]) => fi.add(new Option(l, k))); fi.value = S.ind; fi.addEventListener('change', e => { S.ind = e.target.value; render(); });
 document.querySelectorAll('#tb-cursos th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortC = {k, d: S.sortC.k === k ? -S.sortC.d : (['ies_nome', 'grupo', 'modl', 'rede', 'uf'].includes(k) ? 1 : -1)}; render(); }); });
 document.querySelectorAll('#tb-conc-g th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortG = {k, d: S.sortG.k === k ? -S.sortG.d : (k === 'grupo' ? 1 : -1)}; render(); }); });
+const fgeo = document.getElementById('f-ano-geo'); ANOS.slice().reverse().forEach(y => fgeo.add(new Option(y, y))); fgeo.value = S.anoGeo; fgeo.addEventListener('change', e => { S.anoGeo = +e.target.value; render(); });
+document.getElementById('f-ind-geo').addEventListener('change', e => { S.indGeo = e.target.value; if (S.indGeo === 'padrao') { S.anoGeo = 2025; fgeo.value = 2025; } render(); });
+document.getElementById('f-mod-geo').addEventListener('change', e => { S.modGeo = e.target.value; render(); });
+document.getElementById('f-base-geo').addEventListener('change', e => { S.baseGeo = e.target.value; render(); });
+document.querySelectorAll('#tb-geo th[data-k]').forEach(t => { t.tabIndex = 0; t.addEventListener('click', () => { const k = t.dataset.k; S.sortGeo = {k, d: S.sortGeo.k === k ? -S.sortGeo.d : (['sg', 'reg'].includes(k) ? 1 : -1)}; render(); }); });
 let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });
 
-const numify = rows => rows.map(r => { const o = {}; for (const k in r) { const v = r[k]; if (v === '' && ['valido_a', 'valido_b', 'lee_inf', 'lee_sup', 'conceito', 'pct_padrao1', 'n_padrao1', 'nt_fg', 'nt_ce', 'prof'].includes(k)) { o[k] = null; continue; } o[k] = v !== '' && !isNaN(+v) && !['modl', 'rede', 'regiao', 'grupo', 'ies_nome', 'tipo', 'conceito', 'uf', 'comparacao'].includes(k) ? +v : v; } return o; });
-Promise.all(['data/agregado.csv', 'data/cursos.csv', 'data/conceito_2025.csv', 'data/limites.csv', 'data/cobertura_grupos.csv'].map(f => fetch(f).then(r => r.text()).then(d3.csvParse))).then(([a, c, k, l, cb]) => {
+const numify = rows => rows.map(r => { const o = {}; for (const k in r) { const v = r[k]; if (v === '' && ['valido_a', 'valido_b', 'lee_inf', 'lee_sup', 'conceito', 'pct_padrao1', 'n_padrao1', 'nt_fg', 'nt_ce', 'prof'].includes(k)) { o[k] = null; continue; } o[k] = v !== '' && !isNaN(+v) && !['modl', 'rede', 'regiao', 'grupo', 'ies_nome', 'tipo', 'conceito', 'uf', 'comparacao', 'sg', 'base'].includes(k) ? +v : v; } return o; });
+Promise.all(['data/agregado.csv', 'data/cursos.csv', 'data/conceito_2025.csv', 'data/limites.csv', 'data/cobertura_grupos.csv', 'data/geo.csv', 'data/censo_conc_uf.csv'].map(f => fetch(f).then(r => r.text()).then(d3.csvParse)).concat([fetch('data/uf_geo.json').then(r => r.json())])).then(([a, c, k, l, cb, ge, cz, gj]) => {
+  GEO = numify(ge); CZ = numify(cz); GJ = gj;
   AG = numify(a); CU = numify(c); CC = numify(k); LM = numify(l); CB = numify(cb);
   const fc = document.getElementById('f-cmp'); [...new Set(LM.map(r => r.comparacao))].forEach(n => fc.add(new Option(n, n))); fc.addEventListener('change', e => { S.cmp = e.target.value; render(); }); S.cmp = fc.value;
   const h = (location.hash || '').slice(1); open(DRAW[h] ? h : 'sintese');
